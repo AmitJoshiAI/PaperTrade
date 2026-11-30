@@ -1,6 +1,6 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-11-30 11:47 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
+Generated 2026-11-30 13:53 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
 Quotes: 54 symbols checked, 1 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
@@ -15,7 +15,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 8
 - Alert id: 48d8738de720
-- Second-order candidates: 
+- Second-order candidates: Winner: Large private banks (ICICIBANK, AXISBANK) - pre-policy positioning in index heavyweights lifts Bank Nifty; a rate cut or liquidity easing would help margins/credit growth. / Losers: none clear - market round-up, no company-specific shock; a hawkish RBI/Fed surprise would hit the same names and rate-sensitive NBFCs (BAJFINANCE) rather than create a clean loser. / Catalyst: scheduled - RBI MPC decision 4 Dec 2026 (2-4 Dec meeting) and Fed meeting; pre-event run-up may already be priced in. / Thesis fit: none (theses/bajaj-finance-rbi-december.md and icici-bank-recovery.md are closed); no draft - round-up, event already widely anticipated.
 
 ## 2. [7 HIGH] BEML Ltd: Announcement under Regulation 30 (LODR)-Award of Order Receipt of Order
 
@@ -27,9 +27,21 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 7
 - Alert id: ed7b8569f99d
+- Second-order candidates: False match: scanner tagged COALINDIA, but the filing is BEML's own order receipt; the order is likely mining/rail equipment, so Coal India is at most a customer-side link and no second-order view is supportable without reading the PDF terms.
+
+## 3. [6 HIGH] British American Tobacco completes ITC Hotels exit; block deal proceeds to reduce debt
+
+- Time: 2026-11-30 13:53 IST
+- Source: Moneycontrol
+- Link: https://www.moneycontrol.com/news/business/companies/british-american-tobacco-completes-itc-hotels-exit-block-deal-proceeds-to-reduce-debt-14091690.html
+- Matched symbols: ITC
+- Keywords: block deal
+- Thesis match: none
+- Score: 6
+- Alert id: 9bc4ae64ce26
 - Second-order candidates: 
 
-## 3. [6 HIGH] ITC Hotels shares jumps 8% after BAT’s ₹2,367 cr block deal exit
+## 4. [6 HIGH] ITC Hotels shares jumps 8% after BAT’s ₹2,367 cr block deal exit
 
 - Time: 2026-11-30 10:47 IST
 - Source: BusinessLine
@@ -39,9 +51,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 7e7a19a98e92
-- Second-order candidates: 
+- Second-order candidates: Winner: same event as [21ad44c0da79]; ITC Hotels holders as the block absorbs BAT supply, and ITC (largest holder) as the overhang clears. / Losers: none clear - BAT is a willing seller. / Catalyst: surprise - block deal already done; further BAT sell-downs possible but undated. / Thesis fit: none (no draft: move already in prices, duplicate coverage)
 
-## 4. [6 HIGH] ITC Hotels shares jump 9% as shares change hands in ₹2,367-cr block deal
+## 5. [6 HIGH] ITC Hotels shares jump 9% as shares change hands in ₹2,367-cr block deal
 
 - Time: 2026-11-30 09:56 IST
 - Source: Business Standard
@@ -51,9 +63,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 96e0f4f7be3e
-- Second-order candidates: 
+- Second-order candidates: Winner: same event as [21ad44c0da79]; see that note. / Losers: none clear. / Catalyst: surprise - same block deal, earlier intraday report. / Thesis fit: none
 
-## 5. [6 HIGH] Nomura picks ITC, Tata Consumer, Lenskart among top consumer bets for 2027, flags rural demand risks
+## 6. [6 HIGH] Nomura picks ITC, Tata Consumer, Lenskart among top consumer bets for 2027, flags rural demand risks
 
 - Time: 2026-11-30 09:47 IST
 - Source: Moneycontrol
@@ -65,7 +77,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: c9978d288363
 - Second-order candidates: False match: broker top-picks round-up for 2027 (no company event); no second-order read.
 
-## 6. [6 HIGH] ITC Hotels shares surge 6.5% after Rs 2,367-crore block deal; BAT likely exits, ITC gains
+## 7. [6 HIGH] ITC Hotels shares surge 6.5% after Rs 2,367-crore block deal; BAT likely exits, ITC gains
 
 - Time: 2026-11-30 09:47 IST
 - Source: Moneycontrol
@@ -77,7 +89,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 21ad44c0da79
 - Second-order candidates: Winner: ITC (ITC) - per the headline, BAT's likely exit from the hotels demerger entity clears an overhang and ITC gains; ITC Hotels holders gain from the block absorbing supply. (Article not fetched; headline only.) / Losers: none clear - BAT (not listed here as a trade; ITC's largest holder) is selling by choice, not a forced loser. / Catalyst: surprise - block deal reported, follow-on BAT stake sales possible but undated. / Thesis fit: none
 
-## 7. [6 HIGH] Tata Steel Ltd: Board Meeting And Update On Open Offer For APL Apollo Tubes Limited
+## 8. [6 HIGH] Tata Steel Ltd: Board Meeting And Update On Open Offer For APL Apollo Tubes Limited
 
 - Time: 2026-11-29 21:00 IST
 - Source: BSE announcements
@@ -89,7 +101,31 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 0182cb7952d2
 - Second-order candidates: Winner: APL Apollo Tubes minority holders if the open offer price sits above market; Tata Steel gains downstream tubes capacity (mechanism unconfirmed). / Losers: none clear - Jindal Saw / Hi-Tech Pipes (rival tube makers) would face a stronger competitor, but the PDF was not readable here and terms are unverified. / Catalyst: scheduled - Tata Steel board meeting date set in the filing (not read) - open offer timeline follows. / Thesis fit: none (no draft: terms and dates not verified, would be a coin flip)
 
-## 8. [5] HDFC Bank shares climbs 1.1% as Bank Nifty rebounds ahead of RBI policy
+## 9. [5] Tata Steel, APL Apollo explain deal to SEBI; transaction likely to be restructured to address concerns
+
+- Time: 2026-11-30 13:53 IST
+- Source: Moneycontrol
+- Link: https://www.moneycontrol.com/news/business/markets/tata-steel-apl-apollo-explain-deal-to-sebi-transaction-likely-to-be-restructured-to-address-concerns-14091729.html
+- Matched symbols: TATASTEEL
+- Keywords: SEBI
+- Thesis match: none
+- Score: 5
+- Alert id: 565cdc13723e
+- Second-order candidates: 
+
+## 10. [5] Kotak Nifty Bank ETF: the Net Asset Value (per unit) of Kotak Mahindra MF - Kotak Banking ETF - Dividend Payout Option as on November 27, 2026 is Rs. 65.5001.
+
+- Time: 2026-11-30 12:50 IST
+- Source: NSE announcements
+- Link: 
+- Matched symbols: KOTAKBANK
+- Keywords: dividend
+- Thesis match: none
+- Score: 5
+- Alert id: deb2346b63c9
+- Second-order candidates: 
+
+## 11. [5] HDFC Bank shares climbs 1.1% as Bank Nifty rebounds ahead of RBI policy
 
 - Time: 2026-11-30 10:44 IST
 - Source: BusinessLine
@@ -101,7 +137,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 48524c578f58
 - Second-order candidates: 
 
-## 9. [5] RBI likely to raise rates by 50 bps in December policy: SBI Research
+## 12. [5] RBI likely to raise rates by 50 bps in December policy: SBI Research
 
 - Time: 2026-11-29 15:04 IST
 - Source: ET Markets
@@ -113,74 +149,38 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: f817c43c64c2
 - Second-order candidates: 
 
-## 10. [5] India’s defence boom enters its next phase: Why BEL and Solar Industries are in focus
+## 13. [4] Kotak Nifty PSU Bank ETF: the Net Asset Value (per unit) of Kotak Mahindra Mutual Fund as on November 27, 2026 is Rs. 94.9383.
 
-- Time: 2026-11-29 11:52 IST
-- Source: ET Markets
-- Link: https://economictimes.indiatimes.com/markets/stocks/news/indias-defence-boom-enters-its-next-phase-why-bel-and-solar-industries-are-in-focus/articleshow/136261182.cms
-- Matched symbols: BEL
-- Keywords: enters/launches business
-- Thesis match: none
-- Score: 5
-- Alert id: a6ce93576c07
-- Second-order candidates: 
-
-## 11. [4] Siemens Energy India shares surge 6%; strong Q4 earnings, robust order outlook drive bullish brokerage calls
-
-- Time: 2026-11-30 11:47 IST
-- Source: Moneycontrol
-- Link: https://www.moneycontrol.com/news/business/markets/siemens-energy-india-shares-surge-6-strong-q4-earnings-robust-order-outlook-drive-bullish-brokerage-calls-14091479.html
-- Matched symbols: none
-- Keywords: results, guidance
-- Thesis match: none
-- Score: 4
-- Alert id: d5492589bd7c
-- Second-order candidates: 
-
-## 12. [4] Bajaj Finserv Mutual Fund - Bajaj Finserv Nifty 50 ETF: the Net Asset Value (per unit) of Bajaj Finserv Mutual Fund - Bajaj Finserv Nifty 50 ETF as on November 27, 2026 is Rs. 264.0253.
-
-- Time: 2026-11-30 10:02 IST
+- Time: 2026-11-30 12:50 IST
 - Source: NSE announcements
 - Link: 
-- Matched symbols: BAJAJFINSV
+- Matched symbols: KOTAKBANK
 - Keywords: none
 - Thesis match: none
 - Score: 4
-- Alert id: 51ac51e3cccd
+- Alert id: 62e473ea33d6
 - Second-order candidates: 
 
-## 13. [4] Bajaj Finserv Nifty 1D Rate Liquid ETF-Growth: the Net Asset Value (per unit) of Bajaj Finserv Mutual Fund - Bajaj Finserv Nifty 1D Rate Liquid ETF as on November 27, 2026 is Rs. 1109.7698.
+## 14. [4] Kotak Mutual Fund - Gold Exchange Traded Fund: the Net Asset Value (per unit) of Kotak Mutual Fund - Gold Exchange Traded Fund as on November 27, 2026 is Rs. 104.6809.
 
-- Time: 2026-11-30 10:02 IST
+- Time: 2026-11-30 12:50 IST
 - Source: NSE announcements
 - Link: 
-- Matched symbols: BAJAJFINSV
+- Matched symbols: KOTAKBANK
 - Keywords: none
 - Thesis match: none
 - Score: 4
-- Alert id: 1651076e0142
+- Alert id: 35e00c7d979a
 - Second-order candidates: 
 
-## 14. [4] BAJAJ FINSERV MUTUAL FUND - Bajaj Finserv BSE Top 10 Banks ETF: the Net Asset Value (per unit) of BAJAJ FINSERV MUTUAL FUND - Bajaj Finserv BSE Top 10 Banks ETF as on November 27, 2026 is Rs. 23.3932.
+## 15. [4] Kotak Nifty 50 ETF: the Net Asset Value (per unit) of Kotak Mahindra Mutual Fund-Kotak Nifty ETF as on November 27, 2026 is Rs. 284.7311.
 
-- Time: 2026-11-30 10:02 IST
+- Time: 2026-11-30 12:50 IST
 - Source: NSE announcements
 - Link: 
-- Matched symbols: BAJAJFINSV
+- Matched symbols: KOTAKBANK
 - Keywords: none
 - Thesis match: none
 - Score: 4
-- Alert id: 049bcb4842f4
-- Second-order candidates: 
-
-## 15. [4] Bajaj Finserv Mutual Fund - Bajaj Finserv Nifty Bank ETF: the Net Asset Value (per unit) of Bajaj Finserv Mutual Fund - Bajaj Finserv Nifty Bank ETF as on November 27, 2026 is Rs. 64.1714.
-
-- Time: 2026-11-30 10:02 IST
-- Source: NSE announcements
-- Link: 
-- Matched symbols: BAJAJFINSV
-- Keywords: none
-- Thesis match: none
-- Score: 4
-- Alert id: 194275810212
+- Alert id: 79641477e7e7
 - Second-order candidates: 
