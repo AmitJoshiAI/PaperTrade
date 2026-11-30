@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-11-30T19:48+05:30",
+ "generated_at": "2026-11-30T20:45+05:30",
  "feeds": [
   {
    "id": "nse",
    "name": "NSE announcements",
    "ok": true,
-   "items": 1189,
+   "items": 1226,
    "error": null,
    "optional": false,
-   "seconds": 0.2
+   "seconds": 1.4
   },
   {
    "id": "nse_results",
@@ -17,18 +17,18 @@
    "items": 3,
    "error": null,
    "optional": false,
-   "seconds": 0.4
+   "seconds": 0.9
   },
   {
    "id": "bse",
    "name": "BSE announcements",
    "ok": true,
-   "items": 98,
+   "items": 100,
    "error": null,
    "optional": false,
    "path": "cffi_api",
    "skipped": [],
-   "seconds": 1.9
+   "seconds": 2.7
   },
   {
    "id": "et_markets",
@@ -55,7 +55,7 @@
    "items": 35,
    "error": null,
    "optional": false,
-   "seconds": 0.2
+   "seconds": 0.4
   },
   {
    "id": "bl_markets",
@@ -64,7 +64,7 @@
    "items": 60,
    "error": null,
    "optional": false,
-   "seconds": 0.2
+   "seconds": 0.5
   },
   {
    "id": "moneycontrol",
@@ -77,7 +77,7 @@
    "skipped": [
     "curl_cffi RSS: ValueError: RSS stale (newest item 2024-04-23)"
    ],
-   "seconds": 1.5
+   "seconds": 1.1
   },
   {
    "id": "cnbc",
@@ -86,19 +86,441 @@
    "items": 30,
    "error": null,
    "optional": false,
-   "seconds": 0.4
+   "seconds": 0.2
   }
  ],
  "optional_unavailable": [],
  "quotes_checked": 54,
- "movers": 9,
+ "movers": 10,
  "quotes_error": null,
- "new_alerts": 165,
+ "new_alerts": 19,
  "high_score": 6,
  "seconds": 5.3,
  "theses": [],
  "watchlist_size": 54,
  "alerts": [
+  {
+   "id": "c43cd92fb655",
+   "kind": "price",
+   "time": "2026-11-30T20:45+05:30",
+   "source": "Yahoo quotes",
+   "headline": "CRWV +6.9% vs previous close (close 47.2, bar 2026-11-30)",
+   "summary": "Headlines this run: AI stocks crash: CoreWeave, SoftBank and SK Hynix plunge up to 69% from peaks | AI stocks crash: CoreWeave, SoftBank and SK Hynix plunge up to 69% from peaks",
+   "link": "https://finance.yahoo.com/quote/CRWV",
+   "symbols": [
+    "CRWV"
+   ],
+   "symbol_keys": [
+    "US:CRWV"
+   ],
+   "keywords": [
+    "price move"
+   ],
+   "moving": [
+    "CRWV"
+   ],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "change_pct": 6.91,
+   "volume_x": 0.29,
+   "first_seen": "2026-11-30T20:45+05:30"
+  },
+  {
+   "id": "d7d88eb44868",
+   "kind": "price",
+   "time": "2026-11-30T20:45+05:30",
+   "source": "Yahoo quotes",
+   "headline": "NBIS +7.9% vs previous close (close 96.54, bar 2026-11-30)",
+   "summary": "No matching headline in this run's feeds.",
+   "link": "https://finance.yahoo.com/quote/NBIS",
+   "symbols": [
+    "NBIS"
+   ],
+   "symbol_keys": [
+    "US:NBIS"
+   ],
+   "keywords": [
+    "price move"
+   ],
+   "moving": [
+    "NBIS"
+   ],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "change_pct": 7.91,
+   "volume_x": 0.33,
+   "first_seen": "2026-11-30T20:45+05:30"
+  },
+  {
+   "id": "89428617cd46",
+   "kind": "news",
+   "time": "2026-11-30T20:39+05:30",
+   "source": "NSE announcements",
+   "headline": "HDFC Bank Limited: change in Management",
+   "summary": "HDFC Bank Limited has informed the Exchange about change in Management |SUBJECT: Change in Management",
+   "link": "https://nsearchives.nseindia.com/corporate/HDFCBANK3_30112026203613_Stock_exchange_intimation_-_Srini_V.pdf",
+   "symbols": [
+    "HDFCBANK"
+   ],
+   "symbol_keys": [
+    "HDFCBANK"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-11-30T20:45+05:30"
+  },
+  {
+   "id": "c306a6e4af1d",
+   "kind": "news",
+   "time": "2026-11-30T20:37+05:30",
+   "source": "NSE announcements",
+   "headline": "BASF India Limited: Update-Acquisition/Scheme/Sale/Disposal-XBRL",
+   "summary": "BASF INDIA LIMITED has informed the Exchange regarding Update-Acquisition/Scheme/Sale/Disposal-XBRL |SUBJECT: Update-De-merger-XBRL",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_203_WebXMLFile_20261130_203730860.xml",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "M&A"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-11-30T20:45+05:30"
+  },
+  {
+   "id": "cbe89dedaf73",
+   "kind": "news",
+   "time": "2026-11-30T20:31+05:30",
+   "source": "BSE announcements",
+   "headline": "HDFC Bank Ltd: Announcement under Regulation 30 (LODR)-Change in Management",
+   "summary": "Company Update. Superannuation of Mr. Srinivasan Vaidyanathan, Chief Financial Officer of the Bank",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8e7b8326-b1a4-4195-bc42-788b891b4f00.pdf",
+   "symbols": [
+    "HDFCBANK"
+   ],
+   "symbol_keys": [
+    "HDFCBANK"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-11-30T20:45+05:30"
+  },
+  {
+   "id": "897b328fabdb",
+   "kind": "news",
+   "time": "2026-11-30T20:26+05:30",
+   "source": "BusinessLine",
+   "headline": "Maharashtra power discom eyes ₹10,000-crore IPO after turnaround",
+   "summary": "The IPO process is expected to be completed before March, subject to regulatory and other procedural requirements",
+   "link": "https://www.thehindubusinessline.com/markets/maharashtra-power-discom-eyes-10000-crore-ipo-after-turnaround/article71761259.ece",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "IPO"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-11-30T20:45+05:30"
+  },
+  {
+   "id": "1f1922f0a279",
+   "kind": "news",
+   "time": "2026-11-30T20:17+05:30",
+   "source": "NSE announcements",
+   "headline": "Ram Ratna Wires Limited: the completion of acquisition and termination of Joint Venture Agreement in respect of Epavo Electricals Private Limited.",
+   "summary": "Ram Ratna Wires Limited has informed the Exchange about the completion of acquisition and termination of Joint Venture Agreement in respect of Epavo Electricals Private Limited. |SUBJECT: Rescission/termination(s)",
+   "link": "https://nsearchives.nseindia.com/corporate/RAMRATNA_30112026201539_Epavo_-_RR_Board_Outcome_Termination.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "M&A"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-11-30T20:45+05:30"
+  },
+  {
+   "id": "1d18a7576f9a",
+   "kind": "news",
+   "time": "2026-11-30T20:16+05:30",
+   "source": "NSE announcements",
+   "headline": "Bliss GVS Pharma Limited: voting results.",
+   "summary": "Bliss GVS Pharma Limited has submitted the Exchange a copy Srutinizers report of Postal Ballot. Further, the company has informed the Exchange regarding voting results. |SUBJECT: Shareholders meeting",
+   "link": "https://nsearchives.nseindia.com/corporate/BLISSGVS_30112026201559_Covering_Letter_Scrutinizer_Report_sd_upload.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-11-30T20:45+05:30"
+  },
+  {
+   "id": "486b9205928f",
+   "kind": "news",
+   "time": "2026-11-30T20:16+05:30",
+   "source": "BSE announcements",
+   "headline": "Milestone Furniture Ltd: Audited Financial Results For The Year Ended 31St March 2026",
+   "summary": "Result. Audited Financial Results for the year ended 31st March 2026",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/78d944ad-59d1-45d2-84ef-3269fe604abc.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-11-30T20:45+05:30"
+  },
+  {
+   "id": "19ef596df959",
+   "kind": "news",
+   "time": "2026-11-30T20:16+05:30",
+   "source": "BSE announcements",
+   "headline": "POWERGRID Infrastructure Investment Trust: Reg 23(5)(i): Disclosure of material issue",
+   "summary": "Others. POWERGRID Infrastructure Investment Trust has informed the Exchange regarding Disclosure of material issue",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ff3441aa-272a-4c20-bd50-a1be99b90e7e.pdf",
+   "symbols": [
+    "POWERGRID"
+   ],
+   "symbol_keys": [
+    "POWERGRID"
+   ],
+   "keywords": [],
+   "moving": [
+    "POWERGRID"
+   ],
+   "score": 6,
+   "high": true,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-11-30T20:45+05:30"
+  },
+  {
+   "id": "65c31f15bd25",
+   "kind": "news",
+   "time": "2026-11-30T20:15+05:30",
+   "source": "NSE announcements",
+   "headline": "POWERGRID Infrastructure Investment Trust: 'Change in Directorate of POWERGRID Unchahar Transmission Limited, the Investment Manager to POWERGRID Infrastructure Investment Trust regarding'.",
+   "summary": "POWERGRID Infrastructure Investment Trust has informed the Exchange regarding 'Change in Directorate of POWERGRID Unchahar Transmission Limited, the Investment Manager to POWERGRID Infrastructure Investment Trust regarding'. |SUBJECT: Updat",
+   "link": "https://nsearchives.nseindia.com/corporate/PGINVIT_30112026201453_INTIMATION.pdf",
+   "symbols": [
+    "POWERGRID"
+   ],
+   "symbol_keys": [
+    "POWERGRID"
+   ],
+   "keywords": [],
+   "moving": [
+    "POWERGRID"
+   ],
+   "score": 6,
+   "high": true,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-11-30T20:45+05:30"
+  },
+  {
+   "id": "86fcde3648ce",
+   "kind": "news",
+   "time": "2026-11-30T20:09+05:30",
+   "source": "NSE announcements",
+   "headline": "Axis Bank Limited: Presentation",
+   "summary": "Axis Bank Limited has informed the Exchange about Presentation |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
+   "link": "https://nsearchives.nseindia.com/corporate/AXISBANK1_30112026200926_Schedule_of_Investor_Analyst_MeetSigned.pdf",
+   "symbols": [
+    "AXISBANK"
+   ],
+   "symbol_keys": [
+    "AXISBANK"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-11-30T20:45+05:30"
+  },
+  {
+   "id": "0a16cfbfc9d4",
+   "kind": "news",
+   "time": "2026-11-30T20:09+05:30",
+   "source": "NSE announcements",
+   "headline": "HEG Advanced Materials Limited: voting results.",
+   "summary": "HEG Advanced Materials Limited has submitted the Exchange a copy Srutinizers report of Postal Ballot. Further, the company has informed the Exchange regarding voting results. |SUBJECT: Shareholders meeting",
+   "link": "https://nsearchives.nseindia.com/corporate/HEGAM_30112026200859_1StEX_Voting_results_30112026.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-11-30T20:45+05:30"
+  },
+  {
+   "id": "73542f6a5631",
+   "kind": "news",
+   "time": "2026-11-30T20:07+05:30",
+   "source": "BSE announcements",
+   "headline": "Bliss GVS Pharma Ltd: Shareholder Meeting / Postal Ballot-Outcome of Postal Ballot",
+   "summary": "AGM/EGM. Please find enclosed herewith the Voting Results of the Postal Ballot Notice dated October 01, 2026 alongwith the Scrutinizer Report.",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0ca098c1-dd9f-438b-bc6d-ac581d1b9041.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-11-30T20:45+05:30"
+  },
+  {
+   "id": "97a6d21aa036",
+   "kind": "news",
+   "time": "2026-11-30T20:05+05:30",
+   "source": "NSE announcements",
+   "headline": "ETERNAL LIMITED: Schedule of Analysts or Institutional Investors Meet",
+   "summary": "ETERNAL LIMITED has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/SAIIM_19405_WebXMLFile_20261130_200523238.xml",
+   "symbols": [
+    "ETERNAL"
+   ],
+   "symbol_keys": [
+    "ETERNAL"
+   ],
+   "keywords": [],
+   "moving": [
+    "ETERNAL"
+   ],
+   "score": 6,
+   "high": true,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-11-30T20:45+05:30"
+  },
+  {
+   "id": "1cfc0786dff5",
+   "kind": "news",
+   "time": "2026-11-30T20:01+05:30",
+   "source": "NSE announcements",
+   "headline": "ETERNAL LIMITED: schedule of participation in investor group meeting.",
+   "summary": "Eternal Limited has informed the exchange about schedule of participation in investor group meeting. |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
+   "link": "https://nsearchives.nseindia.com/corporate/ZOMATO_30112026200014_DraftInvestorcallintimationNovember_2026signed.pdf",
+   "symbols": [
+    "ETERNAL"
+   ],
+   "symbol_keys": [
+    "ETERNAL"
+   ],
+   "keywords": [],
+   "moving": [
+    "ETERNAL"
+   ],
+   "score": 6,
+   "high": true,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-11-30T20:45+05:30"
+  },
+  {
+   "id": "23db51e7e76b",
+   "kind": "news",
+   "time": "2026-11-30T20:01+05:30",
+   "source": "BSE announcements",
+   "headline": "Eternal Ltd: Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+   "summary": "Company Update. Eternal Limited has informed the exchange about schedule of participation in the investor group meeting.",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6d68c58f-64c1-418f-9981-6bf94b0d83e8.pdf",
+   "symbols": [
+    "ETERNAL"
+   ],
+   "symbol_keys": [
+    "ETERNAL"
+   ],
+   "keywords": [],
+   "moving": [
+    "ETERNAL"
+   ],
+   "score": 6,
+   "high": true,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-11-30T20:45+05:30"
+  },
+  {
+   "id": "4340cdebd58c",
+   "kind": "news",
+   "time": "2026-11-30T20:01+05:30",
+   "source": "BSE announcements",
+   "headline": "HEG Advanced Materials Ltd: Shareholder Meeting / Postal Ballot-Outcome of Postal Ballot",
+   "summary": "AGM/EGM. Voting Results",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/796c3225-e82b-40b5-8cc1-cfa1b48ec379.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-11-30T20:45+05:30"
+  },
+  {
+   "id": "3bfbf9b8a96f",
+   "kind": "news",
+   "time": "2026-11-30T19:59+05:30",
+   "source": "BSE announcements",
+   "headline": "Ram Ratna Wires Ltd-$: Announcement under Regulation 30 (LODR)-Memorandum of Understanding /Agreements",
+   "summary": "Company Update. Enclosed herewith the intimation under Regulation 30 of the SEBI(Listing Obligation and Disclosure Requirements) Regulations, 2015 about the completion of acquisition and termination of ....",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0e629120-bda8-459a-88f7-40ac96205eb0.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "M&A"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-11-30T20:45+05:30"
+  },
   {
    "id": "a04f13fda814",
    "kind": "news",
@@ -219,7 +641,7 @@
    "time": "2026-11-30T19:48+05:30",
    "source": "Yahoo quotes",
    "headline": "ETERNAL +5.2% vs previous close (close 381.8, bar 2026-11-30)",
-   "summary": "No matching headline in this run's feeds.",
+   "summary": "Headlines this run: ETERNAL LIMITED: Schedule of Analysts or Institutional Investors Meet | ETERNAL LIMITED: schedule of participation in investor group meeting. | Eternal Ltd: Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
    "link": "https://finance.yahoo.com/quote/ETERNAL.NS",
    "symbols": [
     "ETERNAL"
@@ -331,7 +753,7 @@
    "time": "2026-11-30T19:48+05:30",
    "source": "Yahoo quotes",
    "headline": "POWERGRID +4.3% vs previous close (close 279.75, bar 2026-11-30)",
-   "summary": "Headlines this run: Power Grid Corporation of India Limited: Change in Corporate Office address of Registrar and Share Transfer Agent (RTA) | Power Grid Corporation of India Limited: change in Senior Management (Cessation) | Power Grid Corporation of India Ltd: Change In Corporate Office Address Of Registrar And Share Transfer Agent (RTA)",
+   "summary": "Headlines this run: POWERGRID Infrastructure Investment Trust: 'Change in Directorate of POWERGRID Unchahar Transmission Limited, the Investment Manager to POWERGRID Infrastructure Investment Trust regarding'. | Power Grid Corporation of India Limited: Change in Corporate Office address of Registrar and Share Transfer Agent (RTA) | Power Grid Corporation of India Limited: change in Senior Management (Cessation)",
    "link": "https://finance.yahoo.com/quote/POWERGRID.NS",
    "symbols": [
     "POWERGRID"
@@ -2876,392 +3298,6 @@
    "headline": "Vineet Laboratories Limited: Proceedings of Annual General Meeting held on November 30, 2026. Further, the company has submitted the Exchange a copy of Srutinizers report along with voting results.",
    "summary": "Vineet Laboratories Limited has informed the Exchange regarding Proceedings of Annual General Meeting held on November 30, 2026. Further, the company has submitted the Exchange a copy of Srutinizers report along with voting results. |SUBJEC",
    "link": "https://nsearchives.nseindia.com/corporate/VINEETLAB_30112026153145_NSE.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-11-30T19:48+05:30"
-  },
-  {
-   "id": "610a6dac1548",
-   "kind": "news",
-   "time": "2026-11-30T15:27+05:30",
-   "source": "NSE announcements",
-   "headline": "BF Utilities Limited: voting results.",
-   "summary": "BF Utilities Limited has submitted the Exchange a copy Srutinizers report of Annual General Meeting held on November 28, 2026. Further, the company has informed the Exchange regarding voting results. |SUBJECT: Shareholders meeting",
-   "link": "https://nsearchives.nseindia.com/corporate/BFUTILITIE_30112026152657_Voting_Results_BFUL_28112026.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-11-30T19:48+05:30"
-  },
-  {
-   "id": "cb7add550dcf",
-   "kind": "news",
-   "time": "2026-11-30T15:12+05:30",
-   "source": "NSE announcements",
-   "headline": "Akme Fintrade (India) Limited: Catalyst Trusteeship Limited has informed the exchange for Akme Fintrade (India) Limited regarding Security Cover Certificate of ISIN INE916Y07065 for Q2 for the FY 2026-2027",
-   "summary": "Catalyst Trusteeship Limited has informed the exchange for Akme Fintrade (India) Limited regarding Security Cover Certificate of ISIN INE916Y07065 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "link": "https://nsearchives.nseindia.com/corporate/CTL_30112026151205_SCC_Akme_Sep_2026_Covering_plus_Annexure_I.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-11-30T19:48+05:30"
-  },
-  {
-   "id": "4731387bf430",
-   "kind": "news",
-   "time": "2026-11-30T15:12+05:30",
-   "source": "NSE announcements",
-   "headline": "Akme Fintrade (India) Limited: Catalyst Trusteeship Limited has informed the exchange for Akme Fintrade (India) Limited regarding Security Cover Certificate of ISIN INE916Y07057 for Q2 for the FY 2026-2027",
-   "summary": "Catalyst Trusteeship Limited has informed the exchange for Akme Fintrade (India) Limited regarding Security Cover Certificate of ISIN INE916Y07057 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "link": "https://nsearchives.nseindia.com/corporate/CTL_30112026151205_SCC_Akme_Sep_2026_Covering_plus_Annexure_I.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-11-30T19:48+05:30"
-  },
-  {
-   "id": "5b1cb8559697",
-   "kind": "news",
-   "time": "2026-11-30T15:12+05:30",
-   "source": "NSE announcements",
-   "headline": "Akme Fintrade (India) Limited: Catalyst Trusteeship Limited has informed the exchange for Akme Fintrade (India) Limited regarding Security Cover Certificate of ISIN INE916Y07040 for Q2 for the FY 2026-2027",
-   "summary": "Catalyst Trusteeship Limited has informed the exchange for Akme Fintrade (India) Limited regarding Security Cover Certificate of ISIN INE916Y07040 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "link": "https://nsearchives.nseindia.com/corporate/CTL_30112026151205_SCC_Akme_Sep_2026_Covering_plus_Annexure_I.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-11-30T19:48+05:30"
-  },
-  {
-   "id": "c811e90c299c",
-   "kind": "news",
-   "time": "2026-11-30T15:12+05:30",
-   "source": "NSE announcements",
-   "headline": "Akme Fintrade (India) Limited: Catalyst Trusteeship Limited has informed the exchange for Akme Fintrade (India) Limited regarding Security Cover Certificate of ISIN INE916Y07032 for Q2 for the FY 2026-2027",
-   "summary": "Catalyst Trusteeship Limited has informed the exchange for Akme Fintrade (India) Limited regarding Security Cover Certificate of ISIN INE916Y07032 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "link": "https://nsearchives.nseindia.com/corporate/CTL_30112026151205_SCC_Akme_Sep_2026_Covering_plus_Annexure_I.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-11-30T19:48+05:30"
-  },
-  {
-   "id": "b57fb1f5a019",
-   "kind": "news",
-   "time": "2026-11-30T15:12+05:30",
-   "source": "NSE announcements",
-   "headline": "Akme Fintrade (India) Limited: Catalyst Trusteeship Limited has informed the exchange for Akme Fintrade (India) Limited regarding Security Cover Certificate of ISIN INE916Y07073 for Q2 for the FY 2026-2027",
-   "summary": "Catalyst Trusteeship Limited has informed the exchange for Akme Fintrade (India) Limited regarding Security Cover Certificate of ISIN INE916Y07073 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "link": "https://nsearchives.nseindia.com/corporate/CTL_30112026151205_SCC_Akme_Sep_2026_Covering_plus_Annexure_I.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-11-30T19:48+05:30"
-  },
-  {
-   "id": "2de16323ad86",
-   "kind": "news",
-   "time": "2026-11-30T15:11+05:30",
-   "source": "ET Markets",
-   "headline": "IPO lock-in expiry: 26 companies to see nearly 199 million shares unlock in Dec 2026",
-   "summary": "Nearly 199 million shares across 26 companies will become eligible for trading in December as pre-listing shareholder lock-in periods expire. Mahanadi Coalfields, NSE, Hero Motors and others feature among the major unlocks.",
-   "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-lock-in-expiry-26-companies-to-see-nearly-199-million-shares-unlock-in-dec-2026/slideshow/136290310.cms",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-11-30T19:48+05:30"
-  },
-  {
-   "id": "7df38ac9f1af",
-   "kind": "news",
-   "time": "2026-11-30T15:10+05:30",
-   "source": "NSE announcements",
-   "headline": "Zydus Lifesciences Limited: Acquisition (including agreement to acquire)",
-   "summary": "ZYDUS LIFESCIENCES LIMITED has informed the Exchange regarding Acquisition (including agreement to acquire) |SUBJECT: Acquisition (including agreement to acquire)-XBRL",
-   "link": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_1852_WebXMLFile_20261130_151056729.xml",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "M&A"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-11-30T19:48+05:30"
-  },
-  {
-   "id": "d5ab6636e3b0",
-   "kind": "news",
-   "time": "2026-11-30T15:09+05:30",
-   "source": "NSE announcements",
-   "headline": "Karnika Industries Limited: voting results.",
-   "summary": "Karnika Industries Limited has submitted the Exchange a copy Srutinizers report of Postal Ballot. Further, the company has informed the Exchange regarding voting results. |SUBJECT: Shareholders meeting",
-   "link": "https://nsearchives.nseindia.com/corporate/KARNIKA_30112026150825_Final_Outcome_of_Postal_Ballot.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-11-30T19:48+05:30"
-  },
-  {
-   "id": "c2978251e913",
-   "kind": "news",
-   "time": "2026-11-30T15:09+05:30",
-   "source": "Business Standard",
-   "headline": "Retail traders chase leveraged bets on APL Apollo, Tata Steel amid selloff",
-   "summary": "Margin funding in APL Apollo surged fivefold to ₹550 crore and rose 55% in Tata Steel as both stocks shed nearly $4 billion in market value last week",
-   "link": "https://www.business-standard.com/markets/news/retail-traders-chase-leveraged-bets-on-apl-apollo-tata-steel-amid-selloff-126113000623_1.html",
-   "symbols": [
-    "TATASTEEL"
-   ],
-   "symbol_keys": [
-    "TATASTEEL"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-11-30T19:48+05:30"
-  },
-  {
-   "id": "43926821ec19",
-   "kind": "news",
-   "time": "2026-11-30T15:06+05:30",
-   "source": "NSE announcements",
-   "headline": "Lloyds Metals And Energy Limited: Acquisition (including agreement to acquire)",
-   "summary": "Lloyds Metals and Energy Limited has informed the Exchange regarding Acquisition (including agreement to acquire) |SUBJECT: Acquisition (including agreement to acquire)-XBRL",
-   "link": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_21270_WebXMLFile_20261130_150608234.xml",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "M&A"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-11-30T19:48+05:30"
-  },
-  {
-   "id": "adbe26d51df7",
-   "kind": "news",
-   "time": "2026-11-30T14:49+05:30",
-   "source": "NSE announcements",
-   "headline": "Sun Pharma Advanced Research Company Limited: Newspaper Advertisement about Postal Ballot/ E- voting",
-   "summary": "Newspaper Advertisement about Postal Ballot/ E- voting |SUBJECT: Copy of Newspaper Publication",
-   "link": "https://nsearchives.nseindia.com/corporate/SPARC_30112026144847_Intimation30112026.pdf",
-   "symbols": [
-    "SUNPHARMA"
-   ],
-   "symbol_keys": [
-    "SUNPHARMA"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-11-30T19:48+05:30"
-  },
-  {
-   "id": "f7affa34cc58",
-   "kind": "news",
-   "time": "2026-11-30T14:48+05:30",
-   "source": "Business Standard",
-   "headline": "Zydus Lifesciences gains 2% on inking deal to acquire Swiss-based Sintetica",
-   "summary": "Zydus Pharmaceuticals UK, a subsidiary of Zydus Lifesciences, has entered into an agreement with Ardian & other shareholders to acquire 100% of equity and control of Sintetica for Swiss franc 190 mn.",
-   "link": "https://www.business-standard.com/markets/news/zydus-lifesciences-gains-2-on-inking-deal-to-acquire-swiss-based-sintetica-126113000583_1.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "M&A"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-11-30T19:48+05:30"
-  },
-  {
-   "id": "2aaa74793b26",
-   "kind": "news",
-   "time": "2026-11-30T14:48+05:30",
-   "source": "BusinessLine",
-   "headline": "Ujala Cygnus picks up stake in Ludhiana’s Deep Hospital",
-   "summary": "Ujala Cygnus buys equity in Ludhiana’s Deep Hospital, expanding beds to 350–500, funding upgrades, and broadening North Indian healthcare reach",
-   "link": "https://www.thehindubusinessline.com/markets/stock-markets/ujala-cygnus-picks-up-stake-in-ludhianas-deep-hospital/article71760312.ece",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "stake sale"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-11-30T19:48+05:30"
-  },
-  {
-   "id": "241231b7544c",
-   "kind": "news",
-   "time": "2026-11-30T14:45+05:30",
-   "source": "NSE announcements",
-   "headline": "L&T Finance Limited: Record Date Updates",
-   "summary": "Record Date Updates |SUBJECT: Record Date Updates",
-   "link": "https://nsearchives.nseindia.com/content/debt/WDM/ltfinance_30112026144512_LTF_RecordDate_20261130_NSE.pdf",
-   "symbols": [
-    "LT"
-   ],
-   "symbol_keys": [
-    "LT"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-11-30T19:48+05:30"
-  },
-  {
-   "id": "8ef9e2f6efd2",
-   "kind": "news",
-   "time": "2026-11-30T14:42+05:30",
-   "source": "NSE announcements",
-   "headline": "Opal Luxury Time Products Limited: Board Meeting to be held on 04-Dec-2026 to inter-alia consider and approve the Audited Financial results of the Company for the Yearly ended March 2022 .",
-   "summary": "Opal Luxury Time Products Limited has informed the Exchange about Board Meeting to be held on 04-Dec-2026 to inter-alia consider and approve the Audited Financial results of the Company for the Yearly ended March 2022 . |SUBJECT: Board Meet",
-   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_6776_WebXMLFile_20261130_144210278.xml",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-11-30T19:48+05:30"
-  },
-  {
-   "id": "97218ce3e0ad",
-   "kind": "news",
-   "time": "2026-11-30T14:41+05:30",
-   "source": "NSE announcements",
-   "headline": "Opal Luxury Time Products Limited: Board Meeting to be held on 04-Dec-2026 to inter-alia consider and approve the Audited Financial results of the Company for the Yearly ended March 2023 .",
-   "summary": "Opal Luxury Time Products Limited has informed the Exchange about Board Meeting to be held on 04-Dec-2026 to inter-alia consider and approve the Audited Financial results of the Company for the Yearly ended March 2023 . |SUBJECT: Board Meet",
-   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_6776_WebXMLFile_20261130_144137476.xml",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-11-30T19:48+05:30"
-  },
-  {
-   "id": "7465e76ee90a",
-   "kind": "news",
-   "time": "2026-11-30T14:41+05:30",
-   "source": "NSE announcements",
-   "headline": "Opal Luxury Time Products Limited: Board Meeting to be held on 04-Dec-2026 to inter-alia consider and approve the Audited Financial results of the Company for the Yearly ended March 2024 .",
-   "summary": "Opal Luxury Time Products Limited has informed the Exchange about Board Meeting to be held on 04-Dec-2026 to inter-alia consider and approve the Audited Financial results of the Company for the Yearly ended March 2024 . |SUBJECT: Board Meet",
-   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_6776_WebXMLFile_20261130_144105049.xml",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-11-30T19:48+05:30"
-  },
-  {
-   "id": "23221b88e2ee",
-   "kind": "news",
-   "time": "2026-11-30T14:40+05:30",
-   "source": "NSE announcements",
-   "headline": "Opal Luxury Time Products Limited: Board Meeting to be held on 04-Dec-2026 to inter-alia consider and approve the Audited Financial results of the Company for the Yearly ended March 2025 .",
-   "summary": "Opal Luxury Time Products Limited has informed the Exchange about Board Meeting to be held on 04-Dec-2026 to inter-alia consider and approve the Audited Financial results of the Company for the Yearly ended March 2025 . |SUBJECT: Board Meet",
-   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_6776_WebXMLFile_20261130_144031597.xml",
    "symbols": [],
    "symbol_keys": [],
    "keywords": [

@@ -1,7 +1,7 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-11-30 19:48 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
-Quotes: 54 symbols checked, 9 moving.
+Generated 2026-11-30 20:45 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
+Quotes: 54 symbols checked, 10 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
 
@@ -29,7 +29,67 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: ed7b8569f99d
 - Second-order candidates: False match: scanner tagged COALINDIA, but the filing is BEML's own order receipt; the order is likely mining/rail equipment, so Coal India is at most a customer-side link and no second-order view is supportable without reading the PDF terms.
 
-## 3. [6 HIGH] ‘APL Apollo deal is earnings dilutive’: HSBC downgrades Tata Steel to ‘Hold’, slashes target price by 29%
+## 3. [6 HIGH] POWERGRID Infrastructure Investment Trust: Reg 23(5)(i): Disclosure of material issue
+
+- Time: 2026-11-30 20:16 IST
+- Source: BSE announcements
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/ff3441aa-272a-4c20-bd50-a1be99b90e7e.pdf
+- Matched symbols: POWERGRID (moving today: POWERGRID)
+- Keywords: none
+- Thesis match: none
+- Score: 6
+- Alert id: 19ef596df959
+- Second-order candidates: 
+
+## 4. [6 HIGH] POWERGRID Infrastructure Investment Trust: 'Change in Directorate of POWERGRID Unchahar Transmission Limited, the Investment Manager to POWERGRID Infrastructure Investment Trust regarding'.
+
+- Time: 2026-11-30 20:15 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.com/corporate/PGINVIT_30112026201453_INTIMATION.pdf
+- Matched symbols: POWERGRID (moving today: POWERGRID)
+- Keywords: none
+- Thesis match: none
+- Score: 6
+- Alert id: 65c31f15bd25
+- Second-order candidates: 
+
+## 5. [6 HIGH] ETERNAL LIMITED: Schedule of Analysts or Institutional Investors Meet
+
+- Time: 2026-11-30 20:05 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.com/corporate/xbrl/SAIIM_19405_WebXMLFile_20261130_200523238.xml
+- Matched symbols: ETERNAL (moving today: ETERNAL)
+- Keywords: none
+- Thesis match: none
+- Score: 6
+- Alert id: 97a6d21aa036
+- Second-order candidates: 
+
+## 6. [6 HIGH] ETERNAL LIMITED: schedule of participation in investor group meeting.
+
+- Time: 2026-11-30 20:01 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.com/corporate/ZOMATO_30112026200014_DraftInvestorcallintimationNovember_2026signed.pdf
+- Matched symbols: ETERNAL (moving today: ETERNAL)
+- Keywords: none
+- Thesis match: none
+- Score: 6
+- Alert id: 1cfc0786dff5
+- Second-order candidates: 
+
+## 7. [6 HIGH] Eternal Ltd: Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation
+
+- Time: 2026-11-30 20:01 IST
+- Source: BSE announcements
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/6d68c58f-64c1-418f-9981-6bf94b0d83e8.pdf
+- Matched symbols: ETERNAL (moving today: ETERNAL)
+- Keywords: none
+- Thesis match: none
+- Score: 6
+- Alert id: 23db51e7e76b
+- Second-order candidates: 
+
+## 8. [6 HIGH] ‘APL Apollo deal is earnings dilutive’: HSBC downgrades Tata Steel to ‘Hold’, slashes target price by 29%
 
 - Time: 2026-11-30 19:48 IST
 - Source: Moneycontrol
@@ -41,7 +101,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 7784051e5fe9
 - Second-order candidates: 
 
-## 4. [6 HIGH] Power Grid Corporation of India Limited: Change in Corporate Office address of Registrar and Share Transfer Agent (RTA)
+## 9. [6 HIGH] Power Grid Corporation of India Limited: Change in Corporate Office address of Registrar and Share Transfer Agent (RTA)
 
 - Time: 2026-11-30 19:15 IST
 - Source: NSE announcements
@@ -53,7 +113,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 156eded0f246
 - Second-order candidates: 
 
-## 5. [6 HIGH] Power Grid Corporation of India Limited: change in Senior Management (Cessation)
+## 10. [6 HIGH] Power Grid Corporation of India Limited: change in Senior Management (Cessation)
 
 - Time: 2026-11-30 19:13 IST
 - Source: NSE announcements
@@ -65,7 +125,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 410adceb7e5c
 - Second-order candidates: 
 
-## 6. [6 HIGH] Adani Enterprises Limited: Change in Directors/KMP/SMP/Auditor/RTA
+## 11. [6 HIGH] Adani Enterprises Limited: Change in Directors/KMP/SMP/Auditor/RTA
 
 - Time: 2026-11-30 19:03 IST
 - Source: NSE announcements
@@ -77,7 +137,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: e226b60628c2
 - Second-order candidates: 
 
-## 7. [6 HIGH] Power Grid Corporation of India Ltd: Change In Corporate Office Address Of Registrar And Share Transfer Agent (RTA)
+## 12. [6 HIGH] Power Grid Corporation of India Ltd: Change In Corporate Office Address Of Registrar And Share Transfer Agent (RTA)
 
 - Time: 2026-11-30 19:02 IST
 - Source: BSE announcements
@@ -89,7 +149,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 800ddc1bf446
 - Second-order candidates: 
 
-## 8. [6 HIGH] Adani Enterprises Limited: Change in Director(s) of the company.
+## 13. [6 HIGH] Adani Enterprises Limited: Change in Director(s) of the company.
 
 - Time: 2026-11-30 18:59 IST
 - Source: NSE announcements
@@ -101,7 +161,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 6b6a673fc3a3
 - Second-order candidates: 
 
-## 9. [6 HIGH] Adani Enterprises Ltd: Announcement under Regulation 30 (LODR)-Change in Directorate
+## 14. [6 HIGH] Adani Enterprises Ltd: Announcement under Regulation 30 (LODR)-Change in Directorate
 
 - Time: 2026-11-30 18:55 IST
 - Source: BSE announcements
@@ -113,7 +173,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 0c1cc674763a
 - Second-order candidates: 
 
-## 10. [6 HIGH] Power Grid Corporation of India Ltd: Announcement under Regulation 30 (LODR)-Change in Management
+## 15. [6 HIGH] Power Grid Corporation of India Ltd: Announcement under Regulation 30 (LODR)-Change in Management
 
 - Time: 2026-11-30 18:52 IST
 - Source: BSE announcements
@@ -123,64 +183,4 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: adfa64182ce7
-- Second-order candidates: 
-
-## 11. [6 HIGH] Shriram Finance Limited: voting results.
-
-- Time: 2026-11-30 17:32 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.com/corporate/Mathew_30112026173223_BSENSEPostalBallotResultsNov26.pdf
-- Matched symbols: SHRIRAMFIN
-- Keywords: results
-- Thesis match: none
-- Score: 6
-- Alert id: 6a456f180985
-- Second-order candidates: 
-
-## 12. [6 HIGH] ICICI Bank Limited: 'Intimation regarding shifting of Corporate Office of the RTA of the Bank'.
-
-- Time: 2026-11-30 17:25 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.com/corporate/ICICI2022_30112026172135_NSEBSE_30112026.pdf
-- Matched symbols: ICICIBANK (moving today: ICICIBANK)
-- Keywords: none
-- Thesis match: none
-- Score: 6
-- Alert id: afeee135c1d3
-- Second-order candidates: 
-
-## 13. [6 HIGH] Grasim Industries Limited: Acquisition (including agreement to acquire)
-
-- Time: 2026-11-30 16:29 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_1234_WebXMLFile_20261130_162901582.xml
-- Matched symbols: GRASIM
-- Keywords: M&A
-- Thesis match: none
-- Score: 6
-- Alert id: 7a2d75d95a7d
-- Second-order candidates: 
-
-## 14. [6 HIGH] Grasim Industries Limited: Acquisition of equity shares of Aditya Birla Capital Limited, listed subsidiary of the Company
-
-- Time: 2026-11-30 16:13 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.com/corporate/GRASIM_30112026161319_SEIntimationABCL.pdf
-- Matched symbols: GRASIM
-- Keywords: M&A
-- Thesis match: none
-- Score: 6
-- Alert id: 85cfc2348e16
-- Second-order candidates: 
-
-## 15. [6 HIGH] NTPC Limited: Change in Directors/KMP/SMP/Auditor/RTA
-
-- Time: 2026-11-30 15:43 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.com/corporate/xbrl/CIM_2249_WebXMLFile_20261130_154356789.xml
-- Matched symbols: NTPC (moving today: NTPC)
-- Keywords: none
-- Thesis match: none
-- Score: 6
-- Alert id: e25c231147fe
 - Second-order candidates: 
