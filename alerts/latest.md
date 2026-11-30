@@ -1,7 +1,7 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-11-30 13:53 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
-Quotes: 54 symbols checked, 1 moving.
+Generated 2026-11-30 19:48 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
+Quotes: 54 symbols checked, 9 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
 
@@ -29,158 +29,158 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: ed7b8569f99d
 - Second-order candidates: False match: scanner tagged COALINDIA, but the filing is BEML's own order receipt; the order is likely mining/rail equipment, so Coal India is at most a customer-side link and no second-order view is supportable without reading the PDF terms.
 
-## 3. [6 HIGH] British American Tobacco completes ITC Hotels exit; block deal proceeds to reduce debt
+## 3. [6 HIGH] ‘APL Apollo deal is earnings dilutive’: HSBC downgrades Tata Steel to ‘Hold’, slashes target price by 29%
 
-- Time: 2026-11-30 13:53 IST
+- Time: 2026-11-30 19:48 IST
 - Source: Moneycontrol
-- Link: https://www.moneycontrol.com/news/business/companies/british-american-tobacco-completes-itc-hotels-exit-block-deal-proceeds-to-reduce-debt-14091690.html
-- Matched symbols: ITC
-- Keywords: block deal
+- Link: https://www.moneycontrol.com/news/business/markets/apl-apollo-deal-is-earnings-dilutive-hsbc-downgrades-tata-steel-to-hold-target-price-slashed-by-29-14091740.html
+- Matched symbols: TATASTEEL
+- Keywords: results, rating
 - Thesis match: none
 - Score: 6
-- Alert id: 9bc4ae64ce26
+- Alert id: 7784051e5fe9
 - Second-order candidates: 
 
-## 4. [6 HIGH] ITC Hotels shares jumps 8% after BAT’s ₹2,367 cr block deal exit
+## 4. [6 HIGH] Power Grid Corporation of India Limited: Change in Corporate Office address of Registrar and Share Transfer Agent (RTA)
 
-- Time: 2026-11-30 10:47 IST
-- Source: BusinessLine
-- Link: https://www.thehindubusinessline.com/markets/stock-markets/itc-hotels-jumps-nearly-8-after-bats-2367-crore-block-deal-exit/article71759841.ece
-- Matched symbols: ITC
-- Keywords: block deal
-- Thesis match: none
-- Score: 6
-- Alert id: 7e7a19a98e92
-- Second-order candidates: Winner: same event as [21ad44c0da79]; ITC Hotels holders as the block absorbs BAT supply, and ITC (largest holder) as the overhang clears. / Losers: none clear - BAT is a willing seller. / Catalyst: surprise - block deal already done; further BAT sell-downs possible but undated. / Thesis fit: none (no draft: move already in prices, duplicate coverage)
-
-## 5. [6 HIGH] ITC Hotels shares jump 9% as shares change hands in ₹2,367-cr block deal
-
-- Time: 2026-11-30 09:56 IST
-- Source: Business Standard
-- Link: https://www.business-standard.com/markets/news/itc-hotels-shares-jump-9-as-shares-change-hands-in-2-367-cr-block-deal-126113000189_1.html
-- Matched symbols: ITC
-- Keywords: block deal
-- Thesis match: none
-- Score: 6
-- Alert id: 96e0f4f7be3e
-- Second-order candidates: Winner: same event as [21ad44c0da79]; see that note. / Losers: none clear. / Catalyst: surprise - same block deal, earlier intraday report. / Thesis fit: none
-
-## 6. [6 HIGH] Nomura picks ITC, Tata Consumer, Lenskart among top consumer bets for 2027, flags rural demand risks
-
-- Time: 2026-11-30 09:47 IST
-- Source: Moneycontrol
-- Link: https://www.moneycontrol.com/news/business/stocks/nomura-picks-itc-tata-consumer-lenskart-among-top-consumer-bets-for-2027-flags-rural-demand-risks-14091462.html
-- Matched symbols: TATACONSUM, ITC
+- Time: 2026-11-30 19:15 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.com/corporate/POWERGRID1_30112026191508_BSENSERTAChange30112026.pdf
+- Matched symbols: POWERGRID (moving today: POWERGRID)
 - Keywords: none
 - Thesis match: none
 - Score: 6
-- Alert id: c9978d288363
-- Second-order candidates: False match: broker top-picks round-up for 2027 (no company event); no second-order read.
+- Alert id: 156eded0f246
+- Second-order candidates: 
 
-## 7. [6 HIGH] ITC Hotels shares surge 6.5% after Rs 2,367-crore block deal; BAT likely exits, ITC gains
+## 5. [6 HIGH] Power Grid Corporation of India Limited: change in Senior Management (Cessation)
 
-- Time: 2026-11-30 09:47 IST
-- Source: Moneycontrol
-- Link: https://www.moneycontrol.com/news/business/markets/itc-hotels-shares-surge-6-5-after-rs-2-367-crore-block-deal-bat-likely-exits-itc-gains-14091426.html
-- Matched symbols: ITC
-- Keywords: block deal
+- Time: 2026-11-30 19:13 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.com/corporate/POWERGRID1_30112026191313_BSENSEReg30dt30112026v1.pdf
+- Matched symbols: POWERGRID (moving today: POWERGRID)
+- Keywords: none
 - Thesis match: none
 - Score: 6
-- Alert id: 21ad44c0da79
-- Second-order candidates: Winner: ITC (ITC) - per the headline, BAT's likely exit from the hotels demerger entity clears an overhang and ITC gains; ITC Hotels holders gain from the block absorbing supply. (Article not fetched; headline only.) / Losers: none clear - BAT (not listed here as a trade; ITC's largest holder) is selling by choice, not a forced loser. / Catalyst: surprise - block deal reported, follow-on BAT stake sales possible but undated. / Thesis fit: none
+- Alert id: 410adceb7e5c
+- Second-order candidates: 
 
-## 8. [6 HIGH] Tata Steel Ltd: Board Meeting And Update On Open Offer For APL Apollo Tubes Limited
+## 6. [6 HIGH] Adani Enterprises Limited: Change in Directors/KMP/SMP/Auditor/RTA
 
-- Time: 2026-11-29 21:00 IST
+- Time: 2026-11-30 19:03 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.com/corporate/xbrl/CIM_424_WebXMLFile_20261130_190318866.xml
+- Matched symbols: ADANIENT (moving today: ADANIENT)
+- Keywords: none
+- Thesis match: none
+- Score: 6
+- Alert id: e226b60628c2
+- Second-order candidates: 
+
+## 7. [6 HIGH] Power Grid Corporation of India Ltd: Change In Corporate Office Address Of Registrar And Share Transfer Agent (RTA)
+
+- Time: 2026-11-30 19:02 IST
 - Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/71d07764-47aa-4de9-925d-06e88c7b8c8d.pdf
-- Matched symbols: TATASTEEL
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/bf560104-8017-4cfc-9ba0-9197c67fda3c.pdf
+- Matched symbols: POWERGRID (moving today: POWERGRID)
+- Keywords: none
+- Thesis match: none
+- Score: 6
+- Alert id: 800ddc1bf446
+- Second-order candidates: 
+
+## 8. [6 HIGH] Adani Enterprises Limited: Change in Director(s) of the company.
+
+- Time: 2026-11-30 18:59 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.com/corporate/nishant_joshi_adani_com_30112026185925_AELIntimation01122026ApptSandeepSinghi.pdf
+- Matched symbols: ADANIENT (moving today: ADANIENT)
+- Keywords: none
+- Thesis match: none
+- Score: 6
+- Alert id: 6b6a673fc3a3
+- Second-order candidates: 
+
+## 9. [6 HIGH] Adani Enterprises Ltd: Announcement under Regulation 30 (LODR)-Change in Directorate
+
+- Time: 2026-11-30 18:55 IST
+- Source: BSE announcements
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/c9d5d46c-2c32-4014-9c94-5efbb70e808e.pdf
+- Matched symbols: ADANIENT (moving today: ADANIENT)
+- Keywords: none
+- Thesis match: none
+- Score: 6
+- Alert id: 0c1cc674763a
+- Second-order candidates: 
+
+## 10. [6 HIGH] Power Grid Corporation of India Ltd: Announcement under Regulation 30 (LODR)-Change in Management
+
+- Time: 2026-11-30 18:52 IST
+- Source: BSE announcements
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/58b9d823-d267-46da-bbbf-a5cf72444f64.pdf
+- Matched symbols: POWERGRID (moving today: POWERGRID)
+- Keywords: none
+- Thesis match: none
+- Score: 6
+- Alert id: adfa64182ce7
+- Second-order candidates: 
+
+## 11. [6 HIGH] Shriram Finance Limited: voting results.
+
+- Time: 2026-11-30 17:32 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.com/corporate/Mathew_30112026173223_BSENSEPostalBallotResultsNov26.pdf
+- Matched symbols: SHRIRAMFIN
+- Keywords: results
+- Thesis match: none
+- Score: 6
+- Alert id: 6a456f180985
+- Second-order candidates: 
+
+## 12. [6 HIGH] ICICI Bank Limited: 'Intimation regarding shifting of Corporate Office of the RTA of the Bank'.
+
+- Time: 2026-11-30 17:25 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.com/corporate/ICICI2022_30112026172135_NSEBSE_30112026.pdf
+- Matched symbols: ICICIBANK (moving today: ICICIBANK)
+- Keywords: none
+- Thesis match: none
+- Score: 6
+- Alert id: afeee135c1d3
+- Second-order candidates: 
+
+## 13. [6 HIGH] Grasim Industries Limited: Acquisition (including agreement to acquire)
+
+- Time: 2026-11-30 16:29 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_1234_WebXMLFile_20261130_162901582.xml
+- Matched symbols: GRASIM
 - Keywords: M&A
 - Thesis match: none
 - Score: 6
-- Alert id: 0182cb7952d2
-- Second-order candidates: Winner: APL Apollo Tubes minority holders if the open offer price sits above market; Tata Steel gains downstream tubes capacity (mechanism unconfirmed). / Losers: none clear - Jindal Saw / Hi-Tech Pipes (rival tube makers) would face a stronger competitor, but the PDF was not readable here and terms are unverified. / Catalyst: scheduled - Tata Steel board meeting date set in the filing (not read) - open offer timeline follows. / Thesis fit: none (no draft: terms and dates not verified, would be a coin flip)
-
-## 9. [5] Tata Steel, APL Apollo explain deal to SEBI; transaction likely to be restructured to address concerns
-
-- Time: 2026-11-30 13:53 IST
-- Source: Moneycontrol
-- Link: https://www.moneycontrol.com/news/business/markets/tata-steel-apl-apollo-explain-deal-to-sebi-transaction-likely-to-be-restructured-to-address-concerns-14091729.html
-- Matched symbols: TATASTEEL
-- Keywords: SEBI
-- Thesis match: none
-- Score: 5
-- Alert id: 565cdc13723e
+- Alert id: 7a2d75d95a7d
 - Second-order candidates: 
 
-## 10. [5] Kotak Nifty Bank ETF: the Net Asset Value (per unit) of Kotak Mahindra MF - Kotak Banking ETF - Dividend Payout Option as on November 27, 2026 is Rs. 65.5001.
+## 14. [6 HIGH] Grasim Industries Limited: Acquisition of equity shares of Aditya Birla Capital Limited, listed subsidiary of the Company
 
-- Time: 2026-11-30 12:50 IST
+- Time: 2026-11-30 16:13 IST
 - Source: NSE announcements
-- Link: 
-- Matched symbols: KOTAKBANK
-- Keywords: dividend
+- Link: https://nsearchives.nseindia.com/corporate/GRASIM_30112026161319_SEIntimationABCL.pdf
+- Matched symbols: GRASIM
+- Keywords: M&A
 - Thesis match: none
-- Score: 5
-- Alert id: deb2346b63c9
+- Score: 6
+- Alert id: 85cfc2348e16
 - Second-order candidates: 
 
-## 11. [5] HDFC Bank shares climbs 1.1% as Bank Nifty rebounds ahead of RBI policy
+## 15. [6 HIGH] NTPC Limited: Change in Directors/KMP/SMP/Auditor/RTA
 
-- Time: 2026-11-30 10:44 IST
-- Source: BusinessLine
-- Link: https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-shares-climbs-11-as-bank-nifty-rebounds-ahead-of-rbi-policy/article71759799.ece
-- Matched symbols: HDFCBANK
-- Keywords: RBI
-- Thesis match: none
-- Score: 5
-- Alert id: 48524c578f58
-- Second-order candidates: 
-
-## 12. [5] RBI likely to raise rates by 50 bps in December policy: SBI Research
-
-- Time: 2026-11-29 15:04 IST
-- Source: ET Markets
-- Link: https://economictimes.indiatimes.com/markets/stocks/news/rbi-likely-to-raise-rates-by-50-bps-in-december-policy-sbi-research/articleshow/136263746.cms
-- Matched symbols: SBIN
-- Keywords: RBI
-- Thesis match: none
-- Score: 5
-- Alert id: f817c43c64c2
-- Second-order candidates: 
-
-## 13. [4] Kotak Nifty PSU Bank ETF: the Net Asset Value (per unit) of Kotak Mahindra Mutual Fund as on November 27, 2026 is Rs. 94.9383.
-
-- Time: 2026-11-30 12:50 IST
+- Time: 2026-11-30 15:43 IST
 - Source: NSE announcements
-- Link: 
-- Matched symbols: KOTAKBANK
+- Link: https://nsearchives.nseindia.com/corporate/xbrl/CIM_2249_WebXMLFile_20261130_154356789.xml
+- Matched symbols: NTPC (moving today: NTPC)
 - Keywords: none
 - Thesis match: none
-- Score: 4
-- Alert id: 62e473ea33d6
-- Second-order candidates: 
-
-## 14. [4] Kotak Mutual Fund - Gold Exchange Traded Fund: the Net Asset Value (per unit) of Kotak Mutual Fund - Gold Exchange Traded Fund as on November 27, 2026 is Rs. 104.6809.
-
-- Time: 2026-11-30 12:50 IST
-- Source: NSE announcements
-- Link: 
-- Matched symbols: KOTAKBANK
-- Keywords: none
-- Thesis match: none
-- Score: 4
-- Alert id: 35e00c7d979a
-- Second-order candidates: 
-
-## 15. [4] Kotak Nifty 50 ETF: the Net Asset Value (per unit) of Kotak Mahindra Mutual Fund-Kotak Nifty ETF as on November 27, 2026 is Rs. 284.7311.
-
-- Time: 2026-11-30 12:50 IST
-- Source: NSE announcements
-- Link: 
-- Matched symbols: KOTAKBANK
-- Keywords: none
-- Thesis match: none
-- Score: 4
-- Alert id: 79641477e7e7
+- Score: 6
+- Alert id: e25c231147fe
 - Second-order candidates: 
