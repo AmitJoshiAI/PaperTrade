@@ -1,7 +1,7 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-12-02 09:48 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via Google News RSS), CNBC top news.
-Quotes: 54 symbols checked, 2 moving.
+Generated 2026-12-02 11:48 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
+Quotes: 54 symbols checked, 3 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
 
@@ -15,19 +15,19 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 7
 - Alert id: 40a1a5edb1f7
-- Second-order candidates: 
+- Second-order candidates: Winner: STEELXIND - promoter open-market buying signals insider confidence and shrinks free float; the mechanism is supply removal, not new business. / Losers: none clear - no competitor is affected by a promoter-group purchase. / Catalyst: surprise - promoter-group bulk-deal buy disclosed 02-Dec; small size (Rs 26.7 cr), no scheduled event ahead. / Thesis fit: none
 
-## 2. [7 HIGH] Larsen & Toubro Ltd: Announcement under Regulation 30 (LODR)-Award of Order Receipt of Order
+## 2. [6 HIGH] IndiGo, Asian Paints fall 2% as crude oil surges; oil marketing, aviation and tyre stocks slide
 
-- Time: 2026-12-01 10:32 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/689168b7-d6ee-4385-9af3-209ad5499c41.pdf
-- Matched symbols: LT
-- Keywords: order win
+- Time: 2026-12-02 11:48 IST
+- Source: Moneycontrol
+- Link: https://www.moneycontrol.com/news/business/markets/indigo-asian-paints-fall-2-as-crude-oil-surges-oil-marketing-aviation-and-tyre-stocks-slide-14093615.html
+- Matched symbols: ASIANPAINT, INDIGO
+- Keywords: none
 - Thesis match: none
-- Score: 7
-- Alert id: 4837c911f97f
-- Second-order candidates: Winner: LT - order adds to the backlog; execution revenue arrives over the following quarters, not immediately. / Losers: none clear - order size, client and segment are only in the PDF (not read here); competing EPC bidders (e.g. NCC, KEC International) lost the tender but nothing in the filing names them. / Catalyst: surprise - routine order-flow disclosure, no scheduled event ahead. / Thesis fit: none
+- Score: 6
+- Alert id: a3c56e2ec0cc
+- Second-order candidates: 
 
 ## 3. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO as on December 01, 2026 is Rs. 13.7311.
 
@@ -39,7 +39,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: cc77461d6749
-- Second-order candidates: 
+- Second-order candidates: False match: mutual fund NAV notice tagged RELIANCE by name; not Reliance Industries news.
 
 ## 4. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO as on December 01, 2026 is Rs. 39.6246.
 
@@ -51,7 +51,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 47663711804c
-- Second-order candidates: 
+- Second-order candidates: False match: mutual fund NAV notice tagged RELIANCE by name; not Reliance Industries news.
 
 ## 5. [6 HIGH] Paytm block deal: Vijay Shekhar Sharma-linked Resilient likely to sell 2% stake worth Rs 2,222 crore
 
@@ -63,7 +63,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 37e377edc36e
-- Second-order candidates: 
+- Second-order candidates: Winner: block-deal buyers (institutions) who take shares at a 3.5% discount; no operating winner. / Losers: Paytm (One 97 Communications) near term - discount floor resets the reference price and adds supply overhang; read-across to other recently listed fintechs with large holders is weak and not stated. / Catalyst: surprise - block deal executes at the market open today; discount-driven dip often fades once supply is absorbed, but the alert is unconfirmed ("likely"). / Thesis fit: none
 
 ## 6. [6 HIGH] Lenskart block deal: SoftBank arm likely to sell 1.5% stake worth Rs 1,850 crore, floor price set at 3% discount
 
@@ -75,7 +75,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 278bf44ebbc8
-- Second-order candidates: 
+- Second-order candidates: Winner: block-deal buyers taking the 3% discount; no operating winner. / Losers: Lenskart near term - supply overhang and a lower reference price; a seller exiting a large holder can signal further sell-downs after lock-in terms allow. / Catalyst: surprise - block deal at today's open; "likely" per press, not confirmed by an exchange filing. / Thesis fit: none
 
 ## 7. [6 HIGH] NBIS +8.7% vs previous close (close 103.64, bar 2026-12-01)
 
@@ -87,7 +87,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: fdf525e5d43b
-- Second-order candidates: 
+- Second-order candidates: Winner: NBIS - move matches a broad AI-infrastructure rally (see Nifty IT note [3ead00ab9c11], global AI names up). / Losers: none clear - no company-specific event found. / Catalyst: unknown - no news found (one search; only older Nebius articles). / Thesis fit: none
 
 ## 8. [6 HIGH] Nifty IT falls over 1% as Tech Mahindra, Persistent, Infosys slide; Indian IT stocks buck global AI rally
 
@@ -113,74 +113,74 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: bbccd7f8430b
 - Second-order candidates: Winner: none clear - routine results intimation. / Losers: none clear - cement peers (Shree Cement, ACC) only read across after results. / Catalyst: scheduled - Q3 FY27 results on 18-Jan-2027, over six weeks away; too far out and too uncertain to draft. / Thesis fit: none
 
-## 10. [6 HIGH] Price Action: Power Grid sheds 3% on borrowing plan; Dr Reddy’s Laboratories gains 2%
+## 10. [5] APL Apollo Tubes shares rise 4%, Tata Steel flat after Rs 28,000 cr asset sale scrapped, acquisition scaled back
 
-- Time: 2026-12-01 11:47 IST
+- Time: 2026-12-02 11:48 IST
 - Source: Moneycontrol
-- Link: https://www.moneycontrol.com/news/business/markets/price-action-power-grid-sheds-3-on-borrowing-plan-dr-reddy-s-laboratories-gains-2-14092229.html
-- Matched symbols: POWERGRID, DRREDDY
+- Link: https://www.moneycontrol.com/news/business/markets/apl-apollo-tubes-shares-rise-4-tata-steel-flat-after-rs-28-000-cr-asset-sale-scrapped-acquisition-scaled-back-14093473.html
+- Matched symbols: TATASTEEL
+- Keywords: M&A
+- Thesis match: none
+- Score: 5
+- Alert id: f417461cf556
+- Second-order candidates: 
+
+## 11. [5] HDFC Bank shares fall 2%, trade near day’s low; CFO change, RBI policy in focus
+
+- Time: 2026-12-02 11:02 IST
+- Source: BusinessLine
+- Link: https://www.thehindubusinessline.com/markets/hdfc-bank-shares-fall-2-trade-near-days-low-cfo-change-rbi-policy-in-focus/article71767929.ece
+- Matched symbols: HDFCBANK
+- Keywords: RBI
+- Thesis match: none
+- Score: 5
+- Alert id: 5f3bc72c5bcd
+- Second-order candidates: 
+
+## 12. [5] SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds
+
+- Time: 2026-12-02 00:07 IST
+- Source: CNBC top news
+- Link: https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html
+- Matched symbols: CRWV (moving today: CRWV)
 - Keywords: none
 - Thesis match: none
-- Score: 6
-- Alert id: 23d74f4f4aa6
-- Second-order candidates: Winner: none clear - the Power Grid move is a funding-plan reaction (more debt to fund capex raises interest-cost and supply-of-paper concerns), not a clear beneficiary; Dr Reddy's move has no cause in the headline. / Losers: POWERGRID itself (supply of its paper/debt overhang); other regulated-return utilities (e.g. NTPC) only if the borrowing is sector-wide, not shown. / Catalyst: surprise - board approval of a borrowing programme; routine for a capex-heavy utility, so the 3% drop may fade. / Thesis fit: none
+- Score: 5
+- Alert id: fc592ea51a1c
+- Second-order candidates: 
 
-## 11. [6 HIGH] UltraTech Cement Ltd: Closure of Trading Window
+## 13. [5] Hero Motors Ltd: Announcement under Regulation 30 (LODR)-Acquisition
 
-- Time: 2026-12-01 11:38 IST
+- Time: 2026-12-01 23:31 IST
 - Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/07341632-00dd-46db-a35e-03cbba1d945f.pdf
-- Matched symbols: ULTRACEMCO
-- Keywords: results
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/290952ca-023b-40a1-8a8c-08fcfd6f6f2a.pdf
+- Matched symbols: none
+- Keywords: SEBI, M&A
 - Thesis match: none
-- Score: 6
-- Alert id: b5b718d8dc74
-- Second-order candidates: False match: routine insider-trading-window notice ahead of results; no second-order effect.
+- Score: 5
+- Alert id: d2ca08e97c7a
+- Second-order candidates: 
 
-## 12. [6 HIGH] UltraTech Cement Ltd: Board Meeting Intimation for To Consider And Approve The Standalone And Consolidated Unaudited Financial Results Of The Company For The Quarter And Nine Months Ending 31St December, 2026
+## 14. [5] Ujala Cygnus acquires equity stake in Ludhiana's Deep Hospital for undisclosed amount
 
-- Time: 2026-12-01 11:32 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/5875eadf-d788-4327-9e5d-307c5eaa92ea.pdf
-- Matched symbols: ULTRACEMCO
-- Keywords: results
+- Time: 2026-12-01 13:39 IST
+- Source: Moneycontrol
+- Link: https://news.google.com/rss/articles/CBMi5wFBVV95cUxNODVweUg4QXl1MmlULWZiNHVVeUVLQjdxcEJoSkRGclppUUR0Y004Q0ZTd1p3a29zT0FiZXZlb0l4dkJPX1hSRUtQdGNBaEstMzdQZ3N0bUxJYVNDb3dlNWFqaFlTdFFRNlZfYTVuME8xU3RQQVdpUHFZSDhscWZXdUZld2VXc1AyWl9sWXliWGdFeGZoR21JUDdHNzlRVWQ4ZHBneXI5ZlRSeVB4NkZIZzJKN3o1UjZjUFJrU3FyZnZWN2hab1NGOWhPSU1WZWZUQzJYRF9MSWRxci1EcW1jaElDSGhfNDjSAewBQVVfeXFMUGtUUkU1RjZ5NnJseXpCemZUNEJvdXdvSDdTNUxCcDhSQ2RKVFRidjRtTDQ4UXZrS3l5aWlIcW9CTHZWVnBtQmdDT056amM3eUNUa3NTNDVOc0ZTN0FsNVhyZEtObjJPaFV1ZXRkZUlFcjVaVWZKNWtlQmtQM0gxMmhQdGdwRkNpUjFKMmhxX1FDVXNiVVNBbWN6a2x2MXBpeFNocGQ3NFdUTWxWVTYzX0h2YTh1NGFmLU00cEZHMmFKbW5KSkRjTzRmZ1o3RHA2M0JBVG5uTWxTMG8tZEJ0bXk3blBPWVpjczZxWlI?oc=5
+- Matched symbols: none
+- Keywords: stake sale, M&A
 - Thesis match: none
-- Score: 6
-- Alert id: b9e1cba66fcd
-- Second-order candidates: Winner: none clear - scheduled results intimation only; date and content are in the PDF, not read here. / Losers: none clear - read-across to other cement names (Shree Cement, ACC) is possible after results, not before. / Catalyst: scheduled - Q3 (Oct-Dec 2026) results board meeting, date not confirmed in the alert, likely January; too far out and too uncertain to draft. / Thesis fit: none
+- Score: 5
+- Alert id: aff8a16712a6
+- Second-order candidates: 
 
-## 13. [6 HIGH] HDFC Bank to Max Healthcare: 10 Nifty 50 stocks that stole the show with up to 26% gains in November
+## 15. [5] Kotak Nifty Bank ETF: the Net Asset Value (per unit) of Kotak Mahindra MF - Kotak Banking ETF - Dividend Payout Option as on November 30, 2026 is Rs. 67.3135.
 
-- Time: 2026-12-01 11:24 IST
-- Source: ET Markets
-- Link: https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-to-max-healthcare-10-nifty-50-stocks-that-stole-the-show-with-up-to-26-gains-in-november/slideshow/136316135.cms
-- Matched symbols: MAXHEALTH, HDFCBANK
-- Keywords: none
-- Thesis match: none
-- Score: 6
-- Alert id: 2877c76ab3f3
-- Second-order candidates: False match: backward-looking monthly performance slideshow, no new event or mechanism.
-
-## 14. [6 HIGH] Indigo Paints Limited: Board Meeting to be held on 04-Dec-2026 to consider Buyback.
-
-- Time: 2026-12-01 10:10 IST
+- Time: 2026-12-01 12:51 IST
 - Source: NSE announcements
-- Link: https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_18919_WebXMLFile_20261201_101027971.xml
-- Matched symbols: INDIGO
-- Keywords: buyback
+- Link: 
+- Matched symbols: KOTAKBANK
+- Keywords: dividend
 - Thesis match: none
-- Score: 6
-- Alert id: ba2071162cb8
-- Second-order candidates: False match: scanner tagged INDIGO (InterGlobe Aviation) but this is Indigo Paints, a different company with no relation to the airline. Separately, a buyback consideration on 4 Dec is a scheduled event for Indigo Paints only; buyback price and size unknown, and it is not in the watchlist, so no thesis.
-
-## 15. [6 HIGH] Max Healthcare Institute Limited: a press release dated December 01, 2026, titled "Max Healthcare announces its foray into Bengaluru and Kanpur".
-
-- Time: 2026-12-01 10:00 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.com/corporate/MAXHEALTH_01122026095954_BM_Outcome.pdf
-- Matched symbols: MAXHEALTH
-- Keywords: enters/launches business
-- Thesis match: none
-- Score: 6
-- Alert id: 37896eed9ef1
-- Second-order candidates: Winner: MAXHEALTH - new-city expansion extends the hospital network; payoff is years away and capex-heavy near term. / Losers: none clear - local competitors in Bengaluru (Manipal, Narayana Health, Aster DM) face more capacity but nothing is quantified. / Catalyst: surprise - expansion announcement; no scheduled event ahead. / Thesis fit: none
+- Score: 5
+- Alert id: 42590013e8c1
+- Second-order candidates: 
