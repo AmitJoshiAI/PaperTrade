@@ -1,6 +1,6 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-12-03 08:30 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
+Generated 2026-12-03 09:12 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via Google News RSS), CNBC top news.
 Quotes: 54 symbols checked, 0 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
@@ -77,7 +77,19 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 6648f74b65ed
 - Second-order candidates: 
 
-## 7. [6 HIGH] Sai Parenterals Ltd: Announcement under Regulation 30 (LODR)-Press Release / Media Release
+## 7. [6 HIGH] Sai Parenterals Limited: a press release dated December 03, 2026, titled "Sai Parenterals Subsidiary SP Analytics Completes Acquisition of 82.35% Stake in Bion Therapeutics Branded Prescription Business".
+
+- Time: 2026-12-03 08:29 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.com/corporate/SAIPARENTERALS_03122026082849_InvestorRelease.pdf
+- Matched symbols: none
+- Keywords: stake sale, M&A
+- Thesis match: none
+- Score: 6
+- Alert id: e942427b06a9
+- Second-order candidates: 
+
+## 8. [6 HIGH] Sai Parenterals Ltd: Announcement under Regulation 30 (LODR)-Press Release / Media Release
 
 - Time: 2026-12-03 08:11 IST
 - Source: BSE announcements
@@ -89,7 +101,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 9c674c865d55
 - Second-order candidates: 
 
-## 8. [6 HIGH] Sai Parenterals Ltd: Announcement under Regulation 30 (LODR)-Acquisition
+## 9. [6 HIGH] Sai Parenterals Ltd: Announcement under Regulation 30 (LODR)-Acquisition
 
 - Time: 2026-12-03 08:01 IST
 - Source: BSE announcements
@@ -101,7 +113,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 9d6cc6413db9
 - Second-order candidates: 
 
-## 9. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO as on December 02, 2026 is Rs. 13.7335.
+## 10. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO as on December 02, 2026 is Rs. 13.7335.
 
 - Time: 2026-12-03 07:00 IST
 - Source: NSE announcements
@@ -113,7 +125,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 190bc2b56c62
 - Second-order candidates: 
 
-## 10. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO as on December 02, 2026 is Rs. 39.6314.
+## 11. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO as on December 02, 2026 is Rs. 39.6314.
 
 - Time: 2026-12-03 07:00 IST
 - Source: NSE announcements
@@ -125,7 +137,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 193283f8450c
 - Second-order candidates: 
 
-## 11. [6 HIGH] Happiest Minds Technologies Ltd: Disclosure Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015
+## 12. [6 HIGH] Happiest Minds Technologies Ltd: Disclosure Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015
 
 - Time: 2026-12-02 23:47 IST
 - Source: BSE announcements
@@ -137,7 +149,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 3c23a115c98d
 - Second-order candidates: 
 
-## 12. [6 HIGH] Atharva Poly-Plast Ltd: Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)
+## 13. [6 HIGH] Atharva Poly-Plast Ltd: Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)
 
 - Time: 2026-12-02 20:06 IST
 - Source: BSE announcements
@@ -149,7 +161,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 1bb6cf5ad3dc
 - Second-order candidates: 
 
-## 13. [6 HIGH] Nifty IT index crashes 2.5% amid recovery in global AI shares; TCS, Infosys lead losses
+## 14. [6 HIGH] Nifty IT index crashes 2.5% amid recovery in global AI shares; TCS, Infosys lead losses
 
 - Time: 2026-12-02 13:48 IST
 - Source: Moneycontrol
@@ -161,7 +173,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 455e08ca13db
 - Second-order candidates: Winner: none clear - sector-wide move; global AI-infrastructure builders recovering while services lag, a continuation of the rotation in [3ead00ab9c11]. / Losers: TCS, Infosys (INFY) and peers - market pricing generative-AI automation as deflation for labour-based services; larger caps hit harder today than in the 01-Dec move. / Catalyst: surprise - no company event; next scheduled test is Q3 results in January. Price move alone, no dated source, so no draft. / Thesis fit: none
 
-## 14. [6 HIGH] L&T Finance Limited: Catalyst Trusteeship Limited has informed the exchange for L&T Finance Limited regarding Security Cover Certificate of ISIN INE498L07038 for Q2 for the FY 2026-2027
+## 15. [6 HIGH] L&T Finance Limited: Catalyst Trusteeship Limited has informed the exchange for L&T Finance Limited regarding Security Cover Certificate of ISIN INE498L07038 for Q2 for the FY 2026-2027
 
 - Time: 2026-12-02 12:00 IST
 - Source: NSE announcements
@@ -172,15 +184,3 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Score: 6
 - Alert id: 622ae1f5fb8f
 - Second-order candidates: False match: routine debenture-trustee security cover certificate for L&T Finance Ltd (a subsidiary), tagged LT (Larsen & Toubro) by name; no news value. Same filing repeated per ISIN.
-
-## 15. [6 HIGH] L&T Finance Limited: Catalyst Trusteeship Limited has informed the exchange for L&T Finance Limited regarding Security Cover Certificate of ISIN INE498L07087 for Q2 for the FY 2026-2027
-
-- Time: 2026-12-02 12:00 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.com/corporate/CTL_02122026120046_SCC_LandT_SEPT26.pdf
-- Matched symbols: LT
-- Keywords: results
-- Thesis match: none
-- Score: 6
-- Alert id: e392bdede053
-- Second-order candidates: False match: same routine trustee certificate as [622ae1f5fb8f], tagged LT by name.
