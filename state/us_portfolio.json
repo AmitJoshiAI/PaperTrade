@@ -16,7 +16,7 @@
       "margin": 0.0,
       "entry_charges": 0.0,
       "roll": false,
-      "pricing": "MODEL, not a quote: Black-Scholes on the IV 26.52% backed out of 5 near-the-money last trade(s) of the 2026-12-02 session (no bid/ask: US pre-market), spot 59.96 (2026-12-02), r 4%, T 16/365 (EEM261218P00048000)",
+      "pricing": "FALLBACK Black-Scholes: spot 59.96 (2026-12-02), stored IV 26.52% (US session of 2026-12-03 in progress at run time), r 4%, T 16/365",
       "iv": 0.2651791791302164,
       "mark": 0.0,
       "mark_date": "2026-12-02",
@@ -38,7 +38,7 @@
       "margin": 0.0,
       "entry_charges": 0.0,
       "roll": false,
-      "pricing": "MODEL, not a quote: Black-Scholes on the IV 26.52% backed out of 5 near-the-money last trade(s) of the 2026-12-02 session (no bid/ask: US pre-market), spot 59.96 (2026-12-02), r 4%, T 16/365 (EEM261218C00060000)",
+      "pricing": "FALLBACK Black-Scholes: spot 59.96 (2026-12-02), stored IV 26.52% (US session of 2026-12-03 in progress at run time), r 4%, T 16/365",
       "iv": 0.2651791791302164,
       "mark": 1.36,
       "mark_date": "2026-12-02",
@@ -60,7 +60,7 @@
       "margin": 100.0,
       "entry_charges": 0.02,
       "roll": false,
-      "pricing": "MODEL, not a quote: Black-Scholes on the IV 26.52% backed out of 5 near-the-money last trade(s) of the 2026-12-02 session (no bid/ask: US pre-market), spot 59.96 (2026-12-02), r 4%, T 16/365 (EEM261218P00049000)",
+      "pricing": "FALLBACK Black-Scholes: spot 59.96 (2026-12-02), stored IV 26.52% (US session of 2026-12-03 in progress at run time), r 4%, T 16/365",
       "iv": 0.2651791791302164,
       "mark": 0.0001,
       "mark_date": "2026-12-02",
@@ -82,7 +82,7 @@
       "margin": 50.0,
       "entry_charges": 0.02,
       "roll": false,
-      "pricing": "MODEL, not a quote: Black-Scholes on the IV 26.52% backed out of 5 near-the-money last trade(s) of the 2026-12-02 session (no bid/ask: US pre-market), spot 59.96 (2026-12-02), r 4%, T 16/365 (EEM261218C00059500)",
+      "pricing": "FALLBACK Black-Scholes: spot 59.96 (2026-12-02), stored IV 26.52% (US session of 2026-12-03 in progress at run time), r 4%, T 16/365",
       "iv": 0.2651791791302164,
       "mark": 1.6229,
       "mark_date": "2026-12-02",
@@ -98,7 +98,9 @@
   "last_run": {
     "date": "2026-12-02",
     "notes": [],
-    "warnings": []
+    "warnings": [
+      "US session of 2026-12-03 was in progress at run time (09:59 New York; a bar counts as final from 16:20): that day's bar ignored; marks are of 2026-12-02; option orders and candidates wait for the next run after the close."
+    ]
   },
   "start_fx": 94.5248,
   "start_fx_date": "2026-10-16",
