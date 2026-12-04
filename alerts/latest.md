@@ -1,7 +1,7 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-12-04 19:33 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news. Failed: Business Standard (HTTPError: HTTP Error 403: Forbidden).
-Quotes: 53 symbols checked, 3 moving.
+Generated 2026-12-04 20:12 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news. Failed: Business Standard (HTTPError: HTTP Error 403: Forbidden).
+Quotes: 54 symbols checked, 3 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
 
@@ -77,7 +77,31 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 3ec38d236dcd
 - Second-order candidates: 
 
-## 7. [6 HIGH] Bajaj Auto Credit Limited: Catalyst Trusteeship Limited has informed the exchange for Bajaj Auto Credit Limited regarding Security Cover Certificate of ISIN INE18UV07012 for Q2 for the FY 2026-2027
+## 7. [6 HIGH] CRWV -10.0% vs previous close (close 49.14, bar 2026-12-04)
+
+- Time: 2026-12-04 20:12 IST
+- Source: Yahoo quotes
+- Link: https://finance.yahoo.com/quote/CRWV
+- Matched symbols: CRWV (moving today: CRWV)
+- Keywords: price move
+- Thesis match: none
+- Score: 6
+- Alert id: 3f3d1002c535
+- Second-order candidates: 
+
+## 8. [6 HIGH] NBIS -10.7% vs previous close (close 102.54, bar 2026-12-04)
+
+- Time: 2026-12-04 20:12 IST
+- Source: Yahoo quotes
+- Link: https://finance.yahoo.com/quote/NBIS
+- Matched symbols: NBIS (moving today: NBIS)
+- Keywords: price move
+- Thesis match: none
+- Score: 6
+- Alert id: a4a426dda7d9
+- Second-order candidates: 
+
+## 9. [6 HIGH] Bajaj Auto Credit Limited: Catalyst Trusteeship Limited has informed the exchange for Bajaj Auto Credit Limited regarding Security Cover Certificate of ISIN INE18UV07012 for Q2 for the FY 2026-2027
 
 - Time: 2026-12-04 18:30 IST
 - Source: NSE announcements
@@ -89,7 +113,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: a5ae3e0fed74
 - Second-order candidates: 
 
-## 8. [6 HIGH] Bajaj Auto Credit Limited: Catalyst Trusteeship Limited has informed the exchange for Bajaj Auto Credit Limited regarding Security Cover Certificate of ISIN INE18UV07020 for Q2 for the FY 2026-2027
+## 10. [6 HIGH] Bajaj Auto Credit Limited: Catalyst Trusteeship Limited has informed the exchange for Bajaj Auto Credit Limited regarding Security Cover Certificate of ISIN INE18UV07020 for Q2 for the FY 2026-2027
 
 - Time: 2026-12-04 18:30 IST
 - Source: NSE announcements
@@ -101,7 +125,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 6d191570ec58
 - Second-order candidates: 
 
-## 9. [6 HIGH] Indigo Paints Limited: Outcome of Board Meeting held on 04-Dec-2026 for Buy-back
+## 11. [6 HIGH] Indigo Paints Limited: Outcome of Board Meeting held on 04-Dec-2026 for Buy-back
 
 - Time: 2026-12-04 12:14 IST
 - Source: NSE announcements
@@ -113,7 +137,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: d6231ff2d0d5
 - Second-order candidates: Winner: Indigo Paints holders if tender-offer price is at a premium; EPS accretion from lower share count. Size and price not verified (filing not readable here). / Losers: none clear - a small-cap buy-back has no named counterparty. / Catalyst: scheduled - record date and tender window follow the board outcome; dates unverified. / Thesis fit: none (terms unverified, so no draft)
 
-## 10. [6 HIGH] ETERNAL LIMITED: acquisition of shares of Vivish Technologies Private Limited and sale of shares of Adonmo Private Limited.
+## 12. [6 HIGH] ETERNAL LIMITED: acquisition of shares of Vivish Technologies Private Limited and sale of shares of Adonmo Private Limited.
 
 - Time: 2026-12-04 12:07 IST
 - Source: NSE announcements
@@ -125,7 +149,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 7f9d4720831d
 - Second-order candidates: Winner: Eternal - small tuck-in and divestment, looks like portfolio tidying rather than a major deal. / Losers: none clear - both targets are unlisted. / Catalyst: surprise - routine Reg 30 update; no market-moving date. / Thesis fit: none
 
-## 11. [6 HIGH] Eternal Ltd: Announcement under Regulation 30 (LODR)-Updates on Acquisition
+## 13. [6 HIGH] Eternal Ltd: Announcement under Regulation 30 (LODR)-Updates on Acquisition
 
 - Time: 2026-12-04 12:07 IST
 - Source: BSE announcements
@@ -137,7 +161,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: df92a6816db9
 - Second-order candidates: Duplicate of 7f9d4720831d (same filing on BSE). No separate note needed. / Thesis fit: none
 
-## 12. [6 HIGH] Zetwerk Manufacturing Businesses Ltd: Announcement under Regulation 30 (LODR)-Acquisition
+## 14. [6 HIGH] Zetwerk Manufacturing Businesses Ltd: Announcement under Regulation 30 (LODR)-Acquisition
 
 - Time: 2026-12-04 11:57 IST
 - Source: BSE announcements
@@ -149,7 +173,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: e3135948b28f
 - Second-order candidates: Winner: unclear - PDF not readable from the sandbox, so target and size are unverified. / Losers: none clear - no mechanism evidenced in the headline. / Catalyst: surprise - Reg 30 filing; completion steps unknown. / Thesis fit: none (terms unverified, so no draft)
 
-## 13. [6 HIGH] Tech Mahindra Limited: Amalgamation/ Merger
+## 15. [6 HIGH] Tech Mahindra Limited: Amalgamation/ Merger
 
 - Time: 2026-12-04 10:27 IST
 - Source: NSE announcements
@@ -160,27 +184,3 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Score: 6
 - Alert id: 980426d0e200
 - Second-order candidates: Winner: TECHM only marginally - merging wholly owned subsidiaries is internal tidy-up (fewer entities, lower compliance cost, tax/loss pooling at most). / Losers: none clear - intra-group merger, no outside counterparty or minority shareholders affected. / Catalyst: scheduled - NCLT/stock-exchange approval steps follow, but no price-relevant date; same-day filing as the two companion alerts (b745e0790432, 497cdfac66b8). / Thesis fit: none (internal restructuring, coin flip at best, no draft)
-
-## 14. [6 HIGH] Tech Mahindra Limited: Plan of Merger of wholly owned subsidiaries
-
-- Time: 2026-12-04 10:25 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.com/corporate/Apekshakhemka_04122026102548_Stock_Exchange_Intimation-03122026F_S.pdf
-- Matched symbols: TECHM
-- Keywords: M&A
-- Thesis match: none
-- Score: 6
-- Alert id: b745e0790432
-- Second-order candidates: Winner: same as 980426d0e200 - administrative simplification only. / Losers: none clear. / Catalyst: scheduled - approvals pending - one clause: wholly owned subsidiary mergers carry no valuation swap. / Thesis fit: none
-
-## 15. [6 HIGH] Tech Mahindra Ltd: Announcement under Regulation 30 (LODR)-Restructuring
-
-- Time: 2026-12-04 10:24 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/3f33519a-c5c4-4b9b-9c0b-64dea16aca96.pdf
-- Matched symbols: TECHM
-- Keywords: M&A
-- Thesis match: none
-- Score: 6
-- Alert id: 497cdfac66b8
-- Second-order candidates: Winner: duplicate of the NSE filings (980426d0e200, b745e0790432) for the same subsidiary-merger plan. / Losers: none clear. / Catalyst: scheduled - routine approvals - no market-moving date. / Thesis fit: none

@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-04T19:33+05:30",
+ "generated_at": "2026-12-04T20:12+05:30",
  "feeds": [
   {
    "id": "nse",
    "name": "NSE announcements",
    "ok": true,
-   "items": 1407,
+   "items": 1429,
    "error": null,
    "optional": false,
-   "seconds": 0.9
+   "seconds": 0.6
   },
   {
    "id": "nse_results",
@@ -28,7 +28,7 @@
    "optional": false,
    "path": "cffi_api",
    "skipped": [],
-   "seconds": 1.6
+   "seconds": 2.5
   },
   {
    "id": "et_markets",
@@ -37,7 +37,7 @@
    "items": 50,
    "error": null,
    "optional": false,
-   "seconds": 0.2
+   "seconds": 0.4
   },
   {
    "id": "et_stocks",
@@ -46,7 +46,7 @@
    "items": 50,
    "error": null,
    "optional": false,
-   "seconds": 0.3
+   "seconds": 0.9
   },
   {
    "id": "bs_markets",
@@ -55,7 +55,7 @@
    "items": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden",
    "optional": false,
-   "seconds": 1.9
+   "seconds": 1.7
   },
   {
    "id": "bl_markets",
@@ -64,7 +64,7 @@
    "items": 60,
    "error": null,
    "optional": false,
-   "seconds": 0.2
+   "seconds": 0.4
   },
   {
    "id": "moneycontrol",
@@ -90,15 +90,261 @@
   }
  ],
  "optional_unavailable": [],
- "quotes_checked": 53,
+ "quotes_checked": 54,
  "movers": 3,
  "quotes_error": null,
- "new_alerts": 184,
+ "new_alerts": 12,
  "high_score": 6,
- "seconds": 6.2,
+ "seconds": 6.9,
  "theses": [],
  "watchlist_size": 54,
  "alerts": [
+  {
+   "id": "3f3d1002c535",
+   "kind": "price",
+   "time": "2026-12-04T20:12+05:30",
+   "source": "Yahoo quotes",
+   "headline": "CRWV -10.0% vs previous close (close 49.14, bar 2026-12-04)",
+   "summary": "Headlines this run: Stocks making the biggest moves early Friday: CoreWeave, Arm, Nvidia & more",
+   "link": "https://finance.yahoo.com/quote/CRWV",
+   "symbols": [
+    "CRWV"
+   ],
+   "symbol_keys": [
+    "US:CRWV"
+   ],
+   "keywords": [
+    "price move"
+   ],
+   "moving": [
+    "CRWV"
+   ],
+   "score": 6,
+   "high": true,
+   "theses": [],
+   "second_order_candidates": [],
+   "change_pct": -10.03,
+   "volume_x": 0.13,
+   "first_seen": "2026-12-04T20:12+05:30"
+  },
+  {
+   "id": "a4a426dda7d9",
+   "kind": "price",
+   "time": "2026-12-04T20:12+05:30",
+   "source": "Yahoo quotes",
+   "headline": "NBIS -10.7% vs previous close (close 102.54, bar 2026-12-04)",
+   "summary": "No matching headline in this run's feeds.",
+   "link": "https://finance.yahoo.com/quote/NBIS",
+   "symbols": [
+    "NBIS"
+   ],
+   "symbol_keys": [
+    "US:NBIS"
+   ],
+   "keywords": [
+    "price move"
+   ],
+   "moving": [
+    "NBIS"
+   ],
+   "score": 6,
+   "high": true,
+   "theses": [],
+   "second_order_candidates": [],
+   "change_pct": -10.72,
+   "volume_x": 0.16,
+   "first_seen": "2026-12-04T20:12+05:30"
+  },
+  {
+   "id": "6df0399d01e3",
+   "kind": "news",
+   "time": "2026-12-04T20:10+05:30",
+   "source": "BSE announcements",
+   "headline": "Crystal Crop Protection Ltd: Announcement under Regulation 30 (LODR)-Credit Rating",
+   "summary": "Company Update. Crystal Crop Protection Limited has informed the Exchange about Credit Rating",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/16cf8a92-b051-4ff8-9e74-39be8791f5d3.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "rating"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-04T20:12+05:30"
+  },
+  {
+   "id": "0beb8b0b5eb8",
+   "kind": "news",
+   "time": "2026-12-04T20:07+05:30",
+   "source": "NSE announcements",
+   "headline": "Allied Blenders and Distillers Limited: Incorporation of a Wholly Owned Subsidiary Company",
+   "summary": "Incorporation of a Wholly Owned Subsidiary Company |SUBJECT: Acquisition",
+   "link": "https://nsearchives.nseindia.com/corporate/ABDINDIA_04122026200719_SE_Intimation_-_Incorporation_of_WOS_sd.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "M&A"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-04T20:12+05:30"
+  },
+  {
+   "id": "954a724ab391",
+   "kind": "news",
+   "time": "2026-12-04T20:06+05:30",
+   "source": "CNBC top news",
+   "headline": "Stocks making the biggest moves early Friday: CoreWeave, Arm, Nvidia & more",
+   "summary": "Follow along as CNBC highlights the biggest stock moves of the day.",
+   "link": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html",
+   "symbols": [
+    "CRWV"
+   ],
+   "symbol_keys": [
+    "US:CRWV"
+   ],
+   "keywords": [],
+   "moving": [
+    "CRWV"
+   ],
+   "score": 5,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-04T20:12+05:30"
+  },
+  {
+   "id": "277e09fecd5b",
+   "kind": "news",
+   "time": "2026-12-04T19:54+05:30",
+   "source": "NSE announcements",
+   "headline": "Bkm Industries Limited: The Exchange has sought clarification from Bkm Industries Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: -1. Consolidated auditors report not submitted The response of the Company is awaited.",
+   "summary": "The Exchange has sought clarification from Bkm Industries Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company",
+   "link": "",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-04T20:12+05:30"
+  },
+  {
+   "id": "9597a3ca4c3f",
+   "kind": "news",
+   "time": "2026-12-04T19:41+05:30",
+   "source": "NSE announcements",
+   "headline": "Tech Mahindra Limited: Schedule of Analysts or Institutional Investors Meet",
+   "summary": "TECH MAHINDRA LIMITED has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/SAIIM_2421_WebXMLFile_20261204_194127561.xml",
+   "symbols": [
+    "TECHM"
+   ],
+   "symbol_keys": [
+    "TECHM"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-04T20:12+05:30"
+  },
+  {
+   "id": "4c6d5d1a41c9",
+   "kind": "news",
+   "time": "2026-12-04T19:39+05:30",
+   "source": "BSE announcements",
+   "headline": "IIFL Finance Ltd: Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
+   "summary": "AGM/EGM. IIFL Finance Limited has informed the exchange about the voting results and scrutinizer''s report of the EGM held on December 04, 2026",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d595d7b0-f4c7-4741-9f80-29e244b41d2d.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-04T20:12+05:30"
+  },
+  {
+   "id": "6a0773a016a0",
+   "kind": "news",
+   "time": "2026-12-04T19:38+05:30",
+   "source": "NSE announcements",
+   "headline": "IIFL Finance Limited: voting results.",
+   "summary": "IIFL Finance Limited has submitted the Exchange a copy Srutinizers report of Extraordinary General Meeting held on December 04, 2026. Further, the company has informed the Exchange regarding voting results. |SUBJECT: Shareholders meeting",
+   "link": "https://nsearchives.nseindia.com/corporate/IIFL_04122026192932_SEintimationReg44_Final.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-04T20:12+05:30"
+  },
+  {
+   "id": "14f72a777bef",
+   "kind": "news",
+   "time": "2026-12-04T19:37+05:30",
+   "source": "NSE announcements",
+   "headline": "Tech Mahindra Limited: Schedule of meet",
+   "summary": "Tech Mahindra Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
+   "link": "https://nsearchives.nseindia.com/corporate/Apekshakhemka_04122026193703_IntimationforInvestorConference_S.pdf",
+   "symbols": [
+    "TECHM"
+   ],
+   "symbol_keys": [
+    "TECHM"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-04T20:12+05:30"
+  },
+  {
+   "id": "67d91434ca72",
+   "kind": "news",
+   "time": "2026-12-04T19:35+05:30",
+   "source": "BSE announcements",
+   "headline": "Tech Mahindra Ltd: Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+   "summary": "Company Update. Intimation for Schedule of Investor Interaction.",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7b233afa-d15f-4711-a7a8-2a3ab131ef3b.pdf",
+   "symbols": [
+    "TECHM"
+   ],
+   "symbol_keys": [
+    "TECHM"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-04T20:12+05:30"
+  },
   {
    "id": "27f6dcdd5107",
    "kind": "news",
@@ -334,6 +580,26 @@
    "theses": [],
    "second_order_candidates": [],
    "first_seen": "2026-12-04T19:33+05:30"
+  },
+  {
+   "id": "48dca28c8672",
+   "kind": "news",
+   "time": "2026-12-04T19:30+05:30",
+   "source": "CNBC top news",
+   "headline": "Pathstone launches private aviation advisory as wealth managers broaden services for the ultra-rich",
+   "summary": "The race among wealth advisers to become rich clients' one-stop shop is moving to the tarmac.",
+   "link": "https://www.cnbc.com/2026/12/04/pathstone-launches-private-aviation-advisory-for-ultra-rich-clients.html",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "enters/launches business"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-04T20:12+05:30"
   },
   {
    "id": "3029d377cfca",
@@ -2936,247 +3202,6 @@
    "headline": "The Andhra Pradesh Mineral Development Corporation Limited: Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value for Debt Service Reserve Account or any other form of security offered of ISIN INE0TLC07085 for Q2 for the FY 2026-2027",
    "summary": "Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value for Debt Service Reserve Account or any other form of security offered of ISIN INE0TLC07085 for",
    "link": "https://nsearchives.nseindia.com/corporate/BTL_04122026162645_VR.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "f3b3d11c7dd2",
-   "kind": "news",
-   "time": "2026-12-04T16:26+05:30",
-   "source": "NSE announcements",
-   "headline": "Sustainable Energy Infra Trust: Corrigendum to intimation of receipt of acceptance of binding offer for acquisition of Martial Solren Private Limited by Sustainable Energy Infra Trust '.",
-   "summary": "Sustainable Energy Infra Trust has informed the Exchange regarding Corrigendum to intimation of receipt of acceptance of binding offer for acquisition of Martial Solren Private Limited by Sustainable Energy Infra Trust '. |SUBJECT: Updates",
-   "link": "https://nsearchives.nseindia.com/corporate/SEITINVIT_04122026162518_SEIT_CorrigendumtoBOletter_04122026_vf_sd.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "M&A"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "aa5219547705",
-   "kind": "news",
-   "time": "2026-12-04T16:23+05:30",
-   "source": "NSE announcements",
-   "headline": "Teamtech Formwork Solutions Limited: With reference to the captioned subject, in compliance with the provisions of Regulation 32 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby submit the Monitoring Agency Report dated 30th November, 2026, issued by the CARE Rating Limited, Monitoring Agency in respect of the utilisation of proceeds raised through the Initial Public Offer (IPO) of the Company for the six months period ended 30th September, 2026.",
-   "summary": "With reference to the captioned subject, in compliance with the provisions of Regulation 32 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby submit the Monitoring Agency Report dated 30th November, ",
-   "link": "https://nsearchives.nseindia.com/corporate/TEAMTECH_04122026162319_NSE_MGR_Sep26.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO",
-    "rating"
-   ],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "83939d17bce3",
-   "kind": "news",
-   "time": "2026-12-04T16:20+05:30",
-   "source": "NSE announcements",
-   "headline": "The Andhra Pradesh Mineral Development Corporation Limited: Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value of pledged securities of ISIN INE0TLC07036 for Q2 for the FY 2026-2027",
-   "summary": "Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value of pledged securities of ISIN INE0TLC07036 for Q2 for the FY 2026-2027 |SUBJECT: Statement of v",
-   "link": "https://nsearchives.nseindia.com/corporate/BTL_04122026162036_FINALCERTIFICATESIGNED.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "7d264b9ee04f",
-   "kind": "news",
-   "time": "2026-12-04T16:20+05:30",
-   "source": "NSE announcements",
-   "headline": "The Andhra Pradesh Mineral Development Corporation Limited: Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value of pledged securities of ISIN INE0TLC07044 for Q2 for the FY 2026-2027",
-   "summary": "Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value of pledged securities of ISIN INE0TLC07044 for Q2 for the FY 2026-2027 |SUBJECT: Statement of v",
-   "link": "https://nsearchives.nseindia.com/corporate/BTL_04122026162036_FINALCERTIFICATESIGNED.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "1238a837588a",
-   "kind": "news",
-   "time": "2026-12-04T16:20+05:30",
-   "source": "NSE announcements",
-   "headline": "The Andhra Pradesh Mineral Development Corporation Limited: Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value of pledged securities of ISIN INE0TLC07028 for Q2 for the FY 2026-2027",
-   "summary": "Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value of pledged securities of ISIN INE0TLC07028 for Q2 for the FY 2026-2027 |SUBJECT: Statement of v",
-   "link": "https://nsearchives.nseindia.com/corporate/BTL_04122026162036_FINALCERTIFICATESIGNED.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "6cf0f5b12ef1",
-   "kind": "news",
-   "time": "2026-12-04T16:20+05:30",
-   "source": "NSE announcements",
-   "headline": "The Andhra Pradesh Mineral Development Corporation Limited: Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value of pledged securities of ISIN INE0TLC07101 for Q2 for the FY 2026-2027",
-   "summary": "Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value of pledged securities of ISIN INE0TLC07101 for Q2 for the FY 2026-2027 |SUBJECT: Statement of v",
-   "link": "https://nsearchives.nseindia.com/corporate/BTL_04122026162036_FINALCERTIFICATESIGNED.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "5a64b8569295",
-   "kind": "news",
-   "time": "2026-12-04T16:20+05:30",
-   "source": "NSE announcements",
-   "headline": "The Andhra Pradesh Mineral Development Corporation Limited: Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value of pledged securities of ISIN INE0TLC07051 for Q2 for the FY 2026-2027",
-   "summary": "Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value of pledged securities of ISIN INE0TLC07051 for Q2 for the FY 2026-2027 |SUBJECT: Statement of v",
-   "link": "https://nsearchives.nseindia.com/corporate/BTL_04122026162036_FINALCERTIFICATESIGNED.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "256b5e69daff",
-   "kind": "news",
-   "time": "2026-12-04T16:20+05:30",
-   "source": "NSE announcements",
-   "headline": "The Andhra Pradesh Mineral Development Corporation Limited: Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value of pledged securities of ISIN INE0TLC07077 for Q2 for the FY 2026-2027",
-   "summary": "Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value of pledged securities of ISIN INE0TLC07077 for Q2 for the FY 2026-2027 |SUBJECT: Statement of v",
-   "link": "https://nsearchives.nseindia.com/corporate/BTL_04122026162036_FINALCERTIFICATESIGNED.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "58d7dc52a777",
-   "kind": "news",
-   "time": "2026-12-04T16:20+05:30",
-   "source": "NSE announcements",
-   "headline": "The Andhra Pradesh Mineral Development Corporation Limited: Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value of pledged securities of ISIN INE0TLC07069 for Q2 for the FY 2026-2027",
-   "summary": "Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value of pledged securities of ISIN INE0TLC07069 for Q2 for the FY 2026-2027 |SUBJECT: Statement of v",
-   "link": "https://nsearchives.nseindia.com/corporate/BTL_04122026162036_FINALCERTIFICATESIGNED.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "62f0bbe14c1b",
-   "kind": "news",
-   "time": "2026-12-04T16:20+05:30",
-   "source": "NSE announcements",
-   "headline": "The Andhra Pradesh Mineral Development Corporation Limited: Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value of pledged securities of ISIN INE0TLC07093 for Q2 for the FY 2026-2027",
-   "summary": "Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value of pledged securities of ISIN INE0TLC07093 for Q2 for the FY 2026-2027 |SUBJECT: Statement of v",
-   "link": "https://nsearchives.nseindia.com/corporate/BTL_04122026162036_FINALCERTIFICATESIGNED.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "d20b471ebdc6",
-   "kind": "news",
-   "time": "2026-12-04T16:20+05:30",
-   "source": "NSE announcements",
-   "headline": "The Andhra Pradesh Mineral Development Corporation Limited: Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value of pledged securities of ISIN INE0TLC07085 for Q2 for the FY 2026-2027",
-   "summary": "Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value of pledged securities of ISIN INE0TLC07085 for Q2 for the FY 2026-2027 |SUBJECT: Statement of v",
-   "link": "https://nsearchives.nseindia.com/corporate/BTL_04122026162036_FINALCERTIFICATESIGNED.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "33c3635fa421",
-   "kind": "news",
-   "time": "2026-12-04T16:20+05:30",
-   "source": "NSE announcements",
-   "headline": "RACL Geartech Limited: Transcripts - earnings or quarterly calls",
-   "summary": "RACL GEARTECH LIMITED has informed the Exchange about Transcripts - earnings or quarterly calls |SUBJECT: Analyst/Investor Meet Para A-XBRL",
-   "link": "https://nsearchives.nseindia.com/corporate/xbrl/SAIIM_22098_WebXMLFile_20261204_162004454.xml",
    "symbols": [],
    "symbol_keys": [],
    "keywords": [
