@@ -1,7 +1,7 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-12-04 13:47 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news. Failed: Business Standard (HTTPError: HTTP Error 403: Forbidden).
-Quotes: 54 symbols checked, 2 moving.
+Generated 2026-12-04 19:33 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news. Failed: Business Standard (HTTPError: HTTP Error 403: Forbidden).
+Quotes: 53 symbols checked, 3 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
 
@@ -29,7 +29,79 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 1f55b3e4e20e
 - Second-order candidates: False match: slideshow round-up of retail holdings; "results" keyword is incidental, no new event for RELIANCE or HDFCBANK.
 
-## 3. [6 HIGH] Indigo Paints Limited: Outcome of Board Meeting held on 04-Dec-2026 for Buy-back
+## 3. [7 HIGH] Adani Enterprises Limited: Intimation under the Securities and Exchange Board of India (Listing Obligations And Disclosure Requirements) Regulations, 2015 as amended (''''SEBI Listing Regulations'''') in relation to the public issue of Non-Convertible Debentures
+
+- Time: 2026-12-04 18:43 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.com/corporate/nishant_joshi_adani_com_04122026184258_AEL.pdf
+- Matched symbols: ADANIENT
+- Keywords: listing, SEBI
+- Thesis match: none
+- Score: 7
+- Alert id: 33427d81c8c1
+- Second-order candidates: 
+
+## 4. [7 HIGH] Adani Enterprises Ltd: Intimation Under The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015 As Amended (''''''''SEBI Listing Regulations'''''''') In Relation To The Public Issue Of Non-Convertible Debentures
+
+- Time: 2026-12-04 18:33 IST
+- Source: BSE announcements
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/7da23577-6e65-4b63-b145-e0c1fcb9e1ea.pdf
+- Matched symbols: ADANIENT
+- Keywords: listing, SEBI
+- Thesis match: none
+- Score: 7
+- Alert id: 6782b641be80
+- Second-order candidates: 
+
+## 5. [7 HIGH] Sensex today | Stock Market Highlights: Sensex ends 429 pts higher at 83,796; Nifty closes near 25,700 as RBI hikes repo rate; HCL Tech, Kotak Bank top gainers
+
+- Time: 2026-12-04 16:36 IST
+- Source: BusinessLine
+- Link: https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-4th-december-2026/article71773937.ece
+- Matched symbols: KOTAKBANK, HCLTECH (moving today: HCLTECH)
+- Keywords: RBI, round-up
+- Thesis match: none
+- Score: 7
+- Alert id: fb8285154b2b
+- Second-order candidates: 
+
+## 6. [7 HIGH] Hindustan Construction Company Limited: a press release dated December 04, 2026, titled "HCC wins ₹204 crore repeat order from Hindalco".
+
+- Time: 2026-12-04 14:54 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.com/corporate/HCC_04122026145408_Exchange.pdf
+- Matched symbols: HINDALCO
+- Keywords: order win
+- Thesis match: none
+- Score: 7
+- Alert id: 3ec38d236dcd
+- Second-order candidates: 
+
+## 7. [6 HIGH] Bajaj Auto Credit Limited: Catalyst Trusteeship Limited has informed the exchange for Bajaj Auto Credit Limited regarding Security Cover Certificate of ISIN INE18UV07012 for Q2 for the FY 2026-2027
+
+- Time: 2026-12-04 18:30 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.com/corporate/CTL_04122026183049_SCC_BACL_SEPT26.pdf
+- Matched symbols: BAJAJ-AUTO
+- Keywords: results
+- Thesis match: none
+- Score: 6
+- Alert id: a5ae3e0fed74
+- Second-order candidates: 
+
+## 8. [6 HIGH] Bajaj Auto Credit Limited: Catalyst Trusteeship Limited has informed the exchange for Bajaj Auto Credit Limited regarding Security Cover Certificate of ISIN INE18UV07020 for Q2 for the FY 2026-2027
+
+- Time: 2026-12-04 18:30 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.com/corporate/CTL_04122026183049_SCC_BACL_SEPT26.pdf
+- Matched symbols: BAJAJ-AUTO
+- Keywords: results
+- Thesis match: none
+- Score: 6
+- Alert id: 6d191570ec58
+- Second-order candidates: 
+
+## 9. [6 HIGH] Indigo Paints Limited: Outcome of Board Meeting held on 04-Dec-2026 for Buy-back
 
 - Time: 2026-12-04 12:14 IST
 - Source: NSE announcements
@@ -39,9 +111,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: d6231ff2d0d5
-- Second-order candidates: 
+- Second-order candidates: Winner: Indigo Paints holders if tender-offer price is at a premium; EPS accretion from lower share count. Size and price not verified (filing not readable here). / Losers: none clear - a small-cap buy-back has no named counterparty. / Catalyst: scheduled - record date and tender window follow the board outcome; dates unverified. / Thesis fit: none (terms unverified, so no draft)
 
-## 4. [6 HIGH] ETERNAL LIMITED: acquisition of shares of Vivish Technologies Private Limited and sale of shares of Adonmo Private Limited.
+## 10. [6 HIGH] ETERNAL LIMITED: acquisition of shares of Vivish Technologies Private Limited and sale of shares of Adonmo Private Limited.
 
 - Time: 2026-12-04 12:07 IST
 - Source: NSE announcements
@@ -51,9 +123,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 7f9d4720831d
-- Second-order candidates: 
+- Second-order candidates: Winner: Eternal - small tuck-in and divestment, looks like portfolio tidying rather than a major deal. / Losers: none clear - both targets are unlisted. / Catalyst: surprise - routine Reg 30 update; no market-moving date. / Thesis fit: none
 
-## 5. [6 HIGH] Eternal Ltd: Announcement under Regulation 30 (LODR)-Updates on Acquisition
+## 11. [6 HIGH] Eternal Ltd: Announcement under Regulation 30 (LODR)-Updates on Acquisition
 
 - Time: 2026-12-04 12:07 IST
 - Source: BSE announcements
@@ -63,9 +135,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: df92a6816db9
-- Second-order candidates: 
+- Second-order candidates: Duplicate of 7f9d4720831d (same filing on BSE). No separate note needed. / Thesis fit: none
 
-## 6. [6 HIGH] Zetwerk Manufacturing Businesses Ltd: Announcement under Regulation 30 (LODR)-Acquisition
+## 12. [6 HIGH] Zetwerk Manufacturing Businesses Ltd: Announcement under Regulation 30 (LODR)-Acquisition
 
 - Time: 2026-12-04 11:57 IST
 - Source: BSE announcements
@@ -75,9 +147,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: e3135948b28f
-- Second-order candidates: 
+- Second-order candidates: Winner: unclear - PDF not readable from the sandbox, so target and size are unverified. / Losers: none clear - no mechanism evidenced in the headline. / Catalyst: surprise - Reg 30 filing; completion steps unknown. / Thesis fit: none (terms unverified, so no draft)
 
-## 7. [6 HIGH] Tech Mahindra Limited: Amalgamation/ Merger
+## 13. [6 HIGH] Tech Mahindra Limited: Amalgamation/ Merger
 
 - Time: 2026-12-04 10:27 IST
 - Source: NSE announcements
@@ -89,7 +161,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 980426d0e200
 - Second-order candidates: Winner: TECHM only marginally - merging wholly owned subsidiaries is internal tidy-up (fewer entities, lower compliance cost, tax/loss pooling at most). / Losers: none clear - intra-group merger, no outside counterparty or minority shareholders affected. / Catalyst: scheduled - NCLT/stock-exchange approval steps follow, but no price-relevant date; same-day filing as the two companion alerts (b745e0790432, 497cdfac66b8). / Thesis fit: none (internal restructuring, coin flip at best, no draft)
 
-## 8. [6 HIGH] Tech Mahindra Limited: Plan of Merger of wholly owned subsidiaries
+## 14. [6 HIGH] Tech Mahindra Limited: Plan of Merger of wholly owned subsidiaries
 
 - Time: 2026-12-04 10:25 IST
 - Source: NSE announcements
@@ -101,7 +173,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: b745e0790432
 - Second-order candidates: Winner: same as 980426d0e200 - administrative simplification only. / Losers: none clear. / Catalyst: scheduled - approvals pending - one clause: wholly owned subsidiary mergers carry no valuation swap. / Thesis fit: none
 
-## 9. [6 HIGH] Tech Mahindra Ltd: Announcement under Regulation 30 (LODR)-Restructuring
+## 15. [6 HIGH] Tech Mahindra Ltd: Announcement under Regulation 30 (LODR)-Restructuring
 
 - Time: 2026-12-04 10:24 IST
 - Source: BSE announcements
@@ -112,75 +184,3 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Score: 6
 - Alert id: 497cdfac66b8
 - Second-order candidates: Winner: duplicate of the NSE filings (980426d0e200, b745e0790432) for the same subsidiary-merger plan. / Losers: none clear. / Catalyst: scheduled - routine approvals - no market-moving date. / Thesis fit: none
-
-## 10. [6 HIGH] NBIS +12.2% vs previous close (close 114.85, bar 2026-12-03)
-
-- Time: 2026-12-04 09:46 IST
-- Source: Yahoo quotes
-- Link: https://finance.yahoo.com/quote/NBIS
-- Matched symbols: NBIS (moving today: NBIS)
-- Keywords: price move
-- Thesis match: none
-- Score: 6
-- Alert id: a961124ab595
-- Second-order candidates: Winner: Nebius (NBIS) - AI-compute demand story; cause not confirmed. / Losers: none clear - rival GPU-cloud operators (CRWV) only if the move is a pricing or contract shift, which is unevidenced. / Catalyst: unknown - no news found (one search returned only undated or older Nebius articles) / Thesis fit: none
-
-## 11. [6 HIGH] Stocks to focus today: Tech Mahindra, IEX, Dr Reddy’s, IREDA, Refex Ind, NBCC, TVS Motor and others
-
-- Time: 2026-12-04 07:21 IST
-- Source: BusinessLine
-- Link: https://www.thehindubusinessline.com/markets/stocks-to-focus-today-tech-mahindra-iex-dr-reddys-ireda-refex-ind-nbcc-tvs-motor-and-others/article71775661.ece
-- Matched symbols: TECHM, DRREDDY
-- Keywords: none
-- Thesis match: none
-- Score: 6
-- Alert id: ccfa776e8a4c
-- Second-order candidates: False match: pre-market round-up of many stocks; no single catalyst.
-
-## 12. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO as on December 03, 2026 is Rs. 39.6397.
-
-- Time: 2026-12-04 07:00 IST
-- Source: NSE announcements
-- Link: 
-- Matched symbols: RELIANCE
-- Keywords: results
-- Thesis match: none
-- Score: 6
-- Alert id: d0df9aa97696
-- Second-order candidates: False match: routine mutual fund NAV notice, not a company catalyst.
-
-## 13. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO as on December 03, 2026 is Rs. 13.7364.
-
-- Time: 2026-12-04 07:00 IST
-- Source: NSE announcements
-- Link: 
-- Matched symbols: RELIANCE
-- Keywords: results
-- Thesis match: none
-- Score: 6
-- Alert id: da73c6184830
-- Second-order candidates: False match: routine mutual fund NAV notice, not a company catalyst.
-
-## 14. [6 HIGH] Gamco Ltd: Update Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015
-
-- Time: 2026-12-03 22:07 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/a13e8b5c-9ffd-442e-8c14-06e3c88a3f37.pdf
-- Matched symbols: none
-- Keywords: stake sale, M&A
-- Thesis match: none
-- Score: 6
-- Alert id: c4a07418897f
-- Second-order candidates: Winner: none clear - PDF unreadable here, no symbol matched; stake sale/M&A keywords unverified. / Losers: none clear / Catalyst: unknown - filing content unseen, 03-Dec 22:07 IST / Thesis fit: none
-
-## 15. [6 HIGH] Indian Renewable Energy Development Agency Ltd: Announcement under Regulation 30 (LODR)-Memorandum of Understanding /Agreements
-
-- Time: 2026-12-03 21:40 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/8bdbaa32-31ea-4a72-8ff9-37c0c380cbf9.pdf
-- Matched symbols: SBIN
-- Keywords: SEBI
-- Thesis match: none
-- Score: 6
-- Alert id: 0265cee0bd07
-- Second-order candidates: Winner: IREDA - MoU may widen its renewable lending pipeline; counterparty and size unverified. Matched symbol SBIN is a false match (likely a bank partner at most). / Losers: none clear / Catalyst: surprise - MoUs are non-binding, no dated event ahead / Thesis fit: none
