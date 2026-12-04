@@ -1,6 +1,6 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-12-04 09:46 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news. Failed: Business Standard (HTTPError: HTTP Error 403: Forbidden).
+Generated 2026-12-04 10:14 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news. Failed: Business Standard (HTTPError: HTTP Error 403: Forbidden).
 Quotes: 54 symbols checked, 2 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
@@ -15,7 +15,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 9
 - Alert id: 62933a463ef5
-- Second-order candidates: 
+- Second-order candidates: Winner: unclear - PDF not readable from the sandbox, so target, size and funding are unverified; Tata Steel only if the deal adds capacity or raw-material security. / Losers: none clear - no counterparty or mechanism evidenced in the headline. / Catalyst: surprise - evening Reg 30 filing; completion steps unknown - keywords listing/SEBI are boilerplate. / Thesis fit: none (terms unverified, so no draft)
 
 ## 2. [8 HIGH] Happiest Minds shares surge nearly 12% after CCI approves ITC Infotech stake acquisition, merger
 
@@ -39,7 +39,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: a961124ab595
-- Second-order candidates: 
+- Second-order candidates: Winner: Nebius (NBIS) - AI-compute demand story; cause not confirmed. / Losers: none clear - rival GPU-cloud operators (CRWV) only if the move is a pricing or contract shift, which is unevidenced. / Catalyst: unknown - no news found (one search returned only undated or older Nebius articles) / Thesis fit: none
 
 ## 4. [6 HIGH] Stocks to focus today: Tech Mahindra, IEX, Dr Reddy’s, IREDA, Refex Ind, NBCC, TVS Motor and others
 
@@ -51,7 +51,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: ccfa776e8a4c
-- Second-order candidates: 
+- Second-order candidates: False match: pre-market round-up of many stocks; no single catalyst.
 
 ## 5. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO as on December 03, 2026 is Rs. 39.6397.
 
@@ -63,7 +63,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: d0df9aa97696
-- Second-order candidates: 
+- Second-order candidates: False match: routine mutual fund NAV notice, not a company catalyst.
 
 ## 6. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO as on December 03, 2026 is Rs. 13.7364.
 
@@ -75,7 +75,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: da73c6184830
-- Second-order candidates: 
+- Second-order candidates: False match: routine mutual fund NAV notice, not a company catalyst.
 
 ## 7. [6 HIGH] Gamco Ltd: Update Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015
 
@@ -87,7 +87,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: c4a07418897f
-- Second-order candidates: 
+- Second-order candidates: Winner: none clear - PDF unreadable here, no symbol matched; stake sale/M&A keywords unverified. / Losers: none clear / Catalyst: unknown - filing content unseen, 03-Dec 22:07 IST / Thesis fit: none
 
 ## 8. [6 HIGH] Indian Renewable Energy Development Agency Ltd: Announcement under Regulation 30 (LODR)-Memorandum of Understanding /Agreements
 
@@ -99,7 +99,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 0265cee0bd07
-- Second-order candidates: 
+- Second-order candidates: Winner: IREDA - MoU may widen its renewable lending pipeline; counterparty and size unverified. Matched symbol SBIN is a false match (likely a bank partner at most). / Losers: none clear / Catalyst: surprise - MoUs are non-binding, no dated event ahead / Thesis fit: none
 
 ## 9. [5] Pradhin Ltd: Results Of The Q2 As On CIRP Date For The Financial Year 2025-26
 
