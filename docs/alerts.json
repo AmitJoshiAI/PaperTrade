@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-04T20:12+05:30",
+ "generated_at": "2026-12-07T09:46+05:30",
  "feeds": [
   {
    "id": "nse",
    "name": "NSE announcements",
    "ok": true,
-   "items": 1429,
+   "items": 82,
    "error": null,
    "optional": false,
-   "seconds": 0.6
+   "seconds": 0.5
   },
   {
    "id": "nse_results",
@@ -23,12 +23,12 @@
    "id": "bse",
    "name": "BSE announcements",
    "ok": true,
-   "items": 100,
+   "items": 47,
    "error": null,
    "optional": false,
    "path": "cffi_api",
    "skipped": [],
-   "seconds": 2.5
+   "seconds": 1.6
   },
   {
    "id": "et_markets",
@@ -37,7 +37,7 @@
    "items": 50,
    "error": null,
    "optional": false,
-   "seconds": 0.4
+   "seconds": 0.2
   },
   {
    "id": "et_stocks",
@@ -46,7 +46,7 @@
    "items": 50,
    "error": null,
    "optional": false,
-   "seconds": 0.9
+   "seconds": 0.2
   },
   {
    "id": "bs_markets",
@@ -55,7 +55,7 @@
    "items": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden",
    "optional": false,
-   "seconds": 1.7
+   "seconds": 1.9
   },
   {
    "id": "bl_markets",
@@ -64,7 +64,7 @@
    "items": 60,
    "error": null,
    "optional": false,
-   "seconds": 0.4
+   "seconds": 0.2
   },
   {
    "id": "moneycontrol",
@@ -77,7 +77,7 @@
    "skipped": [
     "curl_cffi RSS: ValueError: RSS stale (newest item 2024-04-23)"
    ],
-   "seconds": 2.3
+   "seconds": 2.4
   },
   {
    "id": "cnbc",
@@ -91,21 +91,204 @@
  ],
  "optional_unavailable": [],
  "quotes_checked": 54,
- "movers": 3,
+ "movers": 2,
  "quotes_error": null,
- "new_alerts": 12,
+ "new_alerts": 45,
  "high_score": 6,
- "seconds": 6.9,
+ "seconds": 5.1,
  "theses": [],
  "watchlist_size": 54,
  "alerts": [
   {
+   "id": "e1c0db127984",
+   "kind": "news",
+   "time": null,
+   "source": "Moneycontrol",
+   "headline": "Monomark Engineering IPO allotment today; check status on BSE, NSE and registrar",
+   "summary": "The basis of allotment for Monomark Engineering (India) Limited's initial public offering (IPO) is expected to be finalised today, December 7. The Rs 175.50-crore public issue, which closed for subscription on December 4, attracted bids 139",
+   "link": "https://www.moneycontrol.com/news/business/ipo/monomark-engineering-ipo-allotment-today-check-status-on-bse-nse-and-registrar-14097445.html",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "IPO"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-07T09:46+05:30"
+  },
+  {
+   "id": "c1e5483c3afe",
+   "kind": "news",
+   "time": null,
+   "source": "Moneycontrol",
+   "headline": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?",
+   "summary": "The market is expected to remain in a consolidation phase and trade within a range for the next few sessions. Here are some short-term trading ideas to consider.",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
+   "symbols": [
+    "CIPLA"
+   ],
+   "symbol_keys": [
+    "CIPLA"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-07T09:46+05:30"
+  },
+  {
+   "id": "070b44144d2b",
+   "kind": "news",
+   "time": null,
+   "source": "Moneycontrol",
+   "headline": "Digital lender Fibe parent Social Worth Technologies to open IPO on December 10; sets price band at Rs 170-179",
+   "summary": "Social Worth Technologies IPO | The company, backed by TPG, Norwest Capital, Fidelity, and Kariba Holdings, is seeking a valuation of approximately Rs 6,800 crore at the upper end of the price band.",
+   "link": "https://www.moneycontrol.com/news/business/ipo/digital-lender-fibe-parent-social-worth-technologies-to-open-ipo-on-december-10-sets-price-band-at-rs-170-179-14097292.html",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "IPO"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-07T09:46+05:30"
+  },
+  {
+   "id": "5dfed200a729",
+   "kind": "news",
+   "time": null,
+   "source": "Moneycontrol",
+   "headline": "OYO parent PRISM sets Rs 12-13 price band for Rs 3,350-crore IPO, eyes Rs 23,000-crore valuation",
+   "summary": "PRISM IPO | The public issue will open for subscription on December 11 and close on December 15, while the one-day anchor book for institutional investors will open on December 10.",
+   "link": "https://www.moneycontrol.com/news/business/ipo/oyo-parent-prism-sets-price-band-at-rs-12-13-for-rs-3-350-crore-ipo-seeks-valuation-of-around-rs-23-000-crore-14097289.html",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "IPO"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-07T09:46+05:30"
+  },
+  {
+   "id": "102796240cf3",
+   "kind": "news",
+   "time": null,
+   "source": "Moneycontrol",
+   "headline": "RBI front-loads rate action with a hawkish tone; bulk of the tightening done",
+   "summary": "With 75 bps delivered cumulatively, Abhishek Bisen believes the bulk of the tightening is done. If the next two reading undershoot RBI projections then RBI choose to pause as the tight liquidity is already working.",
+   "link": "https://www.moneycontrol.com/news/opinion/rbi-front-loads-rate-action-with-a-hawkish-tone-bulk-of-the-tightening-done-14097270.html",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "RBI"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-07T09:46+05:30"
+  },
+  {
+   "id": "cf8b6b153d6c",
+   "kind": "news",
+   "time": null,
+   "source": "Moneycontrol",
+   "headline": "Fed decision, CPI data and dot plot in focus this week as weak jobs data clouds 2027 rate hike outlook",
+   "summary": "Attention now turns to the Federal Reserve's December 9 policy meeting, where markets overwhelmingly expect a 25-basis-point rate increase to 4.00 percent-4.25 percent.",
+   "link": "https://www.moneycontrol.com/news/opinion/fed-decision-cpi-data-and-dot-plot-in-focus-this-week-as-weak-jobs-data-clouds-2027-rate-hike-outlook-14097269.html",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "guidance"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-07T09:46+05:30"
+  },
+  {
+   "id": "3b1c3beb923c",
+   "kind": "news",
+   "time": null,
+   "source": "Moneycontrol",
+   "headline": "Daily Voice: Earnings revival could fuel 2027 market comeback, over 15% returns possible, says Chandraprakash Padiyar",
+   "summary": "Chandraprakash Padiyar of Tata Asset Management remains constructive on the long-term growth prospects of the power, defence and industrials sectors.",
+   "link": "https://www.moneycontrol.com/news/business/markets/daily-voice-earnings-revival-could-fuel-2027-market-comeback-over-15-returns-possible-says-chandraprakash-padiyar-14097268.html",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-07T09:46+05:30"
+  },
+  {
+   "id": "1c1f0d3ef3bb",
+   "kind": "news",
+   "time": null,
+   "source": "Moneycontrol",
+   "headline": "IPO Action: 15 public issues to hit capital markets; 10 stocks to make debut next week",
+   "summary": "The total fundraising through these 15 initial public offerings (IPOs) is expected to be around Rs 9,850 crore, including Rs 9,604 crore worth of mainboard public issues.",
+   "link": "https://www.moneycontrol.com/news/business/ipo/ipo-action-15-public-issues-to-hit-capital-markets-10-stocks-to-make-debut-next-week-14097170.html",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "IPO",
+    "listing"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-07T09:46+05:30"
+  },
+  {
+   "id": "e6e82f9b398d",
+   "kind": "news",
+   "time": null,
+   "source": "Moneycontrol",
+   "headline": "FirstCry parent cuts Swara Baby IPO to Rs 632 crore after 66% subscription",
+   "summary": "Brainbees Solutions has reduced its stake sale in the diaper maker by nearly 39 percent, while the fresh issue has been cut by 10 percent, taking the overall offering down from Rs 800 crore.",
+   "link": "https://www.moneycontrol.com/news/business/markets/firstcry-parent-cuts-swara-baby-ipo-to-rs-632-crore-after-66-subscription-14097001.html",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "IPO"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-07T09:46+05:30"
+  },
+  {
    "id": "3f3d1002c535",
    "kind": "price",
-   "time": "2026-12-04T20:12+05:30",
+   "time": "2026-12-07T09:46+05:30",
    "source": "Yahoo quotes",
-   "headline": "CRWV -10.0% vs previous close (close 49.14, bar 2026-12-04)",
-   "summary": "Headlines this run: Stocks making the biggest moves early Friday: CoreWeave, Arm, Nvidia & more",
+   "headline": "CRWV -12.2% vs previous close (close 47.94, bar 2026-12-04)",
+   "summary": "No matching headline in this run's feeds.",
    "link": "https://finance.yahoo.com/quote/CRWV",
    "symbols": [
     "CRWV"
@@ -123,16 +306,16 @@
    "high": true,
    "theses": [],
    "second_order_candidates": [],
-   "change_pct": -10.03,
-   "volume_x": 0.13,
-   "first_seen": "2026-12-04T20:12+05:30"
+   "change_pct": -12.23,
+   "volume_x": 0.73,
+   "first_seen": "2026-12-07T09:46+05:30"
   },
   {
    "id": "a4a426dda7d9",
    "kind": "price",
-   "time": "2026-12-04T20:12+05:30",
+   "time": "2026-12-07T09:46+05:30",
    "source": "Yahoo quotes",
-   "headline": "NBIS -10.7% vs previous close (close 102.54, bar 2026-12-04)",
+   "headline": "NBIS -11.5% vs previous close (close 101.65, bar 2026-12-04)",
    "summary": "No matching headline in this run's feeds.",
    "link": "https://finance.yahoo.com/quote/NBIS",
    "symbols": [
@@ -151,102 +334,18 @@
    "high": true,
    "theses": [],
    "second_order_candidates": [],
-   "change_pct": -10.72,
-   "volume_x": 0.16,
-   "first_seen": "2026-12-04T20:12+05:30"
+   "change_pct": -11.49,
+   "volume_x": 0.8,
+   "first_seen": "2026-12-07T09:46+05:30"
   },
   {
-   "id": "6df0399d01e3",
+   "id": "cad2f79a420c",
    "kind": "news",
-   "time": "2026-12-04T20:10+05:30",
+   "time": "2026-12-07T09:45+05:30",
    "source": "BSE announcements",
-   "headline": "Crystal Crop Protection Ltd: Announcement under Regulation 30 (LODR)-Credit Rating",
-   "summary": "Company Update. Crystal Crop Protection Limited has informed the Exchange about Credit Rating",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/16cf8a92-b051-4ff8-9e74-39be8791f5d3.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "rating"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T20:12+05:30"
-  },
-  {
-   "id": "0beb8b0b5eb8",
-   "kind": "news",
-   "time": "2026-12-04T20:07+05:30",
-   "source": "NSE announcements",
-   "headline": "Allied Blenders and Distillers Limited: Incorporation of a Wholly Owned Subsidiary Company",
-   "summary": "Incorporation of a Wholly Owned Subsidiary Company |SUBJECT: Acquisition",
-   "link": "https://nsearchives.nseindia.com/corporate/ABDINDIA_04122026200719_SE_Intimation_-_Incorporation_of_WOS_sd.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "M&A"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T20:12+05:30"
-  },
-  {
-   "id": "954a724ab391",
-   "kind": "news",
-   "time": "2026-12-04T20:06+05:30",
-   "source": "CNBC top news",
-   "headline": "Stocks making the biggest moves early Friday: CoreWeave, Arm, Nvidia & more",
-   "summary": "Follow along as CNBC highlights the biggest stock moves of the day.",
-   "link": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html",
-   "symbols": [
-    "CRWV"
-   ],
-   "symbol_keys": [
-    "US:CRWV"
-   ],
-   "keywords": [],
-   "moving": [
-    "CRWV"
-   ],
-   "score": 5,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T20:12+05:30"
-  },
-  {
-   "id": "277e09fecd5b",
-   "kind": "news",
-   "time": "2026-12-04T19:54+05:30",
-   "source": "NSE announcements",
-   "headline": "Bkm Industries Limited: The Exchange has sought clarification from Bkm Industries Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: -1. Consolidated auditors report not submitted The response of the Company is awaited.",
-   "summary": "The Exchange has sought clarification from Bkm Industries Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company",
-   "link": "",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T20:12+05:30"
-  },
-  {
-   "id": "9597a3ca4c3f",
-   "kind": "news",
-   "time": "2026-12-04T19:41+05:30",
-   "source": "NSE announcements",
-   "headline": "Tech Mahindra Limited: Schedule of Analysts or Institutional Investors Meet",
-   "summary": "TECH MAHINDRA LIMITED has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
-   "link": "https://nsearchives.nseindia.com/corporate/xbrl/SAIIM_2421_WebXMLFile_20261204_194127561.xml",
+   "headline": "Tech Mahindra Ltd: Announcement under Regulation 30 (LODR)-Investor Presentation",
+   "summary": "Company Update. Investor Presentation enclosed.",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/bd209430-07dc-416f-bbd2-e5a0bd3c7b1b.pdf",
    "symbols": [
     "TECHM"
    ],
@@ -259,56 +358,16 @@
    "high": false,
    "theses": [],
    "second_order_candidates": [],
-   "first_seen": "2026-12-04T20:12+05:30"
+   "first_seen": "2026-12-07T09:46+05:30"
   },
   {
-   "id": "4c6d5d1a41c9",
+   "id": "8f5e18bd58c5",
    "kind": "news",
-   "time": "2026-12-04T19:39+05:30",
-   "source": "BSE announcements",
-   "headline": "IIFL Finance Ltd: Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
-   "summary": "AGM/EGM. IIFL Finance Limited has informed the exchange about the voting results and scrutinizer''s report of the EGM held on December 04, 2026",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d595d7b0-f4c7-4741-9f80-29e244b41d2d.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T20:12+05:30"
-  },
-  {
-   "id": "6a0773a016a0",
-   "kind": "news",
-   "time": "2026-12-04T19:38+05:30",
+   "time": "2026-12-07T09:43+05:30",
    "source": "NSE announcements",
-   "headline": "IIFL Finance Limited: voting results.",
-   "summary": "IIFL Finance Limited has submitted the Exchange a copy Srutinizers report of Extraordinary General Meeting held on December 04, 2026. Further, the company has informed the Exchange regarding voting results. |SUBJECT: Shareholders meeting",
-   "link": "https://nsearchives.nseindia.com/corporate/IIFL_04122026192932_SEintimationReg44_Final.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T20:12+05:30"
-  },
-  {
-   "id": "14f72a777bef",
-   "kind": "news",
-   "time": "2026-12-04T19:37+05:30",
-   "source": "NSE announcements",
-   "headline": "Tech Mahindra Limited: Schedule of meet",
-   "summary": "Tech Mahindra Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
-   "link": "https://nsearchives.nseindia.com/corporate/Apekshakhemka_04122026193703_IntimationforInvestorConference_S.pdf",
+   "headline": "Tech Mahindra Limited: Investor Presentation",
+   "summary": "Tech Mahindra Limited has informed the Exchange about Investor Presentation |SUBJECT: Investor Presentation",
+   "link": "https://nsearchives.nseindia.in/corporate/Apekshakhemka_07122026094243_IntimationforInvestorPresentation_S.pdf",
    "symbols": [
     "TECHM"
    ],
@@ -321,1851 +380,15 @@
    "high": false,
    "theses": [],
    "second_order_candidates": [],
-   "first_seen": "2026-12-04T20:12+05:30"
+   "first_seen": "2026-12-07T09:46+05:30"
   },
   {
-   "id": "67d91434ca72",
+   "id": "75d6990b8377",
    "kind": "news",
-   "time": "2026-12-04T19:35+05:30",
-   "source": "BSE announcements",
-   "headline": "Tech Mahindra Ltd: Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-   "summary": "Company Update. Intimation for Schedule of Investor Interaction.",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7b233afa-d15f-4711-a7a8-2a3ab131ef3b.pdf",
-   "symbols": [
-    "TECHM"
-   ],
-   "symbol_keys": [
-    "TECHM"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T20:12+05:30"
-  },
-  {
-   "id": "27f6dcdd5107",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "Taking Stock: Market welcomes RBI's 50 bps rate hike; Nifty rises to 25,700, Sensex jumps 430 pts",
-   "summary": "For the week, BSE Sensex added 0.5 percent and Nifty rose 0.3 percent.",
-   "link": "https://www.moneycontrol.com/news/business/markets/taking-stock-market-welcomes-rbi-s-50-bps-rate-hike-nifty-rises-to-25-700-sensex-jumps-430-pts-14096015.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "RBI"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "ebc25865867d",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "Live: Sensex, Nifty log weekly gain; rate-sensitive stocks in focus after RBI hike | Closing Bell",
-   "summary": "Markets snap a three-day losing streak and are set for weekly gains as the RBI's 50 bps rate hike to 6% ignites banking stocks. The Sensex is up around 350 points and the Nifty is above 25,650, though both are off the day's high, while broa",
-   "link": "https://www.moneycontrol.com/news/videos/business/earnings/live-sensex-nifty-log-weekly-gain-rate-sensitive-stocks-in-focus-after-rbi-hike-closing-bell-14096080.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "RBI"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "386da2839457",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "Tata Chemicals shares rise up to 7.5% as report says Tata Sons creates IPO taskforce",
-   "summary": "Tata Sons is under pressure to list because the Reserve Bank of India classifies it as an upper-layer non-banking financial ​company",
-   "link": "https://www.moneycontrol.com/news/business/markets/tata-chemicals-shares-rise-up-to-7-5-as-report-says-tata-sons-creates-ipo-taskforce-14096105.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "9182eb4d31e5",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "Travelstack Tech IPO subscribed 15% on Day 1; QIBs lead demand",
-   "summary": "The initial public offering (IPO) of Travelstack Tech, the parent company of corporate travel management platform TravelPlus, opened for subscription on December 4, with the issue receiving 15 percent subscription by 5:00 pm on the first da",
-   "link": "https://www.moneycontrol.com/news/business/ipo/travelstack-tech-ipo-subscribed-9-so-far-on-day-1-qibs-lead-demand-14096048.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "09001c23041e",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "RIL gets ‘overweight’ rating from Morgan Stanley, brokerage sees up to 28% upside",
-   "summary": "Morgan Stanley expects the company's monetisation cycle to gather pace, supporting an improvement in returns and cash generation.",
-   "link": "https://www.moneycontrol.com/news/business/markets/ril-gets-overweight-rating-from-morgan-stanley-brokerage-sees-up-to-28-upside-14095986.html",
-   "symbols": [
-    "RELIANCE"
-   ],
-   "symbol_keys": [
-    "RELIANCE"
-   ],
-   "keywords": [
-    "rating"
-   ],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "32671cc340b0",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "Integris Medtech IPO subscribed 8% on opening day; retail portion booked 31%",
-   "summary": "The initial public offering (IPO) of Integris Medtech, a medical products and laboratory solutions company, opened for subscription on December 4, with the issue receiving 8 percent subscription by 5:00 pm on the first day of bidding, accor",
-   "link": "https://www.moneycontrol.com/news/business/ipo/integris-medtech-ipo-subscription-status-and-listing-expectations-should-you-apply-14096001.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "d740a4a23765",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "TMC Transformers IPO subscribed 14% on Day 1; retail investors drive demand",
-   "summary": "The initial public offering (IPO) of Gujarat-based transformer manufacturer TMC Transformers (India) opened for subscription on December 4, with the issue receiving 14 percent subscription by 5:00 pm on the first day of bidding, according t",
-   "link": "https://www.moneycontrol.com/news/business/ipo/tmc-transformers-ipo-subscribed-7-so-far-on-day-1-retail-investors-drive-demand-14095868.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "94135d53b7a2",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "Encube Ethicals IPO subscribed over 2x on Day 2; NII portion booked nearly 5.5x",
-   "summary": "The initial public offering (IPO) of pharmaceutical company Encube Ethicals continued to witness strong investor interest on the second day of bidding, with the issue receiving 2.23 times subscription by 5:00 pm on December 4, as per NSE da",
-   "link": "https://www.moneycontrol.com/news/business/ipo/encube-ethicals-ipo-fully-subscribed-on-second-day-of-bidding-nii-portion-booked-over-2-5x-14095814.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "146b25043665",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "Swara Baby Products IPO subscribed 66% on last day of bidding; QIB portion booked 1.6x",
-   "summary": "The initial public offering (IPO) of Swara Baby Products saw subdued demand on the last day of bidding, with the issue receiving 66 percent subscription by 5:00 pm on December 4, according to NSE data.",
-   "link": "https://www.moneycontrol.com/news/business/ipo/swara-baby-products-ipo-subscribed-24-so-far-on-day-3-qibs-retail-investors-lead-demand-14095794.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "bdfb8a2376f2",
-   "kind": "price",
-   "time": "2026-12-04T19:33+05:30",
-   "source": "Yahoo quotes",
-   "headline": "HCLTECH +4.4% vs previous close (close 1438.8, bar 2026-12-04)",
-   "summary": "Headlines this run: HCL Tech Share Price Highlights: HCL Tech Stock Price History | HCL Tech Share Price Highlights: HCL Tech Stock Price History | Sensex today | Stock Market Highlights: Sensex ends 429 pts higher at 83,796; Nifty closes near 25,700 as RBI hikes repo rate; HCL Tech, Kotak Bank top gainers",
-   "link": "https://finance.yahoo.com/quote/HCLTECH.NS",
-   "symbols": [
-    "HCLTECH"
-   ],
-   "symbol_keys": [
-    "HCLTECH"
-   ],
-   "keywords": [
-    "price move"
-   ],
-   "moving": [
-    "HCLTECH"
-   ],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "change_pct": 4.37,
-   "volume_x": 1.61,
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "2c111a309dd3",
-   "kind": "news",
-   "time": "2026-12-04T19:31+05:30",
-   "source": "CNBC top news",
-   "headline": "Stocks making the biggest moves premarket: CoreWeave, Arm, Nvidia & more",
-   "summary": "Follow along as CNBC highlights the biggest stock moves of the day.",
-   "link": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html",
-   "symbols": [
-    "CRWV"
-   ],
-   "symbol_keys": [
-    "US:CRWV"
-   ],
-   "keywords": [],
-   "moving": [
-    "CRWV"
-   ],
-   "score": 5,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "48dca28c8672",
-   "kind": "news",
-   "time": "2026-12-04T19:30+05:30",
-   "source": "CNBC top news",
-   "headline": "Pathstone launches private aviation advisory as wealth managers broaden services for the ultra-rich",
-   "summary": "The race among wealth advisers to become rich clients' one-stop shop is moving to the tarmac.",
-   "link": "https://www.cnbc.com/2026/12/04/pathstone-launches-private-aviation-advisory-for-ultra-rich-clients.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "enters/launches business"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T20:12+05:30"
-  },
-  {
-   "id": "3029d377cfca",
-   "kind": "news",
-   "time": "2026-12-04T19:26+05:30",
-   "source": "BSE announcements",
-   "headline": "Assam Entrade Ltd: Results For The Quarter And Half Year Ended 30/09/2026 (Revised)",
-   "summary": "Result. Standalone and Consolidated Financial Results (Revised) for the quarter and half year ended 30th September, 2026",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9251307e-d0df-4c52-b598-c26e39d73f9b.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "4bbb181cbe64",
-   "kind": "news",
-   "time": "2026-12-04T19:26+05:30",
-   "source": "BSE announcements",
-   "headline": "Supriya Lifescience Ltd: Announcement under Regulation 30 (LODR)-Newspaper Publication",
-   "summary": "Company Update. Newspaper Publication of Public Announcement for Buyback.",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2f7463d4-aba2-4009-a75f-3635963a8b5f.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "buyback"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "6caf126bd2a0",
-   "kind": "news",
-   "time": "2026-12-04T19:25+05:30",
+   "time": "2026-12-07T09:30+05:30",
    "source": "NSE announcements",
-   "headline": "Supriya Lifescience Limited: Copy of Newspaper Publication for Public Announcement of Buyback.",
-   "summary": "Supriya Lifescience Limited has informed the Exchange about Copy of Newspaper Publication for Public Announcement of Buyback. |SUBJECT: Copy of Newspaper Publication",
-   "link": "https://nsearchives.nseindia.com/corporate/SUPRIYA_04122026192448_PublicAnnouncement041226.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "buyback"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "477db32b8999",
-   "kind": "news",
-   "time": "2026-12-04T19:23+05:30",
-   "source": "NSE announcements",
-   "headline": "Aakaar Medical Technologies Limited: voting results.",
-   "summary": "Aakaar Medical Technologies Limited has submitted the Exchange a copy Srutinizers report of Postal Ballot. Further, the company has informed the Exchange regarding voting results. |SUBJECT: Shareholders meeting",
-   "link": "https://nsearchives.nseindia.com/corporate/AAKAAR2025_04122026192331_Intimation_with_Scrutinizer_Report.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "0d184eccfb70",
-   "kind": "news",
-   "time": "2026-12-04T19:22+05:30",
-   "source": "BSE announcements",
-   "headline": "Supriya Lifescience Ltd: Announcement under Regulation 30 (LODR)-Public Announcement-Buyback of Shares",
-   "summary": "Company Update. Enclosed herewith is the Board Resolution and Public Announcement for Buyback of Shares.",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/619b84b6-af13-4672-8dbd-d625e5dfeccf.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "buyback"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "ba4668e80b5a",
-   "kind": "news",
-   "time": "2026-12-04T19:21+05:30",
-   "source": "NSE announcements",
-   "headline": "Supriya Lifescience Limited: Board Resolution and public Announcement - Buyback of Shares",
-   "summary": "Supriya Lifescience Limited has informed the Exchange about Board Resolution and public Announcement - Buyback of Shares |SUBJECT: Public Announcement - Buyback of Shares",
-   "link": "https://nsearchives.nseindia.com/corporate/SUPRIYA_04122026192000_PublicAnnouncement041226.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "buyback"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "a35316266394",
-   "kind": "news",
-   "time": "2026-12-04T19:18+05:30",
-   "source": "BSE announcements",
-   "headline": "Anlon Healthcare Ltd: Announcement For Extension Of Date Of Completion Of The Acquisition Under Both The Share Swap Agreement Dated August 08, 2026.",
-   "summary": "Company Update. We have attached herewith announcement as per Reg. 30 of SEBI (LODR) Regulation, 2015. Kindly take the same on your record. Thank you.",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d9a2fc64-bfd1-4179-81f3-9708dd33f7af.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "M&A"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "8b9a684a5447",
-   "kind": "news",
-   "time": "2026-12-04T19:10+05:30",
-   "source": "BSE announcements",
-   "headline": "Jumbo Finance Ltd: Resubmission Of Financial Results For The Quarter Ending 30.09.2026.",
-   "summary": "Result. In terms of regulation 30 & 33 of the SEBI (LODR), Regulation, 2015, this is to inform that the meeting of the board of directors of the company held on 14.11.2026 and the company had filed ....",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ccbfe0c1-070b-4010-8b0b-904bc898ee64.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "c92f0a4bdae8",
-   "kind": "news",
-   "time": "2026-12-04T19:09+05:30",
-   "source": "NSE announcements",
-   "headline": "Kotak Securities Limited: Record Date Updates",
-   "summary": "Record Date Updates |SUBJECT: Record Date Updates",
-   "link": "https://nsearchives.nseindia.com/content/debt/WDM/08081_04122026190816_Conso_Record_Date_YV4_to_ZR9.pdf",
-   "symbols": [
-    "KOTAKBANK"
-   ],
-   "symbol_keys": [
-    "KOTAKBANK"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "3901ade3ae94",
-   "kind": "news",
-   "time": "2026-12-04T19:08+05:30",
-   "source": "NSE announcements",
-   "headline": "Victory Electric Vehicles International Limited: Victory Electric Vehicles International Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
-   "summary": "Victory Electric Vehicles International Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026. |SUBJECT: Outcome of Board Meeting",
-   "link": "https://nsearchives.nseindia.com/corporate/VICTRORYELECTRIC_04122026190456_Financial_Results.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "1c33907ad87c",
-   "kind": "news",
-   "time": "2026-12-04T19:06+05:30",
-   "source": "NSE announcements",
-   "headline": "Paras Defence and Space Technologies Limited: voting results.",
-   "summary": "Paras Defence And Space Technologies Limited has submitted the Exchange a copy Srutinizers report of Postal Ballot. Further, the company has informed the Exchange regarding voting results. |SUBJECT: Shareholders meeting",
-   "link": "https://nsearchives.nseindia.com/corporate/PARAS_04122026190537_OutcomePB_Final.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "e3fe5e1327b0",
-   "kind": "news",
-   "time": "2026-12-04T19:05+05:30",
-   "source": "NSE announcements",
-   "headline": "PNC Media and Entertainment Limited: Proceedings of Postal Ballot. Further, the company has submitted the Exchange a copy of Srutinizers report along with voting results.",
-   "summary": "PNC Media and Entertainment Limited has informed the Exchange regarding Proceedings of Postal Ballot. Further, the company has submitted the Exchange a copy of Srutinizers report along with voting results. |SUBJECT: Shareholders meeting",
-   "link": "https://nsearchives.nseindia.com/corporate/PNC_04122026190454_outcome_of_postal_ballot_scrutinizer_report_and_annexures_ocr.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "c1a6b09041d0",
-   "kind": "news",
-   "time": "2026-12-04T19:03+05:30",
-   "source": "NSE announcements",
-   "headline": "SMFG India Credit Company Limited: Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07BS9 for Q2 for the FY 2026-2027",
-   "summary": "Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07BS9 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "link": "https://nsearchives.nseindia.com/corporate/CTL_04122026190352_SCC_SMICC_SEPT26.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "6e9a72b7484b",
-   "kind": "news",
-   "time": "2026-12-04T19:03+05:30",
-   "source": "NSE announcements",
-   "headline": "SMFG India Credit Company Limited: Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07BU5 for Q2 for the FY 2026-2027",
-   "summary": "Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07BU5 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "link": "https://nsearchives.nseindia.com/corporate/CTL_04122026190352_SCC_SMICC_SEPT26.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "6f8b86496398",
-   "kind": "news",
-   "time": "2026-12-04T19:03+05:30",
-   "source": "NSE announcements",
-   "headline": "SMFG India Credit Company Limited: Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07CE7 for Q2 for the FY 2026-2027",
-   "summary": "Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07CE7 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "link": "https://nsearchives.nseindia.com/corporate/CTL_04122026190352_SCC_SMICC_SEPT26.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "d4fd98e3e3a2",
-   "kind": "news",
-   "time": "2026-12-04T19:03+05:30",
-   "source": "NSE announcements",
-   "headline": "SMFG India Credit Company Limited: Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07CF4 for Q2 for the FY 2026-2027",
-   "summary": "Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07CF4 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "link": "https://nsearchives.nseindia.com/corporate/CTL_04122026190352_SCC_SMICC_SEPT26.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "5007af33b274",
-   "kind": "news",
-   "time": "2026-12-04T19:03+05:30",
-   "source": "NSE announcements",
-   "headline": "SMFG India Credit Company Limited: Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07CH0 for Q2 for the FY 2026-2027",
-   "summary": "Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07CH0 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "link": "https://nsearchives.nseindia.com/corporate/CTL_04122026190352_SCC_SMICC_SEPT26.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "ceb7d8cbbb4e",
-   "kind": "news",
-   "time": "2026-12-04T19:03+05:30",
-   "source": "NSE announcements",
-   "headline": "SMFG India Credit Company Limited: Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07CI8 for Q2 for the FY 2026-2027",
-   "summary": "Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07CI8 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "link": "https://nsearchives.nseindia.com/corporate/CTL_04122026190352_SCC_SMICC_SEPT26.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "35747302b6b6",
-   "kind": "news",
-   "time": "2026-12-04T19:03+05:30",
-   "source": "NSE announcements",
-   "headline": "SMFG India Credit Company Limited: Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07CJ6 for Q2 for the FY 2026-2027",
-   "summary": "Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07CJ6 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "link": "https://nsearchives.nseindia.com/corporate/CTL_04122026190352_SCC_SMICC_SEPT26.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "14a660df588d",
-   "kind": "news",
-   "time": "2026-12-04T19:03+05:30",
-   "source": "NSE announcements",
-   "headline": "SMFG India Credit Company Limited: Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07CL2 for Q2 for the FY 2026-2027",
-   "summary": "Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07CL2 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "link": "https://nsearchives.nseindia.com/corporate/CTL_04122026190352_SCC_SMICC_SEPT26.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "395876b64740",
-   "kind": "news",
-   "time": "2026-12-04T19:03+05:30",
-   "source": "NSE announcements",
-   "headline": "SMFG India Credit Company Limited: Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07CN8 for Q2 for the FY 2026-2027",
-   "summary": "Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07CN8 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "link": "https://nsearchives.nseindia.com/corporate/CTL_04122026190352_SCC_SMICC_SEPT26.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "8981163fa50f",
-   "kind": "news",
-   "time": "2026-12-04T19:03+05:30",
-   "source": "NSE announcements",
-   "headline": "SMFG India Credit Company Limited: Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07CO6 for Q2 for the FY 2026-2027",
-   "summary": "Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07CO6 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "link": "https://nsearchives.nseindia.com/corporate/CTL_04122026190352_SCC_SMICC_SEPT26.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "f7cec095468e",
-   "kind": "news",
-   "time": "2026-12-04T19:03+05:30",
-   "source": "NSE announcements",
-   "headline": "SMFG India Credit Company Limited: Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07CP3 for Q2 for the FY 2026-2027",
-   "summary": "Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07CP3 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "link": "https://nsearchives.nseindia.com/corporate/CTL_04122026190352_SCC_SMICC_SEPT26.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "a966d2b83176",
-   "kind": "news",
-   "time": "2026-12-04T19:03+05:30",
-   "source": "NSE announcements",
-   "headline": "SMFG India Credit Company Limited: Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07CQ1 for Q2 for the FY 2026-2027",
-   "summary": "Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07CQ1 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "link": "https://nsearchives.nseindia.com/corporate/CTL_04122026190352_SCC_SMICC_SEPT26.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "a9a95b92f2b0",
-   "kind": "news",
-   "time": "2026-12-04T19:03+05:30",
-   "source": "NSE announcements",
-   "headline": "SMFG India Credit Company Limited: Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07CR9 for Q2 for the FY 2026-2027",
-   "summary": "Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07CR9 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "link": "https://nsearchives.nseindia.com/corporate/CTL_04122026190352_SCC_SMICC_SEPT26.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "f0c39ac8571a",
-   "kind": "news",
-   "time": "2026-12-04T19:03+05:30",
-   "source": "NSE announcements",
-   "headline": "SMFG India Credit Company Limited: Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07CS7 for Q2 for the FY 2026-2027",
-   "summary": "Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07CS7 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "link": "https://nsearchives.nseindia.com/corporate/CTL_04122026190352_SCC_SMICC_SEPT26.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "a9a1b89fb244",
-   "kind": "news",
-   "time": "2026-12-04T19:03+05:30",
-   "source": "NSE announcements",
-   "headline": "SMFG India Credit Company Limited: Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07CW9 for Q2 for the FY 2026-2027",
-   "summary": "Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07CW9 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "link": "https://nsearchives.nseindia.com/corporate/CTL_04122026190352_SCC_SMICC_SEPT26.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "ed87a7d9bd96",
-   "kind": "news",
-   "time": "2026-12-04T19:03+05:30",
-   "source": "NSE announcements",
-   "headline": "SMFG India Credit Company Limited: Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07CU3 for Q2 for the FY 2026-2027",
-   "summary": "Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07CU3 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "link": "https://nsearchives.nseindia.com/corporate/CTL_04122026190352_SCC_SMICC_SEPT26.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "93813c16b6d5",
-   "kind": "news",
-   "time": "2026-12-04T19:03+05:30",
-   "source": "NSE announcements",
-   "headline": "SMFG India Credit Company Limited: Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07CV1 for Q2 for the FY 2026-2027",
-   "summary": "Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07CV1 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "link": "https://nsearchives.nseindia.com/corporate/CTL_04122026190352_SCC_SMICC_SEPT26.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "5f3e7ef024c7",
-   "kind": "news",
-   "time": "2026-12-04T19:03+05:30",
-   "source": "NSE announcements",
-   "headline": "SMFG India Credit Company Limited: Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07CT5 for Q2 for the FY 2026-2027",
-   "summary": "Catalyst Trusteeship Limited has informed the exchange for SMFG India Credit Company Limited regarding Security Cover Certificate of ISIN INE535H07CT5 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "link": "https://nsearchives.nseindia.com/corporate/CTL_04122026190352_SCC_SMICC_SEPT26.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "3a5370a14f25",
-   "kind": "news",
-   "time": "2026-12-04T19:01+05:30",
-   "source": "NSE announcements",
-   "headline": "SRIT India Limited: acquisition of 6% shareholding in a Private Limited Company, being the Subsidiary of the Company.",
-   "summary": "SRIT India Limited has informed the Exchange about acquisition of 6% shareholding in a Private Limited Company, being the Subsidiary of the Company. |SUBJECT: General Updates",
-   "link": "https://nsearchives.nseindia.com/corporate/SRIT_04122026190005_RICT_Share_Transfer_Intimation_signed.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "M&A"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "78674500a5fb",
-   "kind": "news",
-   "time": "2026-12-04T19:01+05:30",
-   "source": "BSE announcements",
-   "headline": "Waaree Renewable Technologies Ltd: Intimation Under Regulation 30 Of The SEBI (Listing Obligation And Disclosure Requirements) Regulations, 2015",
-   "summary": "Company Update. Please find attached herewith credit rating of Associated Power Structures Private Limited, subsidiary of the Company",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/71353a75-40dd-40f7-8336-c09e6edefd7a.pdf",
-   "symbols": [
-    "WAAREEENER"
-   ],
-   "symbol_keys": [
-    "WAAREEENER"
-   ],
-   "keywords": [
-    "rating"
-   ],
-   "moving": [],
-   "score": 5,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "3ac94b9376bc",
-   "kind": "news",
-   "time": "2026-12-04T18:57+05:30",
-   "source": "BSE announcements",
-   "headline": "Oricon Enterprises Ltd-$: Closure of Trading Window",
-   "summary": "Insider Trading / SAST. Trading window closure for Buyback",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c7339af9-80e9-41b5-86c0-a07b1db98cf0.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "buyback"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "b24f66692d5e",
-   "kind": "news",
-   "time": "2026-12-04T18:55+05:30",
-   "source": "BSE announcements",
-   "headline": "Ashima Ltd: Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
-   "summary": "AGM/EGM. Please find enclosed Scrutinizer''s report and voting results of the postal ballot conducted through remote e-voting system.",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/489c56ca-6a46-4a2b-8e8f-4437a1a909e5.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "782ab4380f68",
-   "kind": "news",
-   "time": "2026-12-04T18:53+05:30",
-   "source": "NSE announcements",
-   "headline": "Ashima Limited: voting results.",
-   "summary": "Ashima Limited has submitted the Exchange a copy Srutinizers report of Postal Ballot. Further, the company has informed the Exchange regarding voting results. |SUBJECT: Shareholders meeting",
-   "link": "https://nsearchives.nseindia.com/corporate/ASHIMASYN_04122026185305_intimation.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "b5ec9b1bb5da",
-   "kind": "news",
-   "time": "2026-12-04T18:52+05:30",
-   "source": "NSE announcements",
-   "headline": "Zetwerk Manufacturing Businesses Limited: Acquisition (including agreement to acquire)",
-   "summary": "Zetwerk Manufacturing Businesses Limited has informed the Exchange regarding Acquisition (including agreement to acquire) |SUBJECT: Acquisition (including agreement to acquire)-XBRL",
-   "link": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_28277_WebXMLFile_20261204_185248940.xml",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "M&A"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "6e3fb5ccf878",
-   "kind": "news",
-   "time": "2026-12-04T18:52+05:30",
-   "source": "BSE announcements",
-   "headline": "Srit India Ltd: Announcement under Regulation 30 (LODR)-Acquisition",
-   "summary": "Company Update. Acquisition of 6% shareholding in a Private Limited Company , being the subsidiary of the Company.",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/87828302-fc89-40f3-b3df-52b94ba83e23.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "M&A"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "601260eb4e44",
-   "kind": "news",
-   "time": "2026-12-04T18:52+05:30",
-   "source": "BSE announcements",
-   "headline": "Ashima Ltd: Shareholder Meeting / Postal Ballot-Outcome of Postal Ballot",
-   "summary": "AGM/EGM. Please find enclosed Scrutinizer''s report and voting results of the postal ballot conducted through remote e-voting system.",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f2f94929-ca6c-43dc-a4a1-d3304e2260b7.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "511b972aee57",
-   "kind": "news",
-   "time": "2026-12-04T18:50+05:30",
-   "source": "NSE announcements",
-   "headline": "Wipro Limited: 'Grant of Restricted Stock Units'.",
-   "summary": "Wipro Limited has informed the Exchange regarding 'Grant of Restricted Stock Units'. |SUBJECT: Updates",
-   "link": "https://nsearchives.nseindia.com/corporate/Wipro_Secretarial_04122026184844_Grant-Signed.pdf",
-   "symbols": [
-    "WIPRO"
-   ],
-   "symbol_keys": [
-    "WIPRO"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "cc96ec1e6ff2",
-   "kind": "news",
-   "time": "2026-12-04T18:49+05:30",
-   "source": "NSE announcements",
-   "headline": "Glass Wall Systems (India) Limited: Schedule of Analyst/ Institutional Investor meetings under SEBI LODR Regulations, 2015",
-   "summary": "Glass Wall Systems (India) Limited has informed the Exchange about Schedule of Analyst/ Institutional Investor meetings under SEBI LODR Regulations, 2015 |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
-   "link": "https://nsearchives.nseindia.com/corporate/GLASSWALL_04122026184833_2026_12_04_-_Investor_Meeting_Intimation.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "SEBI"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "948cbbf53fd8",
-   "kind": "news",
-   "time": "2026-12-04T18:49+05:30",
-   "source": "BSE announcements",
-   "headline": "Wipro Ltd: Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
-   "summary": "Company Update. Grant of Restricted Stock Units",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7b1838aa-7644-4e18-8908-0f4aa3a05878.pdf",
-   "symbols": [
-    "WIPRO"
-   ],
-   "symbol_keys": [
-    "WIPRO"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "ef090029268a",
-   "kind": "news",
-   "time": "2026-12-04T18:48+05:30",
-   "source": "NSE announcements",
-   "headline": "Kotak Mahindra Bank Limited: Action(s) taken or orders passed (sub-para 20)",
-   "summary": "Kotak Mahindra Bank Limited has informed the Exchange about Action(s) taken or orders passed (sub-para 20) |SUBJECT: Actions initiated/taken or orders passed-XBRL",
-   "link": "https://nsearchives.nseindia.com/corporate/xbrl/AIATOP_1118_WebXMLFile_20261204_184852755.xml",
-   "symbols": [
-    "KOTAKBANK"
-   ],
-   "symbol_keys": [
-    "KOTAKBANK"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "5946afd33719",
-   "kind": "news",
-   "time": "2026-12-04T18:48+05:30",
-   "source": "NSE announcements",
-   "headline": "Manipal Payment and Identity Solutions Limited: voting results.",
-   "summary": "Manipal Payment and Identity Solutions Limited has submitted the Exchange a copy Srutinizers report of Postal Ballot. Further, the company has informed the Exchange regarding voting results. |SUBJECT: Shareholders meeting",
-   "link": "https://nsearchives.nseindia.com/corporate/MANIPALCARDSIPO_04122026184802_MPiPostalBallotResultsScrutiniserReport.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "37352f07b7e1",
-   "kind": "news",
-   "time": "2026-12-04T18:46+05:30",
-   "source": "BSE announcements",
-   "headline": "Glass Wall Systems (India) Ltd: Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-   "summary": "Company Update. Intimation of Schedule of Analyst/ Institutional Investor meetings under SEBI LODR Regulations, 2015",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/963bf1e0-f990-417b-a162-b24dfb688eb5.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "SEBI"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "33427d81c8c1",
-   "kind": "news",
-   "time": "2026-12-04T18:43+05:30",
-   "source": "NSE announcements",
-   "headline": "Adani Enterprises Limited: Intimation under the Securities and Exchange Board of India (Listing Obligations And Disclosure Requirements) Regulations, 2015 as amended (''''SEBI Listing Regulations'''') in relation to the public issue of Non-Convertible Debentures",
-   "summary": "Intimation under the Securities and Exchange Board of India (Listing Obligations And Disclosure Requirements) Regulations, 2015 as amended (''''SEBI Listing Regulations'''') in relation to the public issue of Non-Convertible Debentures |SUB",
-   "link": "https://nsearchives.nseindia.com/corporate/nishant_joshi_adani_com_04122026184258_AEL.pdf",
-   "symbols": [
-    "ADANIENT"
-   ],
-   "symbol_keys": [
-    "ADANIENT"
-   ],
-   "keywords": [
-    "listing",
-    "SEBI"
-   ],
-   "moving": [],
-   "score": 7,
-   "high": true,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "aef73071f590",
-   "kind": "news",
-   "time": "2026-12-04T18:41+05:30",
-   "source": "BusinessLine",
-   "headline": "Geojit launches fully digital NRI account opening facility",
-   "summary": "NRIs in FATF-compliant countries can remotely open trading and demat accounts, removing geographic barriers and simplifying onboarding",
-   "link": "https://www.thehindubusinessline.com/markets/geojit-launches-fully-digital-nri-account-opening-facility/article71777012.ece",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "enters/launches business"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "0bf4a688a01b",
-   "kind": "news",
-   "time": "2026-12-04T18:38+05:30",
-   "source": "NSE announcements",
-   "headline": "Signatureglobal (India) Limited: Acquisition of to be incorporated companies",
-   "summary": "SIGNATUREGLOBAL (INDIA) LIMITED has informed the Exchange regarding Acquisition of to be incorporated companies |SUBJECT: Acquisition of 'to be incorporated companies'-XBRL",
-   "link": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_20913_WebXMLFile_20261204_183819922.xml",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "M&A"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "2196180d2caa",
-   "kind": "news",
-   "time": "2026-12-04T18:38+05:30",
-   "source": "NSE announcements",
-   "headline": "Aether Industries Limited: In accordance with Regulation 30 of the SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015, we herewith intimate about the ESG Rating of the Company, as annexed.",
-   "summary": "In accordance with Regulation 30 of the SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015, we herewith intimate about the ESG Rating of the Company, as annexed. |SUBJECT: General Updates",
-   "link": "https://nsearchives.nseindia.com/corporate/AETHER_04122026183801_52.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "rating"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "3f57b4402c15",
-   "kind": "news",
-   "time": "2026-12-04T18:35+05:30",
-   "source": "BSE announcements",
-   "headline": "Aether Industries Ltd: ESG Rating",
-   "summary": "Company Update. In accordance with Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015, we herewith submit the ESG Rating of the Company as annexed.",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9a85a6e6-8685-4ada-b8ff-fdc9810b7284.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "rating"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "31d80fa2025c",
-   "kind": "news",
-   "time": "2026-12-04T18:34+05:30",
-   "source": "BSE announcements",
-   "headline": "BCL Enterprises Ltd: Board Meeting Outcome for Outcome Of The Meeting Of Board Of Directors Of BCL Enterprises Limited ('The Company') In Accordance With Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 ('SEBI Listing Regulations')",
-   "summary": "Board Meeting. We wish to inform that the Board of Director of the Company at their meeting held today, i.e., Friday, December 04, 2026, had considered and approved the resolutions as mentioned in attached ....",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5313e60a-0e80-4d23-8d40-38404c8e24da.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "listing",
-    "SEBI"
-   ],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "6782b641be80",
-   "kind": "news",
-   "time": "2026-12-04T18:33+05:30",
-   "source": "BSE announcements",
-   "headline": "Adani Enterprises Ltd: Intimation Under The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015 As Amended (''''''''SEBI Listing Regulations'''''''') In Relation To The Public Issue Of Non-Convertible Debentures",
-   "summary": "Company Update. Intimation regarding filing of prospectus in relation to public issue of Non-Convertible Debentures",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7da23577-6e65-4b63-b145-e0c1fcb9e1ea.pdf",
-   "symbols": [
-    "ADANIENT"
-   ],
-   "symbol_keys": [
-    "ADANIENT"
-   ],
-   "keywords": [
-    "listing",
-    "SEBI"
-   ],
-   "moving": [],
-   "score": 7,
-   "high": true,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "4a7565d3de7d",
-   "kind": "news",
-   "time": "2026-12-04T18:33+05:30",
-   "source": "ET Markets",
-   "headline": "Geojit Financial Services launches digital account opening facility for NRIs",
-   "summary": "Geojit Financial Services has introduced a digital account-opening facility for non-resident Indians to facilitate investments. This initiative allows NRIs living in compliant countries to open trading and demat accounts remotely. Previousl",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/geojit-financial-services-launches-digital-account-opening-facility-for-nris/articleshow/136455016.cms",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "enters/launches business"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "c18556ba3547",
-   "kind": "news",
-   "time": "2026-12-04T18:31+05:30",
-   "source": "BusinessLine",
-   "headline": "Veritas Finance IPO to open on December 9, price band set at ₹333–351",
-   "summary": "The offer consists of a fresh issue of up to ₹900 crore and an offer-for-sale of up to 80,78,966 equity shares",
-   "link": "https://www.thehindubusinessline.com/markets/veritas-finance-sets-333351-price-band-for-ipo-opening-december-9/article71777028.ece",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "a5ae3e0fed74",
-   "kind": "news",
-   "time": "2026-12-04T18:30+05:30",
-   "source": "NSE announcements",
-   "headline": "Bajaj Auto Credit Limited: Catalyst Trusteeship Limited has informed the exchange for Bajaj Auto Credit Limited regarding Security Cover Certificate of ISIN INE18UV07012 for Q2 for the FY 2026-2027",
-   "summary": "Catalyst Trusteeship Limited has informed the exchange for Bajaj Auto Credit Limited regarding Security Cover Certificate of ISIN INE18UV07012 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "link": "https://nsearchives.nseindia.com/corporate/CTL_04122026183049_SCC_BACL_SEPT26.pdf",
-   "symbols": [
-    "BAJAJ-AUTO"
-   ],
-   "symbol_keys": [
-    "BAJAJ-AUTO"
-   ],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 6,
-   "high": true,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "6d191570ec58",
-   "kind": "news",
-   "time": "2026-12-04T18:30+05:30",
-   "source": "NSE announcements",
-   "headline": "Bajaj Auto Credit Limited: Catalyst Trusteeship Limited has informed the exchange for Bajaj Auto Credit Limited regarding Security Cover Certificate of ISIN INE18UV07020 for Q2 for the FY 2026-2027",
-   "summary": "Catalyst Trusteeship Limited has informed the exchange for Bajaj Auto Credit Limited regarding Security Cover Certificate of ISIN INE18UV07020 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "link": "https://nsearchives.nseindia.com/corporate/CTL_04122026183049_SCC_BACL_SEPT26.pdf",
-   "symbols": [
-    "BAJAJ-AUTO"
-   ],
-   "symbol_keys": [
-    "BAJAJ-AUTO"
-   ],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 6,
-   "high": true,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "d1a077483667",
-   "kind": "news",
-   "time": "2026-12-04T18:30+05:30",
-   "source": "NSE announcements",
-   "headline": "Hindustan Zinc Limited: voting results.",
-   "summary": "Hindustan Zinc Limited has submitted the Exchange a copy Srutinizers report of Postal Ballot. Further, the company has informed the Exchange regarding voting results. |SUBJECT: Shareholders meeting",
-   "link": "https://nsearchives.nseindia.com/corporate/HINDZINCNSE_04122026183023_SEintimation_-_Postal_Ballot_Results.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "605e68a86140",
-   "kind": "news",
-   "time": "2026-12-04T18:29+05:30",
-   "source": "NSE announcements",
-   "headline": "Grasim Industries Limited: Schedule of Analysts or Institutional Investors Meet",
-   "summary": "GRASIM INDUSTRIES LIMITED has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
-   "link": "https://nsearchives.nseindia.com/corporate/xbrl/SAIIM_1234_WebXMLFile_20261204_182953392.xml",
-   "symbols": [
-    "GRASIM"
-   ],
-   "symbol_keys": [
-    "GRASIM"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "b30ecdb7bd8a",
-   "kind": "news",
-   "time": "2026-12-04T18:28+05:30",
-   "source": "NSE announcements",
-   "headline": "Aether Industries Limited: In accordance with Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, read with the applicable SEBI circulars, we hereby inform you that Aether Industries Limited has entered into a Joint Venture Agreement with BASF Nederland B.V. (a wholly owned subsidiary of BASF SE, Germany), today on December 4, 2026, at Ludwigshafen, Germany, as annexed.",
-   "summary": "In accordance with Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, read with the applicable SEBI circulars, we hereby inform you that Aether Industries Limited has entered into a Joint Venture ",
-   "link": "https://nsearchives.nseindia.com/corporate/AETHER_04122026182829_51.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "SEBI"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "e198dc55283d",
-   "kind": "news",
-   "time": "2026-12-04T18:28+05:30",
-   "source": "BSE announcements",
-   "headline": "Futura Polyesters Ltd: Announcement under Regulation 30 (LODR)-Newspaper Publication",
-   "summary": "Company Update. Newspaper Publication of Audited Financial Results for 31st March 2026 - Reg 30 and 47 of SEBI (LODR) Regulations, 2015.",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1cb1c2cc-030e-421c-bfd1-6f32b7d4aef0.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "88e23f7cbfd4",
-   "kind": "news",
-   "time": "2026-12-04T18:28+05:30",
-   "source": "BSE announcements",
-   "headline": "Medplus Health Services Ltd: Announcement under Regulation 30 (LODR)-Daily Buy Back of equity shares",
-   "summary": "Corp Action. Daily Buyback Report",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9fe7131e-7fa6-4d52-86d9-2ad8b1f8b184.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "buyback"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "f28e685b1348",
-   "kind": "news",
-   "time": "2026-12-04T18:27+05:30",
-   "source": "BSE announcements",
-   "headline": "Grasim Industries Ltd: Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-   "summary": "Company Update. Intimation of schedule of Analysts / Institutional Investor Meet",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e86c1cdb-e5e0-45cc-8c65-bed561a04930.pdf",
-   "symbols": [
-    "GRASIM"
-   ],
-   "symbol_keys": [
-    "GRASIM"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "d88ca3d443be",
-   "kind": "news",
-   "time": "2026-12-04T18:27+05:30",
-   "source": "BSE announcements",
-   "headline": "Dollex Agrotech Ltd: Announcement under Regulation 30 (LODR)-Credit Rating",
-   "summary": "Company Update. Please find the enclosed Attachment.",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8e81be8f-098d-44ca-a57f-ba1f46f59baa.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "rating"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "6c47c2cfac2a",
-   "kind": "news",
-   "time": "2026-12-04T18:27+05:30",
-   "source": "ET Markets",
-   "headline": "India bonds steady, shrug off outsized RBI rate hike",
-   "summary": "Indian government bonds ended steady after the Reserve Bank of India announced a 50 basis-point rate hike. The benchmark 6.94% 2036 bond yield settled slightly higher following the policy announcement. Investors are expected to shift toward",
-   "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-shrug-off-outsized-rbi-rate-hike/articleshow/136454823.cms",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "RBI"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "55d008f9bc63",
-   "kind": "news",
-   "time": "2026-12-04T18:26+05:30",
-   "source": "NSE announcements",
-   "headline": "HEG Limited: Link for Audio Recording of Group conference call on the topic HEG Ltd - Post DemergerBusiness Update held on December 4, 2026, at 14:00 Hours (IST)",
-   "summary": "Link for Audio Recording of Group conference call on the topic HEG Ltd - Post DemergerBusiness Update held on December 4, 2026, at 14:00 Hours (IST) |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
-   "link": "https://nsearchives.nseindia.com/corporate/HEGLTD_04122026182335_Audio_Recording_Conference_call.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "demerger"
-   ],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "a92db851aeab",
-   "kind": "news",
-   "time": "2026-12-04T18:26+05:30",
-   "source": "NSE announcements",
-   "headline": "Alldigi Tech Limited: Record date for the purpose of Buyback is 10-Dec-2026.",
-   "summary": "Alldigi Tech Limited has informed the Exchange that Record date for the purpose of Buyback is 10-Dec-2026. |SUBJECT: Record Date",
-   "link": "https://nsearchives.nseindia.com/corporate/ALLSEC_04122026182627_Record_Date_04122026.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "buyback"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "118b39d3a486",
-   "kind": "news",
-   "time": "2026-12-04T18:26+05:30",
-   "source": "NSE announcements",
-   "headline": "Grasim Industries Limited: Intimation of schedule of Analysts / Institutional Investor Meet",
-   "summary": "Intimation of schedule of Analysts / Institutional Investor Meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
-   "link": "https://nsearchives.nseindia.com/corporate/GRASIM_04122026182641_SE_Intimation.pdf",
-   "symbols": [
-    "GRASIM"
-   ],
-   "symbol_keys": [
-    "GRASIM"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "71f79f3290ee",
-   "kind": "news",
-   "time": "2026-12-04T18:26+05:30",
-   "source": "NSE announcements",
-   "headline": "TAC Infosec Limited: Transcripts - earnings or quarterly calls",
-   "summary": "TAC Infosec Limited has informed the Exchange about Transcripts - earnings or quarterly calls |SUBJECT: Analyst/Investor Meet Para A-XBRL",
-   "link": "https://nsearchives.nseindia.com/corporate/xbrl/SAIIM_23127_WebXMLFile_20261204_182633495.xml",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "bcc54b9e9006",
-   "kind": "news",
-   "time": "2026-12-04T18:26+05:30",
-   "source": "NSE announcements",
-   "headline": "Trident Techlabs Limited: Transcripts - earnings or quarterly calls",
-   "summary": "Trident Techlabs Limited has informed the Exchange about Transcripts - earnings or quarterly calls |SUBJECT: Analyst/Investor Meet Para A-XBRL",
-   "link": "https://nsearchives.nseindia.com/corporate/xbrl/SAIIM_22518_WebXMLFile_20261204_182605317.xml",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "91ec6413949b",
-   "kind": "news",
-   "time": "2026-12-04T18:25+05:30",
-   "source": "BSE announcements",
-   "headline": "Alldigi Tech Ltd: Intimation Of Record Date",
-   "summary": "Corp. Action. Intimation of Record Date for Buy-back",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5a0fc847-cc11-4731-847e-f6ed36b4cf51.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "buyback"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "b7c3330c5c28",
-   "kind": "news",
-   "time": "2026-12-04T18:24+05:30",
-   "source": "NSE announcements",
-   "headline": "Dollex Agrotech Limited: Credit Rating",
-   "summary": "Dollex Agrotech Limited has informed the Exchange about Credit Rating |SUBJECT: Credit Rating",
-   "link": "https://nsearchives.nseindia.com/corporate/DOLLEX_04122026182418_Annoucementfinalsigned.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "rating"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "3dd739f98478",
-   "kind": "news",
-   "time": "2026-12-04T18:24+05:30",
-   "source": "NSE announcements",
-   "headline": "Signatureglobal (India) Limited: Incorporation of Wholly owned subsidiary of the Company",
-   "summary": "Signatureglobal (India) Limited has informed the Exchange about Incorporation of Wholly owned subsidiary of the Company |SUBJECT: Acquisition",
-   "link": "https://nsearchives.nseindia.com/corporate/SGLOBAL_04122026182354_reg30incorporationsigned.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "M&A"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "306567f53915",
-   "kind": "news",
-   "time": "2026-12-04T18:24+05:30",
-   "source": "BSE announcements",
-   "headline": "Aether Industries Ltd: Intimation Of Execution Of JV Agreement Cum Joint Press Release",
-   "summary": "Company Update. In accordance with Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015, read with the applicable SEBI Circulars, we hereby inform you about the ....",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/466ebd38-01cb-4197-9a10-443e9b2e5fbf.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "SEBI"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "b38fde85269f",
-   "kind": "news",
-   "time": "2026-12-04T18:24+05:30",
-   "source": "BSE announcements",
-   "headline": "Peninsula Land Ltd: Announcement under Regulation 30 (LODR)-Resignation of Director",
-   "summary": "Company Update. Peninsula Land Limited hereby submits that pursuant to Regulation 30 of the SEBI Listing Regulations read with Para A of Part A of Schedule III, Mr. Pawan Swamy (DIN: 03511996) has tendered ....",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6d5854d-69ae-49ad-b867-3236d525247a.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "listing",
-    "SEBI"
-   ],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "af0b77223945",
-   "kind": "news",
-   "time": "2026-12-04T18:23+05:30",
-   "source": "NSE announcements",
-   "headline": "Emcure Pharmaceuticals Limited: Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Revision and withdrawal of credit ratings by CRISIL Ratings Limited",
-   "summary": "Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Revision and withdrawal of credit ratings by CRISIL Ratings Limited |SUBJECT: Credit Rating- Revision",
-   "link": "https://nsearchives.nseindia.com/corporate/EMCURE_04122026182255_EPLCreditsRatingWithdrawalCRISILEncl.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "rating"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "06bb3497adbb",
-   "kind": "news",
-   "time": "2026-12-04T18:23+05:30",
-   "source": "BSE announcements",
-   "headline": "Emcure Pharmaceuticals Ltd: Announcement under Regulation 30 (LODR)-Credit Rating",
-   "summary": "Company Update. Intimation under Regulation 30 of the SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015 - Revision and withdrawal of credit ratings by CRISIL Ratings Limited",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0f80b82a-d1af-40e3-926d-9a4dc7e8dcef.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "rating"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "f22f57927359",
-   "kind": "news",
-   "time": "2026-12-04T18:23+05:30",
-   "source": "BusinessLine",
-   "headline": "Banks shrug off RBI’s 50 bps hike, lead market recovery",
-   "summary": "Nifty PSU Bank rose 1.94 per cent, Nifty Private Bank gained 1.44 per cent, and Nifty Bank advanced 1.33 per cent",
-   "link": "https://www.thehindubusinessline.com/markets/banks-shrug-off-rbis-50-bps-hike-lead-market-recovery/article71777103.ece",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "RBI"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "65c89726228d",
-   "kind": "news",
-   "time": "2026-12-04T18:21+05:30",
-   "source": "NSE announcements",
-   "headline": "DSP NIFTY 1D Rate Liquid ETF: the Net Asset Value (per unit) of DSP BlackRock Mutual Fund - DSP BlackRock Liquid ETF - Daily Dividend as on December 03, 2026 is Rs. 1000.",
-   "summary": "LIQUIDETF : DSP Asset Managers Private Limited has informed the Exchange that the Net Asset Value (per unit) of DSP BlackRock Mutual Fund - DSP BlackRock Liquid ETF - Daily Dividend as on December 03, 2026 is Rs. 1000. |SUBJECT: Declaration",
+   "headline": "Nippon India ETF Nifty Dividend Opportunities 50: the Net Asset Value (per unit) of NIPPON INDIA ETF DIVIDEND OPPORTUNITIES as on December 04, 2026 is Rs. 78.5669.",
+   "summary": "Nippon Life India Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of NIPPON INDIA ETF DIVIDEND OPPORTUNITIES as on December 04, 2026 is Rs. 78.5669. |SUBJECT: Declaration of NAV",
    "link": "",
    "symbols": [],
    "symbol_keys": [],
@@ -2177,349 +400,58 @@
    "high": false,
    "theses": [],
    "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
+   "first_seen": "2026-12-07T09:46+05:30"
   },
   {
-   "id": "c5a204c8007a",
+   "id": "0ad287ce8a43",
    "kind": "news",
-   "time": "2026-12-04T18:11+05:30",
+   "time": "2026-12-07T09:30+05:30",
    "source": "NSE announcements",
-   "headline": "Varroc Engineering Limited: Acquisition (including agreement to acquire)",
-   "summary": "Varroc Engineering Limited has informed the Exchange regarding Acquisition (including agreement to acquire) |SUBJECT: Acquisition (including agreement to acquire)-XBRL",
-   "link": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_16405_WebXMLFile_20261204_181109534.xml",
+   "headline": "Motilal Oswal Mutual Fund - Motilal Oswal BSE Select IPO ETF: the Net Asset Value (per unit) of Motilal Oswal Mutual Fund - Motilal Oswal BSE Select IPO ETF as on December 04, 2026 is Rs. 48.67.",
+   "summary": "MOIPO : Motilal Oswal Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Motilal Oswal Mutual Fund - Motilal Oswal BSE Select IPO ETF as on December 04, 2026 is Rs. 48.67. |SUBJECT: Declaration",
+   "link": "",
    "symbols": [],
    "symbol_keys": [],
    "keywords": [
-    "M&A"
+    "IPO"
    ],
    "moving": [],
    "score": 3,
    "high": false,
    "theses": [],
    "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
+   "first_seen": "2026-12-07T09:46+05:30"
   },
   {
-   "id": "559ed4bbe770",
+   "id": "e560c4493af3",
    "kind": "news",
-   "time": "2026-12-04T18:10+05:30",
-   "source": "NSE announcements",
-   "headline": "Reliance Retail Ventures Limited: Confirmation of Redemption/Payment of Interest and Principal",
-   "summary": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
-   "link": "https://nsearchives.nseindia.com/content/debt/WDM/RRVL_123_04122026180915_Letter_to_SE.pdf",
+   "time": "2026-12-07T09:23+05:30",
+   "source": "BusinessLine",
+   "headline": "Adani Enterprises to raise ₹1,000 cr via NCDs, 75% of proceeds to go towards debt repayment",
+   "summary": "Issue opens December 9 with yields up to 9.25%",
+   "link": "https://www.thehindubusinessline.com/companies/adani-enterprises-to-raise-1000-cr-via-ncds-75-of-proceeds-to-go-towards-debt-repayment/article71785704.ece",
    "symbols": [
-    "RELIANCE"
+    "ADANIENT"
    ],
    "symbol_keys": [
-    "RELIANCE"
+    "ADANIENT"
    ],
    "keywords": [],
    "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "1c7a8b6a25f2",
-   "kind": "news",
-   "time": "2026-12-04T17:59+05:30",
-   "source": "NSE announcements",
-   "headline": "Varroc Engineering Limited: General Updates- Deal Closure-Forsee Acquisition",
-   "summary": "Varroc Engineering Limited has informed the Exchange about General Updates- Deal Closure-Forsee Acquisition |SUBJECT: General Updates",
-   "link": "https://nsearchives.nseindia.com/corporate/VARROC_04122026175922_Intimation__Forsee__Closing.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "M&A"
-   ],
-   "moving": [],
    "score": 3,
    "high": false,
    "theses": [],
    "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
+   "first_seen": "2026-12-07T09:46+05:30"
   },
   {
-   "id": "6b1da3d24acd",
+   "id": "ae93237ee806",
    "kind": "news",
-   "time": "2026-12-04T17:56+05:30",
-   "source": "NSE announcements",
-   "headline": "Oricon Enterprises Limited: Board Meeting to be held on 10-Dec-2026 to consider Buyback.",
-   "summary": "ORICON ENTERPRISES LIMITED has informed the Exchange about Board Meeting to be held on 10-Dec-2026 to consider Buyback. |SUBJECT: Board Meeting Intimation",
-   "link": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_12904_WebXMLFile_20261204_175640687.xml",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "buyback"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "a3d1999b11c1",
-   "kind": "news",
-   "time": "2026-12-04T17:55+05:30",
-   "source": "NSE announcements",
-   "headline": "HDFC Life Insurance Company Limited: Schedule of Analysts or Institutional Investors Meet",
-   "summary": "HDFC Life Insurance Company Limited has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
-   "link": "https://nsearchives.nseindia.com/corporate/xbrl/SAIIM_15574_WebXMLFile_20261204_175521690.xml",
-   "symbols": [
-    "HDFCLIFE"
-   ],
-   "symbol_keys": [
-    "HDFCLIFE"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "940e7802c953",
-   "kind": "news",
-   "time": "2026-12-04T17:53+05:30",
-   "source": "NSE announcements",
-   "headline": "Embassy Developments Limited: Newspaper publication made pursuant to SEBI circular dated January 30, 2026 - Special Window for Transfer and Dematerialisation of Physical Securities..",
-   "summary": "Newspaper publication made pursuant to SEBI circular dated January 30, 2026 - Special Window for Transfer and Dematerialisation of Physical Securities.. |SUBJECT: Copy of Newspaper Publication",
-   "link": "https://nsearchives.nseindia.com/corporate/EMBDL_04122026175231_EDL_SE_Intimation_Special_Window_for_TransferDemat.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "SEBI"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "9608673cdb62",
-   "kind": "news",
-   "time": "2026-12-04T17:49+05:30",
-   "source": "NSE announcements",
-   "headline": "Marathon Nextgen Realty Limited: Outcome of Postal Ballot under regulation 30 and 44 of SEBI Listing Regulations, 2015",
-   "summary": "Marathon Nextgen Realty Limited has informed the Exchange regarding Outcome of Postal Ballot under regulation 30 and 44 of SEBI Listing Regulations, 2015 |SUBJECT: Shareholders meeting",
-   "link": "https://nsearchives.nseindia.com/corporate/MARATHON_04122026174832_OUTCOME.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "listing",
-    "SEBI"
-   ],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "d92961272da1",
-   "kind": "news",
-   "time": "2026-12-04T17:46+05:30",
-   "source": "NSE announcements",
-   "headline": "HDFC Life Insurance Company Limited: Schedule of Investor meet",
-   "summary": "HDFC Life Insurance Company Limited has informed the Exchange about Schedule of Investor meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
-   "link": "https://nsearchives.nseindia.com/corporate/HDFCLIFE2_04122026174528_SE.pdf",
-   "symbols": [
-    "HDFCLIFE"
-   ],
-   "symbol_keys": [
-    "HDFCLIFE"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "856af81d3535",
-   "kind": "news",
-   "time": "2026-12-04T17:46+05:30",
-   "source": "NSE announcements",
-   "headline": "Nestle India Limited: 'Intimation of participation in investor conference scheduled for 10th December 2026'.",
-   "summary": "Nestle India Limited has informed the Exchange regarding 'Intimation of participation in investor conference scheduled for 10th December 2026'. |SUBJECT: Updates",
-   "link": "https://nsearchives.nseindia.com/corporate/NESTLEIND1_04122026174523_InstitutionalInvestorsMeet10thDec2026signed.pdf",
-   "symbols": [
-    "NESTLEIND"
-   ],
-   "symbol_keys": [
-    "NESTLEIND"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "f9102f4e9eba",
-   "kind": "news",
-   "time": "2026-12-04T17:40+05:30",
-   "source": "NSE announcements",
-   "headline": "CSB Bank Limited: voting results.",
-   "summary": "CSB Bank Limited has submitted the Exchange a copy Srutinizers report of Postal Ballot. Further, the Bank has informed the Exchange regarding voting results. |SUBJECT: Shareholders meeting",
-   "link": "https://nsearchives.nseindia.com/corporate/CSBBANK_04122026173833_BSENSEPBOutcome04122026f.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "0b567b7a6a11",
-   "kind": "news",
-   "time": "2026-12-04T17:35+05:30",
-   "source": "NSE announcements",
-   "headline": "HDFC Bank Limited: Record Date Updates",
-   "summary": "Record Date Updates |SUBJECT: Record Date Updates",
-   "link": "https://nsearchives.nseindia.com/content/debt/WDM/HDFCBANK2_04122026173313_RECORD_DATE_INTIMATION_TO_NSE_BSE_04122026.pdf",
-   "symbols": [
-    "HDFCBANK"
-   ],
-   "symbol_keys": [
-    "HDFCBANK"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "7197b82384a5",
-   "kind": "news",
-   "time": "2026-12-04T17:34+05:30",
-   "source": "NSE announcements",
-   "headline": "Tarsons Products Limited: Update-Acquisition/Scheme/Sale/Disposal-XBRL",
-   "summary": "TARSONS PRODUCTS LIMITED has informed the Exchange regarding Update-Acquisition/Scheme/Sale/Disposal-XBRL |SUBJECT: Update-Acquisition (including agreement to acquire)-XBRL",
-   "link": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_19886_WebXMLFile_20261204_173407161.xml",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "M&A"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "f8c81e29bf8c",
-   "kind": "news",
-   "time": "2026-12-04T17:30+05:30",
-   "source": "NSE announcements",
-   "headline": "Tata Steel Limited: Newspaper Advertisement Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
-   "summary": "Tata Steel Limited has informed the Exchange about Newspaper Advertisement Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 |SUBJECT: Copy of Ne",
-   "link": "https://nsearchives.nseindia.com/corporate/NIDHIFADNAVIS_04122026172954_BSENSE.pdf",
-   "symbols": [
-    "TATASTEEL"
-   ],
-   "symbol_keys": [
-    "TATASTEEL"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "eb165de833ad",
-   "kind": "news",
-   "time": "2026-12-04T17:29+05:30",
-   "source": "NSE announcements",
-   "headline": "Navin Fluorine International Limited: Communication to Shareholders regarding TDS Certificate on Final dividend paid for the Financial Year 2025-26",
-   "summary": "Communication to Shareholders regarding TDS Certificate on Final dividend paid for the Financial Year 2025-26 |SUBJECT: Updates",
-   "link": "https://nsearchives.nseindia.com/corporate/NAVINFLUOR_04122026172914_IntimationTDScertificateFinalDividendFY2526signed.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "dividend"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "b1ba6fe1444a",
-   "kind": "news",
-   "time": "2026-12-04T17:23+05:30",
-   "source": "NSE announcements",
-   "headline": "TGB Banquets And Hotels Limited: 'Submission of Sept, 2026 result in machine readable format.'.",
-   "summary": "TGB Banquets And Hotels Limited has informed the Exchange regarding 'Submission of Sept, 2026 result in machine readable format.'. |SUBJECT: Updates",
-   "link": "https://nsearchives.nseindia.com/corporate/TGBHOTELS_04122026172303_outcome17102026.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "6db84db26c9b",
-   "kind": "news",
-   "time": "2026-12-04T17:22+05:30",
-   "source": "NSE announcements",
-   "headline": "TBI Corn Limited: Credit Rating- Revision",
-   "summary": "TBI Corn Limited has informed the Exchange about Credit Rating- Revision |SUBJECT: Credit Rating- Revision",
-   "link": "https://nsearchives.nseindia.com/corporate/TBICORN_04122026172227_TBI_Credit_Rating_30.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "rating"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "8eade38587f1",
-   "kind": "news",
-   "time": "2026-12-04T17:22+05:30",
-   "source": "ET Markets",
-   "headline": "RBI hikes rates, opens corporate debt market to FPIs: 7 big takeaways from MPC",
-   "summary": "The RBI raised the repo rate by 50 basis points to 6%, upgraded FY27 GDP growth projections and revised inflation estimates. Key policy changes aim to strengthen bank fundraising, expand overseas investor access to corporate debt and suppor",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-hikes-rates-opens-corporate-debt-market-to-fpis-7-big-takeaways-from-mpc/slideshow/136452982.cms",
+   "time": "2026-12-07T09:12+05:30",
+   "source": "BusinessLine",
+   "headline": "Rupee poised for further support on US payrolls drop and RBI rate hike",
+   "summary": "Currency expected to open near 92.90-92.94; traders see hawkish RBI signal providing a floor despite fading Friday rally",
+   "link": "https://www.thehindubusinessline.com/markets/forex/rupee-poised-for-further-support-on-us-payrolls-drop-and-rbi-rate-hike/article71785678.ece",
    "symbols": [],
    "symbol_keys": [],
    "keywords": [
@@ -2530,36 +462,60 @@
    "high": false,
    "theses": [],
    "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
+   "first_seen": "2026-12-07T09:46+05:30"
   },
   {
-   "id": "1c06fb608baf",
+   "id": "41ab5f91ff21",
    "kind": "news",
-   "time": "2026-12-04T17:18+05:30",
-   "source": "NSE announcements",
-   "headline": "Hero MotoCorp Limited: Please find enclosed a specimen of the reminder letter sent to those shareholders whose dividend remained unpaid / unclaimed and whose shares are liable to be transferred to the Investor Education and Protection Fund Authority under Section 124(6) of the Companies Act, 2013.",
-   "summary": "Please find enclosed a specimen of the reminder letter sent to those shareholders whose dividend remained unpaid / unclaimed and whose shares are liable to be transferred to the Investor Education and Protection Fund Authority under Section",
-   "link": "https://nsearchives.nseindia.com/corporate/HEROMOTO_04122026171754_Stxintimation04122026.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "dividend"
+   "time": "2026-12-07T09:04+05:30",
+   "source": "BSE announcements",
+   "headline": "Bajaj Finserv Ltd: Announcement under Regulation 30 (LODR)-Investor Presentation",
+   "summary": "Company Update. Investor presentation for Bajaj Finserv Investor Day 2026",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/96031ef3-fcac-404c-8854-e28d83595745.pdf",
+   "symbols": [
+    "BAJAJFINSV"
    ],
+   "symbol_keys": [
+    "BAJAJFINSV"
+   ],
+   "keywords": [],
    "moving": [],
-   "score": 2,
+   "score": 4,
    "high": false,
    "theses": [],
    "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
+   "first_seen": "2026-12-07T09:46+05:30"
   },
   {
-   "id": "d2cf0cfb326e",
+   "id": "99b3cc6bb1ff",
    "kind": "news",
-   "time": "2026-12-04T17:12+05:30",
+   "time": "2026-12-07T09:00+05:30",
    "source": "NSE announcements",
-   "headline": "Sula Vineyards Limited: a press release dated December 04, 2026, titled \"Sula Vineyards(NSE: SULA) Forays into the Wine-based Ready-to-Drink (RTD) Segment with Game On , its New 15%ABV Offering\".",
-   "summary": "Sula Vineyards Limited has informed the Exchange regarding a press release dated December 04, 2026, titled \"Sula Vineyards(NSE: SULA) Forays into the Wine-based Ready-to-Drink (RTD) Segment with Game On , its New 15%ABV Offering\". |SUBJECT:",
-   "link": "https://nsearchives.nseindia.com/corporate/SULA_04122026171215_Press_release_Game_on_04122026.pdf",
+   "headline": "Bajaj Finserv Limited: Investor Presentation",
+   "summary": "Bajaj Finserv Limited has informed the Exchange about Investor Presentation |SUBJECT: Investor Presentation",
+   "link": "https://nsearchives.nseindia.in/corporate/walimbelk_07122026090021_BFSinvestorpresentation2026.pdf",
+   "symbols": [
+    "BAJAJFINSV"
+   ],
+   "symbol_keys": [
+    "BAJAJFINSV"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-07T09:46+05:30"
+  },
+  {
+   "id": "8d9f8334dd03",
+   "kind": "news",
+   "time": "2026-12-07T08:55+05:30",
+   "source": "NSE announcements",
+   "headline": "Blue Cloud Softech Solutions Limited: a press release dated December 07, 2026, titled \"Blue Cloud Launches BharathEdgeAI, a Hardware-Neutral Sovereign AI Stack for Governments and Enterprises\".",
+   "summary": "Blue Cloud Softech Solutions Limited has informed the Exchange regarding a press release dated December 07, 2026, titled \"Blue Cloud Launches BharathEdgeAI, a Hardware-Neutral Sovereign AI Stack for Governments and Enterprises\". |SUBJECT: P",
+   "link": "https://nsearchives.nseindia.in/corporate/BLUECLOUD_07122026084021_Final_Press_Release.pdf",
    "symbols": [],
    "symbol_keys": [],
    "keywords": [
@@ -2570,189 +526,86 @@
    "high": false,
    "theses": [],
    "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
+   "first_seen": "2026-12-07T09:46+05:30"
   },
   {
-   "id": "3afac416655e",
+   "id": "13ca925a619f",
    "kind": "news",
-   "time": "2026-12-04T17:10+05:30",
-   "source": "NSE announcements",
-   "headline": "Jaykay Enterprises Limited: Acquisition (including agreement to acquire)",
-   "summary": "JAYKAY ENTERPRISES LIMITED has informed the Exchange regarding Acquisition (including agreement to acquire) |SUBJECT: Acquisition (including agreement to acquire)-XBRL",
-   "link": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_25540_WebXMLFile_20261204_171026670.xml",
+   "time": "2026-12-07T08:54+05:30",
+   "source": "BSE announcements",
+   "headline": "Blue Cloud Softech Solutions Ltd: Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "summary": "Company Update. Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015: Launch of BharathEdgeAI Sovereign AI Stack",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c7a5aa3e-db39-4a9b-bf08-9e1b7fdafab7.pdf",
    "symbols": [],
    "symbol_keys": [],
    "keywords": [
-    "M&A"
+    "enters/launches business"
    ],
    "moving": [],
    "score": 3,
    "high": false,
    "theses": [],
    "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
+   "first_seen": "2026-12-07T09:46+05:30"
   },
   {
-   "id": "545b67c8997e",
+   "id": "59afe05fb3bb",
    "kind": "news",
-   "time": "2026-12-04T17:09+05:30",
+   "time": "2026-12-07T08:53+05:30",
    "source": "NSE announcements",
-   "headline": "Hindustan Unilever Limited: Schedule of Analysts or Institutional Investors Meet",
-   "summary": "Hindustan Unilever Limited has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
-   "link": "https://nsearchives.nseindia.com/corporate/xbrl/SAIIM_1232_WebXMLFile_20261204_170920027.xml",
+   "headline": "Adani Enterprises Limited: a press release dated December 07, 2026, titled \"Adani Enterprises to launch its 4th public issue of NCDs of ₹1,000 crore, offering up to 9.25% per annum*\".",
+   "summary": "Adani Enterprises Limited has informed the Exchange regarding a press release dated December 07, 2026, titled \"Adani Enterprises to launch its 4th public issue of NCDs of ₹1,000 crore, offering up to 9.25% per annum*\". |SUBJECT: Press Relea",
+   "link": "https://nsearchives.nseindia.in/corporate/nishant_joshi_adani_com_07122026085335_AELIntimationMediaRelease07122026.pdf",
    "symbols": [
-    "HINDUNILVR"
+    "ADANIENT"
    ],
    "symbol_keys": [
-    "HINDUNILVR"
+    "ADANIENT"
    ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "a0b54dd17243",
-   "kind": "news",
-   "time": "2026-12-04T17:06+05:30",
-   "source": "NSE announcements",
-   "headline": "Hindustan Unilever Limited: Schedule of Analyst/Investor Meet",
-   "summary": "Schedule of Analyst/Investor Meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
-   "link": "https://nsearchives.nseindia.com/corporate/HINDUNILVR_04122026170552_SEIntimationScheduleofAnalystMeet09122026signed.pdf",
-   "symbols": [
-    "HINDUNILVR"
-   ],
-   "symbol_keys": [
-    "HINDUNILVR"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "0aa9b796ec84",
-   "kind": "news",
-   "time": "2026-12-04T17:01+05:30",
-   "source": "NSE announcements",
-   "headline": "Jaykay Enterprises Limited: acquisition of additional share capital in JK Digital & Advance Systems Private Limited, Wholly owned Subsidiary of the Company",
-   "summary": "Jaykay Enterprises Limited has informed the Exchange about acquisition of additional share capital in JK Digital & Advance Systems Private Limited, Wholly owned Subsidiary of the Company |SUBJECT: Acquisition",
-   "link": "https://nsearchives.nseindia.com/corporate/JAYKAY_04122026165950_SEs_Intimation_JK_Digital_25_lakhs_Investment.pdf",
-   "symbols": [],
-   "symbol_keys": [],
    "keywords": [
-    "M&A"
+    "enters/launches business"
    ],
    "moving": [],
-   "score": 3,
-   "high": false,
+   "score": 6,
+   "high": true,
    "theses": [],
    "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
+   "first_seen": "2026-12-07T09:46+05:30"
   },
   {
-   "id": "f28f5eb2810a",
+   "id": "b6ca682f0a78",
    "kind": "news",
-   "time": "2026-12-04T16:59+05:30",
-   "source": "NSE announcements",
-   "headline": "InterGlobe Aviation Limited: Schedule of Analysts or Institutional Investors Meet",
-   "summary": "INTERGLOBE AVIATION LIMITED has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
-   "link": "https://nsearchives.nseindia.com/corporate/xbrl/SAIIM_13226_WebXMLFile_20261204_165913338.xml",
-   "symbols": [
-    "INDIGO"
-   ],
-   "symbol_keys": [
-    "INDIGO"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "148750d112f1",
-   "kind": "news",
-   "time": "2026-12-04T16:59+05:30",
-   "source": "NSE announcements",
-   "headline": "Kotak Mahindra Bank Limited: Updates",
-   "summary": "Updates |SUBJECT: Updates",
-   "link": "https://nsearchives.nseindia.com/content/debt/WDM/KMBLOMKAR_04122026165850_SEIntimation04122026.pdf",
-   "symbols": [
-    "KOTAKBANK"
-   ],
-   "symbol_keys": [
-    "KOTAKBANK"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "28466227d06d",
-   "kind": "news",
-   "time": "2026-12-04T16:57+05:30",
-   "source": "NSE announcements",
-   "headline": "Lohia Corp Limited: Upgradation and Reaffirmation of Credit Rating of Lohia Corp Limited.",
-   "summary": "Upgradation and Reaffirmation of Credit Rating of Lohia Corp Limited. |SUBJECT: Credit Rating- Revision",
-   "link": "https://nsearchives.nseindia.com/corporate/LOHIA2023_04122026165726_Credit_rating_Letter.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "rating"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "6dadccd011fc",
-   "kind": "news",
-   "time": "2026-12-04T16:54+05:30",
+   "time": "2026-12-07T08:52+05:30",
    "source": "BusinessLine",
-   "headline": "Rupee falls 3 paise to close at 93 against US dollar after RBI policy decision",
-   "summary": "Rupee opened at 92.95/$, briefly touched 92.76, then settled at 93.00 (provisional), down 3 paise from yesterday",
-   "link": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-3-paise-to-close-at-93-against-us-dollar-after-rbi-policy-decision/article71776785.ece",
+   "headline": "Atomberg to launch ₹425-crore IPO on December 11",
+   "summary": "Fresh issue and OFS sizes cut from earlier proposals; subscription opens December 11 and closes December 15",
+   "link": "https://www.thehindubusinessline.com/markets/atomberg-to-launch-425-crore-ipo-on-december-11/article71785685.ece",
    "symbols": [],
    "symbol_keys": [],
    "keywords": [
-    "RBI"
+    "IPO",
+    "enters/launches business"
    ],
    "moving": [],
-   "score": 2,
+   "score": 4,
    "high": false,
    "theses": [],
    "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
+   "first_seen": "2026-12-07T09:46+05:30"
   },
   {
-   "id": "76c448b08a5d",
+   "id": "38f8314b4c99",
    "kind": "news",
-   "time": "2026-12-04T16:53+05:30",
-   "source": "NSE announcements",
-   "headline": "Kotak Mahindra Bank Limited: General Updates",
-   "summary": "Kotak Mahindra Bank Limited has informed the Exchange about General Updates |SUBJECT: General Updates",
-   "link": "https://nsearchives.nseindia.com/corporate/KMBLOMKAR_04122026165316_SEIntimation04122026.pdf",
+   "time": "2026-12-07T08:51+05:30",
+   "source": "BSE announcements",
+   "headline": "Adani Enterprises Ltd: Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "summary": "Company Update. Intimation of submission of media release",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/911c37c3-e9cc-44fc-a556-01730b262654.pdf",
    "symbols": [
-    "KOTAKBANK"
+    "ADANIENT"
    ],
    "symbol_keys": [
-    "KOTAKBANK"
+    "ADANIENT"
    ],
    "keywords": [],
    "moving": [],
@@ -2760,268 +613,228 @@
    "high": false,
    "theses": [],
    "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
+   "first_seen": "2026-12-07T09:46+05:30"
   },
   {
-   "id": "519c70a641d3",
+   "id": "fe4c87133ea0",
    "kind": "news",
-   "time": "2026-12-04T16:52+05:30",
+   "time": "2026-12-07T08:43+05:30",
+   "source": "BSE announcements",
+   "headline": "Glenmark Pharmaceuticals Ltd: Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "summary": "Company Update. Glenmark Pharmaceuticals Inc., USA Launches Sucralfate Oral Suspension, 1 g/10mL",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0de92452-41a9-43c5-a0e9-7da20e33b64a.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "enters/launches business"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-07T09:46+05:30"
+  },
+  {
+   "id": "8c2c4c1626d3",
+   "kind": "news",
+   "time": "2026-12-07T08:38+05:30",
    "source": "NSE announcements",
-   "headline": "InterGlobe Aviation Limited: Schedule of meet",
-   "summary": "InterGlobe Aviation Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
-   "link": "https://nsearchives.nseindia.com/corporate/Indigo1_04122026165232_Disclosure-Investormeet.pdf",
-   "symbols": [
-    "INDIGO"
+   "headline": "Glenmark Pharmaceuticals Limited: a press release dated December 07, 2026, titled \"Glenmark Pharmaceuticals Inc., USA Launches Sucralfate Oral Suspension, 1 g/10 mL\".",
+   "summary": "Glenmark Pharmaceuticals Limited has informed the Exchange regarding a press release dated December 07, 2026, titled \"Glenmark Pharmaceuticals Inc., USA Launches Sucralfate Oral Suspension, 1 g/10 mL\". |SUBJECT: Press Release",
+   "link": "https://nsearchives.nseindia.in/corporate/GLENMARK_07122026083836_SEPressRelease07122026.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "enters/launches business"
    ],
-   "symbol_keys": [
-    "INDIGO"
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-07T09:46+05:30"
+  },
+  {
+   "id": "233eb60d276d",
+   "kind": "news",
+   "time": "2026-12-07T08:24+05:30",
+   "source": "ET Markets",
+   "headline": "Indian appliance maker Atomberg to launch IPO on December 11, cuts issue size",
+   "summary": "Atomberg Technologies plans to launch its initial public offering on December 11 of this year. The company has reduced the size of its fresh issue to 4.25 billion rupees from 4.5 billion rupees. It will also lower the offer-for-sale compone",
+   "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/indian-appliance-maker-atomberg-to-launch-ipo-on-december-11-cuts-issue-size/articleshow/136513124.cms",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "IPO",
+    "enters/launches business"
    ],
-   "keywords": [],
    "moving": [],
    "score": 4,
    "high": false,
    "theses": [],
    "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
+   "first_seen": "2026-12-07T09:46+05:30"
   },
   {
-   "id": "11d4e87ee116",
+   "id": "c681210a302c",
    "kind": "news",
-   "time": "2026-12-04T16:51+05:30",
-   "source": "NSE announcements",
-   "headline": "SG Finserve Limited: voting results of Postal Ballot",
-   "summary": "SG Finserve Limited has informed the Exchange regarding voting results of Postal Ballot |SUBJECT: Shareholders meeting",
-   "link": "https://nsearchives.nseindia.com/corporate/SGFINSERVE_04122026165123_Voting_results_to_upload.pdf",
+   "time": "2026-12-07T07:40+05:30",
+   "source": "ET Markets",
+   "headline": "Cyberattack disrupts Bain-backed software firm WHI's IPO plan: Sources",
+   "summary": "WHI Holdings has made the decision to delay its initial public offering pricing announcement following a serious cybersecurity breach. The company disclosed that an attacker unlawfully accessed over 2,000 files containing sensitive personal",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources/articleshow/136512464.cms",
    "symbols": [],
    "symbol_keys": [],
    "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "53a9369efddc",
-   "kind": "news",
-   "time": "2026-12-04T16:49+05:30",
-   "source": "NSE announcements",
-   "headline": "Melstar Information Technologies Limited: voting results.",
-   "summary": "Melstar Information Technologies Limited has submitted the Exchange a copy Srutinizers report of Postal Ballot. Further, the company has informed the Exchange regarding voting results. |SUBJECT: Shareholders meeting",
-   "link": "https://nsearchives.nseindia.com/corporate/MELSTAR_04122026164924_VotingResultsandScrutinizerReport.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "0841bcb3e49e",
-   "kind": "news",
-   "time": "2026-12-04T16:46+05:30",
-   "source": "NSE announcements",
-   "headline": "Navi Finserv Limited: Credit rating",
-   "summary": "Credit rating |SUBJECT: Credit rating",
-   "link": "https://nsearchives.nseindia.com/content/debt/WDM/navi123_04122026164617_Rating.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "rating"
+    "IPO"
    ],
    "moving": [],
    "score": 2,
    "high": false,
    "theses": [],
    "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
+   "first_seen": "2026-12-07T09:46+05:30"
   },
   {
-   "id": "19d26bc17c42",
+   "id": "a4ed70500550",
    "kind": "news",
-   "time": "2026-12-04T16:38+05:30",
-   "source": "NSE announcements",
-   "headline": "Viviana Power Tech Limited: MITCON Credentia Trusteeship Services Limited has informed the exchange for Viviana Power Tech Limited regarding Security Cover Certificate of ISIN INE0MEG07011 for Q2 for the FY 2026-2027",
-   "summary": "MITCON Credentia Trusteeship Services Limited has informed the exchange for Viviana Power Tech Limited regarding Security Cover Certificate of ISIN INE0MEG07011 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "link": "https://nsearchives.nseindia.com/corporate/MCTSL_04122026163841_Viviana.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "9e0fbf2305cb",
-   "kind": "news",
-   "time": "2026-12-04T16:38+05:30",
-   "source": "NSE announcements",
-   "headline": "Viviana Power Tech Limited: MITCON Credentia Trusteeship Services Limited has informed the exchange for Viviana Power Tech Limited regarding Security Cover Certificate of ISIN INE0MEG07029 for Q2 for the FY 2026-2027",
-   "summary": "MITCON Credentia Trusteeship Services Limited has informed the exchange for Viviana Power Tech Limited regarding Security Cover Certificate of ISIN INE0MEG07029 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "link": "https://nsearchives.nseindia.com/corporate/MCTSL_04122026163841_Viviana.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "992df2c08d94",
-   "kind": "news",
-   "time": "2026-12-04T16:37+05:30",
-   "source": "NSE announcements",
-   "headline": "Neuland Laboratories Limited: 'Disclosure under Regulation 30 of SEBI Listing Regulations'.",
-   "summary": "Neuland Laboratories Limited has informed the Exchange regarding 'Disclosure under Regulation 30 of SEBI Listing Regulations'. |SUBJECT: Updates",
-   "link": "https://nsearchives.nseindia.com/corporate/NEULANDLAB_04122026163622_SignedSEIntimation.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "listing",
-    "SEBI"
-   ],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "436cba6193fb",
-   "kind": "news",
-   "time": "2026-12-04T16:36+05:30",
-   "source": "NSE announcements",
-   "headline": "Akme Fintrade (India) Limited: MITCON Credentia Trusteeship Services Limited has informed the exchange for Akme Fintrade (India) Limited regarding Security Cover Certificate of ISIN INE916Y07107 for Q2 for the FY 2026-2027",
-   "summary": "MITCON Credentia Trusteeship Services Limited has informed the exchange for Akme Fintrade (India) Limited regarding Security Cover Certificate of ISIN INE916Y07107 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "link": "https://nsearchives.nseindia.com/corporate/MCTSL_04122026163614_Akme.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "87c00fd84488",
-   "kind": "news",
-   "time": "2026-12-04T16:36+05:30",
-   "source": "NSE announcements",
-   "headline": "Akme Fintrade (India) Limited: MITCON Credentia Trusteeship Services Limited has informed the exchange for Akme Fintrade (India) Limited regarding Security Cover Certificate of ISIN INE916Y07115 for Q2 for the FY 2026-2027",
-   "summary": "MITCON Credentia Trusteeship Services Limited has informed the exchange for Akme Fintrade (India) Limited regarding Security Cover Certificate of ISIN INE916Y07115 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "link": "https://nsearchives.nseindia.com/corporate/MCTSL_04122026163614_Akme.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "c561a1a90cc8",
-   "kind": "news",
-   "time": "2026-12-04T16:36+05:30",
-   "source": "NSE announcements",
-   "headline": "Akme Fintrade (India) Limited: MITCON Credentia Trusteeship Services Limited has informed the exchange for Akme Fintrade (India) Limited regarding Security Cover Certificate of ISIN INE916Y07081 for Q2 for the FY 2026-2027",
-   "summary": "MITCON Credentia Trusteeship Services Limited has informed the exchange for Akme Fintrade (India) Limited regarding Security Cover Certificate of ISIN INE916Y07081 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "link": "https://nsearchives.nseindia.com/corporate/MCTSL_04122026163614_Akme.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "3ef43d285383",
-   "kind": "news",
-   "time": "2026-12-04T16:36+05:30",
-   "source": "NSE announcements",
-   "headline": "Akme Fintrade (India) Limited: MITCON Credentia Trusteeship Services Limited has informed the exchange for Akme Fintrade (India) Limited regarding Security Cover Certificate of ISIN INE916Y07099 for Q2 for the FY 2026-2027",
-   "summary": "MITCON Credentia Trusteeship Services Limited has informed the exchange for Akme Fintrade (India) Limited regarding Security Cover Certificate of ISIN INE916Y07099 for Q2 for the FY 2026-2027 |SUBJECT: Security Cover Certificate",
-   "link": "https://nsearchives.nseindia.com/corporate/MCTSL_04122026163614_Akme.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "fb8285154b2b",
-   "kind": "news",
-   "time": "2026-12-04T16:36+05:30",
-   "source": "BusinessLine",
-   "headline": "Sensex today | Stock Market Highlights: Sensex ends 429 pts higher at 83,796; Nifty closes near 25,700 as RBI hikes repo rate; HCL Tech, Kotak Bank top gainers",
-   "summary": "Sensex, Nifty, Share Prices Highlights: Equity benchmarks Sensex and Nifty ended their 3-day losing run on Friday as bank stocks led the rally after RBI's rate hike",
-   "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-4th-december-2026/article71773937.ece",
+   "time": "2026-12-07T07:10+05:30",
+   "source": "ET Markets",
+   "headline": "Stock Market Live Updates: Sensex gains 100 pts, Nifty above 25,700; Bajaj Finance, HCL Tech rise up to 2%",
+   "summary": "",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-adani-enterprises-iocl-share-price-07-december-2026/liveblog/136512124.cms",
    "symbols": [
-    "KOTAKBANK",
+    "BAJFINANCE",
     "HCLTECH"
    ],
    "symbol_keys": [
-    "KOTAKBANK",
+    "BAJFINANCE",
     "HCLTECH"
    ],
    "keywords": [
-    "RBI",
     "round-up"
    ],
-   "moving": [
-    "HCLTECH"
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-07T09:46+05:30"
+  },
+  {
+   "id": "9759cd50a66c",
+   "kind": "news",
+   "time": "2026-12-07T06:52+05:30",
+   "source": "BusinessLine",
+   "headline": "Stocks in focus today: Aether, BASF, Acme Solar, Adani Ports, Dr Reddy’s Lab, Zydus, Brookfield REIT and more",
+   "summary": "BASF-Aether JV to boost HALS production in India; US FDA clears Dr Reddy’s biosimilars; IOC moves toward green ammonia; SpiceJet floats plan to pause flights as losses widen",
+   "link": "https://www.thehindubusinessline.com/markets/stocks-in-focus-today-aether-basf-acme-solar-adani-ports-dr-reddys-lab-zydus-brookfield-reit-and-more/article71785629.ece",
+   "symbols": [
+    "ADANIPORTS",
+    "DRREDDY"
    ],
-   "score": 7,
+   "symbol_keys": [
+    "ADANIPORTS",
+    "DRREDDY"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 6,
    "high": true,
    "theses": [],
    "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
+   "first_seen": "2026-12-07T09:46+05:30"
   },
   {
-   "id": "b79eab800ce5",
+   "id": "c450a9a40e97",
    "kind": "news",
-   "time": "2026-12-04T16:27+05:30",
-   "source": "NSE announcements",
-   "headline": "Deepak Nitrite Limited: General Updates - Disclosure under Regulation 30 of SEBI LODR Regulations, 2015",
-   "summary": "Deepak Nitrite Limited has informed the Exchange about General Updates - Disclosure under Regulation 30 of SEBI LODR Regulations, 2015 |SUBJECT: General Updates",
-   "link": "https://nsearchives.nseindia.com/corporate/DEEPAKNTR_04122026162720_NSEInvestmentDisclosureLetter.pdf",
+   "time": "2026-12-07T06:36+05:30",
+   "source": "CNBC top news",
+   "headline": "Cyberattack disrupts Bain-backed software firm WHI's IPO plan, sources say",
+   "summary": "WHI Holdings is unlikely to be ready to announce pricing for its IPO on Monday as scheduled, instead focusing on its response to a cyberattack.",
+   "link": "https://www.cnbc.com/2026/12/07/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources-say.html",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "IPO",
+    "report/sources"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-07T09:46+05:30"
+  },
+  {
+   "id": "ee571889ce30",
+   "kind": "news",
+   "time": "2026-12-07T06:25+05:30",
+   "source": "ET Markets",
+   "headline": "Global Market Today: Asian stocks erase early gains as investors assess AI bubble fears, Fed outlook",
+   "summary": "MSCI Inc.’s Asia Pacific equities gauge slipped 0.2%, as gauges in South Korea and Japan turned lower. Futures for the Nasdaq 100 Index dipped 0.2% ahead of the launch of extended US stock trading hours.",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-shares-gain-as-investors-assess-ai-bubble-fears-fed-outlook/articleshow/136511773.cms",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "guidance"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-07T09:46+05:30"
+  },
+  {
+   "id": "45fd71bd1683",
+   "kind": "news",
+   "time": "2026-12-06T23:57+05:30",
+   "source": "BSE announcements",
+   "headline": "Coforge Ltd: Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
+   "summary": "AGM/EGM. Intimation of Postal Ballot Results and Scrutinizer''s Report",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/42cf7e37-6ca5-41f0-abf7-f4158377a6fd.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-07T09:46+05:30"
+  },
+  {
+   "id": "bd195d78a403",
+   "kind": "news",
+   "time": "2026-12-06T23:17+05:30",
+   "source": "BSE announcements",
+   "headline": "GMR Airports Ltd: Update On Tariff Matter",
+   "summary": "Company Update. Update on Tariff Matter related to GMR Nagpur International Airport Limited, subsidiary of the Company",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4a0d5487-cdef-4d61-aa13-b74326cb78dc.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "tariff"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-07T09:46+05:30"
+  },
+  {
+   "id": "ce767b919cfe",
+   "kind": "news",
+   "time": "2026-12-06T21:37+05:30",
+   "source": "BSE announcements",
+   "headline": "Lalithaa Jewellery Mart Ltd: Inaguration Of New Showrooms- Announcement Under SEBI LODR 30",
+   "summary": "Company Update. Inaguration of new showrooms - 69th Showroom at Hubballi, Karnatka and 70th Showroom at Belagavi, Karnataka",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/bfc33c05-be0c-406b-9054-3cd85bf9bc14.pdf",
    "symbols": [],
    "symbol_keys": [],
    "keywords": [
@@ -3032,16 +845,60 @@
    "high": false,
    "theses": [],
    "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
+   "first_seen": "2026-12-07T09:46+05:30"
   },
   {
-   "id": "24a132b7dda3",
+   "id": "093671954c94",
    "kind": "news",
-   "time": "2026-12-04T16:26+05:30",
-   "source": "NSE announcements",
-   "headline": "The Andhra Pradesh Mineral Development Corporation Limited: Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value for Debt Service Reserve Account or any other form of security offered of ISIN INE0TLC07036 for Q2 for the FY 2026-2027",
-   "summary": "Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value for Debt Service Reserve Account or any other form of security offered of ISIN INE0TLC07036 for",
-   "link": "https://nsearchives.nseindia.com/corporate/BTL_04122026162645_VR.pdf",
+   "time": "2026-12-06T19:13+05:30",
+   "source": "BSE announcements",
+   "headline": "Maruti Interior Products Ltd: Board Meeting Intimation for Considering The Standalone And Consolidated Unaudited Financial Result Of The Company For The Half Year Ended On 30Th September, 2026",
+   "summary": "Board Meeting. Maruti Interior Products Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 09/12/2026 ,inter alia, to consider and approve the Standalone and ....",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/46a553b9-2efd-4435-81d1-108bcfd9bfc0.pdf",
+   "symbols": [
+    "MARUTI"
+   ],
+   "symbol_keys": [
+    "MARUTI"
+   ],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 6,
+   "high": true,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-07T09:46+05:30"
+  },
+  {
+   "id": "970932e3952f",
+   "kind": "news",
+   "time": "2026-12-06T19:01+05:30",
+   "source": "BusinessLine",
+   "headline": "SEBI eases voting norms as private InvITs look to tap public markets",
+   "summary": "Earlier approval requirement made conversions difficult amid low voter participation; industry expects two to three more trusts to make the transition in coming months",
+   "link": "https://www.thehindubusinessline.com/markets/sebi-eases-voting-norms-as-private-invits-look-to-tap-public-markets/article71783513.ece",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "SEBI"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-07T09:46+05:30"
+  },
+  {
+   "id": "b3879052ef62",
+   "kind": "news",
+   "time": "2026-12-06T18:15+05:30",
+   "source": "BSE announcements",
+   "headline": "Tera Software Ltd: Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+   "summary": "Company Update. submitting the transcript of the earnings call held on 3-12-2026.",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5bacb1d7-fe1c-4a73-ae02-6a41ad93d81f.pdf",
    "symbols": [],
    "symbol_keys": [],
    "keywords": [
@@ -3052,167 +909,151 @@
    "high": false,
    "theses": [],
    "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
+   "first_seen": "2026-12-07T09:46+05:30"
   },
   {
-   "id": "581108a930b0",
+   "id": "3cb6f50a5433",
    "kind": "news",
-   "time": "2026-12-04T16:26+05:30",
-   "source": "NSE announcements",
-   "headline": "The Andhra Pradesh Mineral Development Corporation Limited: Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value for Debt Service Reserve Account or any other form of security offered of ISIN INE0TLC07044 for Q2 for the FY 2026-2027",
-   "summary": "Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value for Debt Service Reserve Account or any other form of security offered of ISIN INE0TLC07044 for",
-   "link": "https://nsearchives.nseindia.com/corporate/BTL_04122026162645_VR.pdf",
+   "time": "2026-12-06T14:19+05:30",
+   "source": "ET Markets",
+   "headline": "Bharti Airtel, Eternal among 8 largecap stocks Axis Securities sees rising up to 23%",
+   "summary": "Axis Securities remains positive on Indian equities, citing improving earnings and renewed FII buying. The brokerage has identified eight largecap stocks, including Bharti Airtel, Bajaj Finance and Eternal, with potential upside of up to 23",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/bharti-airtel-eternal-among-8-largecap-stocks-axis-securities-sees-rising-up-to-23/slideshow/136496576.cms",
+   "symbols": [
+    "BHARTIARTL"
+   ],
+   "symbol_keys": [
+    "BHARTIARTL"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-07T09:46+05:30"
+  },
+  {
+   "id": "b5f87d11b4fc",
+   "kind": "news",
+   "time": "2026-12-06T13:31+05:30",
+   "source": "BSE announcements",
+   "headline": "L&T Finance Ltd: Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "summary": "Company Update. Please find enclosed intimation regarding newspaper publication.",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/810d8d5b-f933-4937-8b2b-78b25326660b.pdf",
+   "symbols": [
+    "LT"
+   ],
+   "symbol_keys": [
+    "LT"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-07T09:46+05:30"
+  },
+  {
+   "id": "b2c5c29bf545",
+   "kind": "news",
+   "time": "2026-12-06T13:21+05:30",
+   "source": "ET Markets",
+   "headline": "SpiceJet Q4 Results: Net loss widens to Rs 705 crore; fundraise to put airline on ‘stable footing’, says MD Ajay Singh",
+   "summary": "In the March quarter of FY26, SpiceJet faced a standalone net loss of Rs 705 crore, a stark rise from losses of Rs 269 crore last quarter and Rs 325 crore from the same period last year. The airline attributes this downturn to soaring aviat",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-posts-rs-1843-crore-net-loss-in-fy26-revenue-falls-12-yoy/articleshow/136495774.cms",
    "symbols": [],
    "symbol_keys": [],
    "keywords": [
     "results"
    ],
    "moving": [],
-   "score": 3,
+   "score": 2,
    "high": false,
    "theses": [],
    "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
+   "first_seen": "2026-12-07T09:46+05:30"
   },
   {
-   "id": "987dce6c45b4",
+   "id": "7015d9c6192b",
    "kind": "news",
-   "time": "2026-12-04T16:26+05:30",
-   "source": "NSE announcements",
-   "headline": "The Andhra Pradesh Mineral Development Corporation Limited: Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value for Debt Service Reserve Account or any other form of security offered of ISIN INE0TLC07028 for Q2 for the FY 2026-2027",
-   "summary": "Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value for Debt Service Reserve Account or any other form of security offered of ISIN INE0TLC07028 for",
-   "link": "https://nsearchives.nseindia.com/corporate/BTL_04122026162645_VR.pdf",
+   "time": "2026-12-06T13:11+05:30",
+   "source": "BSE announcements",
+   "headline": "Race Eco Chain Ltd: Announcement under Regulation 30 (LODR)-Acquisition",
+   "summary": "Company Update. Pls find attached details of Further Investment in Subsidiary Company",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c9d7d756-4113-4177-9481-f0906e7d4dfd.pdf",
    "symbols": [],
    "symbol_keys": [],
    "keywords": [
-    "results"
+    "M&A"
    ],
    "moving": [],
    "score": 3,
    "high": false,
    "theses": [],
    "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
+   "first_seen": "2026-12-07T09:46+05:30"
   },
   {
-   "id": "d58d4c5805d2",
+   "id": "1c6ec5a334cf",
    "kind": "news",
-   "time": "2026-12-04T16:26+05:30",
-   "source": "NSE announcements",
-   "headline": "The Andhra Pradesh Mineral Development Corporation Limited: Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value for Debt Service Reserve Account or any other form of security offered of ISIN INE0TLC07101 for Q2 for the FY 2026-2027",
-   "summary": "Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value for Debt Service Reserve Account or any other form of security offered of ISIN INE0TLC07101 for",
-   "link": "https://nsearchives.nseindia.com/corporate/BTL_04122026162645_VR.pdf",
+   "time": "2026-12-05T21:51+05:30",
+   "source": "BusinessLine",
+   "headline": "US Market Outlook: Indices are turning down again",
+   "summary": "The broader downtrend remains intact",
+   "link": "https://www.thehindubusinessline.com/portfolio/technical-analysis/us-market-outlook-turning-down-again/article71780044.ece",
    "symbols": [],
    "symbol_keys": [],
    "keywords": [
-    "results"
+    "guidance"
    ],
    "moving": [],
-   "score": 3,
+   "score": 2,
    "high": false,
    "theses": [],
    "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
+   "first_seen": "2026-12-07T09:46+05:30"
   },
   {
-   "id": "93a958396bd4",
+   "id": "ed445201ceda",
    "kind": "news",
-   "time": "2026-12-04T16:26+05:30",
-   "source": "NSE announcements",
-   "headline": "The Andhra Pradesh Mineral Development Corporation Limited: Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value for Debt Service Reserve Account or any other form of security offered of ISIN INE0TLC07051 for Q2 for the FY 2026-2027",
-   "summary": "Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value for Debt Service Reserve Account or any other form of security offered of ISIN INE0TLC07051 for",
-   "link": "https://nsearchives.nseindia.com/corporate/BTL_04122026162645_VR.pdf",
+   "time": "2026-12-05T21:50+05:30",
+   "source": "BusinessLine",
+   "headline": "Tech Query: Indian Renewable Energy Development Agency (IREDA), HFCL, Rashi Peripherals, RailTel Corporation of India - What is the outlook? Where are these stocks headed?",
+   "summary": "We look at the prospects of Indian Renewable Energy Development Agency, HFCL, Rashi Peripherals and RailTel Corporation of India",
+   "link": "https://www.thehindubusinessline.com/portfolio/technical-analysis/tech-query-indian-renewable-energy-development-agency-ireda-hfcl-rashi-peripherals-railtel-corporation-of-india-what-is-the-outlook-where-are-these-stocks-headed/article71777318.ece",
    "symbols": [],
    "symbol_keys": [],
    "keywords": [
-    "results"
+    "guidance"
    ],
    "moving": [],
-   "score": 3,
+   "score": 2,
    "high": false,
    "theses": [],
    "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
+   "first_seen": "2026-12-07T09:46+05:30"
   },
   {
-   "id": "d1234a6a532c",
+   "id": "85087f3a8a85",
    "kind": "news",
-   "time": "2026-12-04T16:26+05:30",
-   "source": "NSE announcements",
-   "headline": "The Andhra Pradesh Mineral Development Corporation Limited: Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value for Debt Service Reserve Account or any other form of security offered of ISIN INE0TLC07077 for Q2 for the FY 2026-2027",
-   "summary": "Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value for Debt Service Reserve Account or any other form of security offered of ISIN INE0TLC07077 for",
-   "link": "https://nsearchives.nseindia.com/corporate/BTL_04122026162645_VR.pdf",
+   "time": "2026-12-05T21:49+05:30",
+   "source": "BusinessLine",
+   "headline": "Index Outlook: Uptrend holds",
+   "summary": "Downside is likely to be limited",
+   "link": "https://www.thehindubusinessline.com/portfolio/technical-analysis/index-outlook-uptrend-holds/article71780269.ece",
    "symbols": [],
    "symbol_keys": [],
    "keywords": [
-    "results"
+    "guidance"
    ],
    "moving": [],
-   "score": 3,
+   "score": 2,
    "high": false,
    "theses": [],
    "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "587774008214",
-   "kind": "news",
-   "time": "2026-12-04T16:26+05:30",
-   "source": "NSE announcements",
-   "headline": "The Andhra Pradesh Mineral Development Corporation Limited: Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value for Debt Service Reserve Account or any other form of security offered of ISIN INE0TLC07069 for Q2 for the FY 2026-2027",
-   "summary": "Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value for Debt Service Reserve Account or any other form of security offered of ISIN INE0TLC07069 for",
-   "link": "https://nsearchives.nseindia.com/corporate/BTL_04122026162645_VR.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "0fb76b076ec9",
-   "kind": "news",
-   "time": "2026-12-04T16:26+05:30",
-   "source": "NSE announcements",
-   "headline": "The Andhra Pradesh Mineral Development Corporation Limited: Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value for Debt Service Reserve Account or any other form of security offered of ISIN INE0TLC07093 for Q2 for the FY 2026-2027",
-   "summary": "Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value for Debt Service Reserve Account or any other form of security offered of ISIN INE0TLC07093 for",
-   "link": "https://nsearchives.nseindia.com/corporate/BTL_04122026162645_VR.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
-  },
-  {
-   "id": "96758fb42c1d",
-   "kind": "news",
-   "time": "2026-12-04T16:26+05:30",
-   "source": "NSE announcements",
-   "headline": "The Andhra Pradesh Mineral Development Corporation Limited: Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value for Debt Service Reserve Account or any other form of security offered of ISIN INE0TLC07085 for Q2 for the FY 2026-2027",
-   "summary": "Beacon Trusteeship Limited has informed the exchange for The Andhra Pradesh Mineral Development Corporation Limited regarding Statement of value for Debt Service Reserve Account or any other form of security offered of ISIN INE0TLC07085 for",
-   "link": "https://nsearchives.nseindia.com/corporate/BTL_04122026162645_VR.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-04T19:33+05:30"
+   "first_seen": "2026-12-07T09:46+05:30"
   }
  ]
 }
