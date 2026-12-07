@@ -1,11 +1,47 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-12-07 09:46 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news. Failed: Business Standard (HTTPError: HTTP Error 403: Forbidden).
-Quotes: 54 symbols checked, 2 moving.
+Generated 2026-12-07 11:46 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news. Failed: Business Standard (HTTPError: HTTP Error 403: Forbidden).
+Quotes: 54 symbols checked, 3 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
 
-## 1. [6 HIGH] CRWV -12.2% vs previous close (close 47.94, bar 2026-12-04)
+## 1. [7 HIGH] Vascon Engineers Limited: Bagging of Order from HDFC Bank Limited amounting to Rs.159.00 Crore
+
+- Time: 2026-12-07 11:40 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/corporate/VASCONEQ_07122026114026_07122026LetterofIntent_HDFC_Sd.pdf
+- Matched symbols: HDFCBANK
+- Keywords: order win
+- Thesis match: none
+- Score: 7
+- Alert id: 846385960a6c
+- Second-order candidates: 
+
+## 2. [6 HIGH] Coal India Limited: The Exchange has sought clarification from Coal India Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.
+
+- Time: 2026-12-07 11:00 IST
+- Source: NSE announcements
+- Link: 
+- Matched symbols: COALINDIA
+- Keywords: results
+- Thesis match: none
+- Score: 6
+- Alert id: 09264d9c299b
+- Second-order candidates: 
+
+## 3. [6 HIGH] Dr. Reddy's Laboratories Limited: The Exchange has sought clarification from Dr. Reddy's Laboratories Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.
+
+- Time: 2026-12-07 10:34 IST
+- Source: NSE announcements
+- Link: 
+- Matched symbols: DRREDDY
+- Keywords: results
+- Thesis match: none
+- Score: 6
+- Alert id: e0a3db171efd
+- Second-order candidates: 
+
+## 4. [6 HIGH] CRWV -12.2% vs previous close (close 47.94, bar 2026-12-04)
 
 - Time: 2026-12-07 09:46 IST
 - Source: Yahoo quotes
@@ -15,9 +51,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 3f3d1002c535
-- Second-order candidates: 
+- Second-order candidates: Winner: none clear - a neocloud sell-off helps no listed Indian name directly; GPU-rental buyers get cheaper capacity only if the weakness is oversupply rather than demand. / Losers: NBIS, IREN, APLD (US neocloud peers) - single-source report (StockStory) that OpenAI's Q4 revenue is tracking ~20% under its internal plan, so its capacity-commitment counterparties carry the demand risk; Indian listed names with AI-capex exposure only indirectly. / Catalyst: surprise - report-driven (WSJ via StockStory, unconfirmed by a second source); US-only, outside the thesis sleeve. / Thesis fit: none
 
-## 2. [6 HIGH] NBIS -11.5% vs previous close (close 101.65, bar 2026-12-04)
+## 5. [6 HIGH] NBIS -11.5% vs previous close (close 101.65, bar 2026-12-04)
 
 - Time: 2026-12-07 09:46 IST
 - Source: Yahoo quotes
@@ -27,9 +63,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: a4a426dda7d9
-- Second-order candidates: 
+- Second-order candidates: Winner: see note [3f3d1002c535]; same cause, one note. / Losers: see note [3f3d1002c535]. / Catalyst: surprise - same OpenAI revenue-shortfall report - one clause: demand for contracted AI capacity questioned. / Thesis fit: none
 
-## 3. [6 HIGH] Adani Enterprises Limited: a press release dated December 07, 2026, titled "Adani Enterprises to launch its 4th public issue of NCDs of ₹1,000 crore, offering up to 9.25% per annum*".
+## 6. [6 HIGH] Adani Enterprises Limited: a press release dated December 07, 2026, titled "Adani Enterprises to launch its 4th public issue of NCDs of ₹1,000 crore, offering up to 9.25% per annum*".
 
 - Time: 2026-12-07 08:53 IST
 - Source: NSE announcements
@@ -39,9 +75,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 59afe05fb3bb
-- Second-order candidates: 
+- Second-order candidates: Winner: NCD subscribers get a high coupon; Adani Enterprises gains funding diversification (debt refinancing, not new business - "launches business" keyword is a false trigger). / Losers: none clear - small issue size; high coupon signals funding cost is still elevated for the group. / Catalyst: scheduled - issue opens/closes on dates in the press release - one clause: subscription level is the readable signal, not equity. / Thesis fit: none
 
-## 4. [6 HIGH] Stocks in focus today: Aether, BASF, Acme Solar, Adani Ports, Dr Reddy’s Lab, Zydus, Brookfield REIT and more
+## 7. [6 HIGH] Stocks in focus today: Aether, BASF, Acme Solar, Adani Ports, Dr Reddy’s Lab, Zydus, Brookfield REIT and more
 
 - Time: 2026-12-07 06:52 IST
 - Source: BusinessLine
@@ -51,9 +87,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 9759cd50a66c
-- Second-order candidates: 
+- Second-order candidates: False match: round-up article of unrelated stocks; no single new event for ADANIPORTS or DRREDDY from it.
 
-## 5. [6 HIGH] Maruti Interior Products Ltd: Board Meeting Intimation for Considering The Standalone And Consolidated Unaudited Financial Result Of The Company For The Half Year Ended On 30Th September, 2026
+## 8. [6 HIGH] Maruti Interior Products Ltd: Board Meeting Intimation for Considering The Standalone And Consolidated Unaudited Financial Result Of The Company For The Half Year Ended On 30Th September, 2026
 
 - Time: 2026-12-06 19:13 IST
 - Source: BSE announcements
@@ -63,124 +99,88 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 093671954c94
-- Second-order candidates: 
+- Second-order candidates: False match: Maruti Interior Products Ltd is not Maruti Suzuki (MARUTI); routine board-meeting intimation.
 
-## 6. [4] Tech Mahindra Ltd: Announcement under Regulation 30 (LODR)-Investor Presentation
+## 9. [5] Fujiyama Power Systems Limited: Fujiyama Power Systems Limited has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011.
 
-- Time: 2026-12-07 09:45 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/bd209430-07dc-416f-bbd2-e5a0bd3c7b1b.pdf
-- Matched symbols: TECHM
-- Keywords: none
-- Thesis match: none
-- Score: 4
-- Alert id: cad2f79a420c
-- Second-order candidates: 
-
-## 7. [4] Tech Mahindra Limited: Investor Presentation
-
-- Time: 2026-12-07 09:43 IST
+- Time: 2026-12-07 11:19 IST
 - Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/Apekshakhemka_07122026094243_IntimationforInvestorPresentation_S.pdf
-- Matched symbols: TECHM
-- Keywords: none
+- Link: https://nsearchives.nseindia.in/corporate/team_jfutak_07122026111336_Dis10.pdf
+- Matched symbols: none
+- Keywords: SEBI, M&A
 - Thesis match: none
-- Score: 4
-- Alert id: 8f5e18bd58c5
+- Score: 5
+- Alert id: 939ee6283249
 - Second-order candidates: 
 
-## 8. [4] Bajaj Finserv Ltd: Announcement under Regulation 30 (LODR)-Investor Presentation
+## 10. [4] Temasek-backed consumer appliances maker Atomberg to launch IPO on December 11 with fresh issue of Rs 425 crore
 
-- Time: 2026-12-07 09:04 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/96031ef3-fcac-404c-8854-e28d83595745.pdf
-- Matched symbols: BAJAJFINSV
-- Keywords: none
-- Thesis match: none
-- Score: 4
-- Alert id: 41ab5f91ff21
-- Second-order candidates: 
-
-## 9. [4] Bajaj Finserv Limited: Investor Presentation
-
-- Time: 2026-12-07 09:00 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/walimbelk_07122026090021_BFSinvestorpresentation2026.pdf
-- Matched symbols: BAJAJFINSV
-- Keywords: none
-- Thesis match: none
-- Score: 4
-- Alert id: 99b3cc6bb1ff
-- Second-order candidates: 
-
-## 10. [4] Atomberg to launch ₹425-crore IPO on December 11
-
-- Time: 2026-12-07 08:52 IST
-- Source: BusinessLine
-- Link: https://www.thehindubusinessline.com/markets/atomberg-to-launch-425-crore-ipo-on-december-11/article71785685.ece
+- Time: 2026-12-07 11:46 IST
+- Source: Moneycontrol
+- Link: https://www.moneycontrol.com/news/business/ipo/temasek-backed-consumer-appliances-maker-atomberg-to-launch-ipo-on-december-11-with-fresh-issue-of-rs-425-crore-14097592.html
 - Matched symbols: none
 - Keywords: IPO, enters/launches business
 - Thesis match: none
 - Score: 4
-- Alert id: b6ca682f0a78
+- Alert id: 8b58f6387e05
 - Second-order candidates: 
 
-## 11. [4] Adani Enterprises Ltd: Announcement under Regulation 30 (LODR)-Press Release / Media Release
+## 11. [4] Kolkata-headquartered Lalbaba Engineering to launch Rs 967-crore IPO on December 10; check price band, valuation details
 
-- Time: 2026-12-07 08:51 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/911c37c3-e9cc-44fc-a556-01730b262654.pdf
-- Matched symbols: ADANIENT
-- Keywords: none
-- Thesis match: none
-- Score: 4
-- Alert id: 38f8314b4c99
-- Second-order candidates: 
-
-## 12. [4] Indian appliance maker Atomberg to launch IPO on December 11, cuts issue size
-
-- Time: 2026-12-07 08:24 IST
-- Source: ET Markets
-- Link: https://economictimes.indiatimes.com/markets/ipos/fpos/indian-appliance-maker-atomberg-to-launch-ipo-on-december-11-cuts-issue-size/articleshow/136513124.cms
+- Time: 2026-12-07 11:46 IST
+- Source: Moneycontrol
+- Link: https://www.moneycontrol.com/news/business/ipo/kolkata-headquartered-lalbaba-engineering-to-launch-rs-967-crore-ipo-on-december-10-check-price-band-valuation-details-14097429.html
 - Matched symbols: none
 - Keywords: IPO, enters/launches business
 - Thesis match: none
 - Score: 4
-- Alert id: 233eb60d276d
+- Alert id: 3ed0a516b24a
 - Second-order candidates: 
 
-## 13. [4] L&T Finance Ltd: Announcement under Regulation 30 (LODR)-Newspaper Publication
+## 12. [4] TECHM +4.6% vs previous close (close 955.85, bar 2026-12-07)
 
-- Time: 2026-12-06 13:31 IST
+- Time: 2026-12-07 11:46 IST
+- Source: Yahoo quotes
+- Link: https://finance.yahoo.com/quote/TECHM.NS
+- Matched symbols: TECHM (moving today: TECHM)
+- Keywords: price move
+- Thesis match: none
+- Score: 4
+- Alert id: 6fcc6c66cfc6
+- Second-order candidates: 
+
+## 13. [4] Vascon Engineers Ltd: Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)
+
+- Time: 2026-12-07 11:45 IST
 - Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/810d8d5b-f933-4937-8b2b-78b25326660b.pdf
-- Matched symbols: LT
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/cf972e6c-2382-4991-87e7-a422d7351ddd.pdf
+- Matched symbols: HDFCBANK
 - Keywords: none
 - Thesis match: none
 - Score: 4
-- Alert id: b5f87d11b4fc
+- Alert id: 725129f66000
 - Second-order candidates: 
 
-## 14. [3] Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?
+## 14. [4] Sattrix Information Security Ltd: Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)
 
-- Time: 2026-12-07 09:46 IST
-- Source: Moneycontrol
-- Link: https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html
-- Matched symbols: CIPLA
+- Time: 2026-12-07 11:21 IST
+- Source: BSE announcements
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/96526b86-b635-4fda-982a-ea4852ef578d.pdf
+- Matched symbols: none
+- Keywords: order win
+- Thesis match: none
+- Score: 4
+- Alert id: 7da4cb6d6d74
+- Second-order candidates: 
+
+## 15. [4] Jay Bharat Maruti Limited: "Intimation of request received w.r.t. Special window for transfer and Demat of Physical Shares during the period from November 05, 2026 to December 04, 2026.
+
+- Time: 2026-12-07 11:18 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/corporate/JAYBARMARUT_07122026111403_Submission_signed.pdf
+- Matched symbols: MARUTI
 - Keywords: none
 - Thesis match: none
-- Score: 3
-- Alert id: c1e5483c3afe
-- Second-order candidates: 
-
-## 15. [3] IPO Action: 15 public issues to hit capital markets; 10 stocks to make debut next week
-
-- Time: 2026-12-07 09:46 IST
-- Source: Moneycontrol
-- Link: https://www.moneycontrol.com/news/business/ipo/ipo-action-15-public-issues-to-hit-capital-markets-10-stocks-to-make-debut-next-week-14097170.html
-- Matched symbols: none
-- Keywords: IPO, listing
-- Thesis match: none
-- Score: 3
-- Alert id: 1c1f0d3ef3bb
+- Score: 4
+- Alert id: 071dd2e9824f
 - Second-order candidates: 
