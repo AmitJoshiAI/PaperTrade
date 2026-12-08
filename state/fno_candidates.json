@@ -7,7 +7,9 @@
  "open_positions": 0,
  "max_positions": 5,
  "breaker": null,
- "notes": [],
+ "notes": [
+  "Kite: TokenException: Incorrect `api_key` or `access_token`.; no Zerodha margin column"
+ ],
  "underlyings": [
   {
    "underlying": "NIFTY",
@@ -20,9 +22,9 @@
    "spot": 25921.2,
    "spot_date": "2026-12-07",
    "chain": {
-    "timestamp": "07-Dec-2026 16:51:47",
+    "timestamp": "07-Dec-2026 15:45:00",
     "underlying": 25921.2,
-    "source": "zerodha"
+    "source": "NSE option-chain-v3"
    },
    "warnings": [],
    "expiries": [
@@ -40,8 +42,8 @@
        "strike": 25800.0,
        "CE": {
         "price": 139.38,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 10.2,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 10.0,
         "bid": 138.8,
         "ask": 139.95,
         "listed": true,
@@ -52,8 +54,8 @@
        },
        "PE": {
         "price": 51.5,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 18.95,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 18.91,
         "bid": 51.2,
         "ask": 51.8,
         "listed": true,
@@ -62,15 +64,15 @@
         "fill_est_buy": 0.0,
         "fill_est_sell": 0.0
        },
-       "source": "real Zerodha chain (mid)"
+       "source": "real NSE chain (mid)"
       },
       {
        "offset": -1,
        "strike": 25850.0,
        "CE": {
         "price": 107.8,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 11.61,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 11.49,
         "bid": 107.4,
         "ask": 108.2,
         "listed": true,
@@ -81,8 +83,8 @@
        },
        "PE": {
         "price": 70.65,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 19.28,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 19.24,
         "bid": 70.35,
         "ask": 70.95,
         "listed": true,
@@ -91,15 +93,15 @@
         "fill_est_buy": 0.0,
         "fill_est_sell": 0.0
        },
-       "source": "real Zerodha chain (mid)"
+       "source": "real NSE chain (mid)"
       },
       {
        "offset": 0,
        "strike": 25900.0,
        "CE": {
         "price": 81.97,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 12.62,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 12.67,
         "bid": 81.65,
         "ask": 82.3,
         "listed": true,
@@ -110,8 +112,8 @@
        },
        "PE": {
         "price": 94.6,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 19.78,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 19.9,
         "bid": 94.15,
         "ask": 95.05,
         "listed": true,
@@ -120,15 +122,15 @@
         "fill_est_buy": 0.0,
         "fill_est_sell": 0.0
        },
-       "source": "real Zerodha chain (mid)"
+       "source": "real NSE chain (mid)"
       },
       {
        "offset": 1,
        "strike": 25950.0,
        "CE": {
         "price": 60.65,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 13.31,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 13.26,
         "bid": 60.35,
         "ask": 60.95,
         "listed": true,
@@ -139,8 +141,8 @@
        },
        "PE": {
         "price": 123.47,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 20.49,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 20.33,
         "bid": 122.45,
         "ask": 124.5,
         "listed": true,
@@ -149,15 +151,15 @@
         "fill_est_buy": 29.09,
         "fill_est_sell": 28.51
        },
-       "source": "real Zerodha chain (mid)"
+       "source": "real NSE chain (mid)"
       },
       {
        "offset": 2,
        "strike": 26000.0,
        "CE": {
         "price": 43.42,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 13.79,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 13.75,
         "bid": 43.35,
         "ask": 43.5,
         "listed": true,
@@ -168,8 +170,8 @@
        },
        "PE": {
         "price": 155.5,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 21.15,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 21.08,
         "bid": 155.0,
         "ask": 156.0,
         "listed": true,
@@ -178,7 +180,7 @@
         "fill_est_buy": 79.59,
         "fill_est_sell": 78.01
        },
-       "source": "real Zerodha chain (mid)"
+       "source": "real NSE chain (mid)"
       }
      ],
      "structures": [
@@ -192,7 +194,7 @@
          "right": "CE",
          "strike": 25900.0,
          "price": 81.97,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 81.65,
          "ask": 82.3,
          "fill_est": 21.41
@@ -202,7 +204,7 @@
          "right": "CE",
          "strike": 26000.0,
          "price": 43.42,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 43.35,
          "ask": 43.5,
          "fill_est": 0.0
@@ -237,7 +239,7 @@
          "right": "PE",
          "strike": 25900.0,
          "price": 94.6,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 94.15,
          "ask": 95.05,
          "fill_est": 0.0
@@ -247,7 +249,7 @@
          "right": "PE",
          "strike": 25800.0,
          "price": 51.5,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 51.2,
          "ask": 51.8,
          "fill_est": 0.0
@@ -282,7 +284,7 @@
          "right": "CE",
          "strike": 25900.0,
          "price": 81.97,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 81.65,
          "ask": 82.3,
          "fill_est": 21.41
@@ -292,7 +294,7 @@
          "right": "PE",
          "strike": 25900.0,
          "price": 94.6,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 94.15,
          "ask": 95.05,
          "fill_est": 0.0
@@ -330,7 +332,7 @@
          "right": "PE",
          "strike": 25600.0,
          "price": 13.62,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 13.5,
          "ask": 13.75,
          "fill_est": 0.0
@@ -340,7 +342,7 @@
          "right": "PE",
          "strike": 25700.0,
          "price": 26.68,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 26.55,
          "ask": 26.8,
          "fill_est": 0.0
@@ -379,7 +381,7 @@
          "right": "CE",
          "strike": 26200.0,
          "price": 8.77,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 8.6,
          "ask": 8.95,
          "fill_est": 0.0
@@ -389,7 +391,7 @@
          "right": "CE",
          "strike": 26100.0,
          "price": 20.35,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 20.15,
          "ask": 20.55,
          "fill_est": 0.0
@@ -428,7 +430,7 @@
          "right": "PE",
          "strike": 25600.0,
          "price": 13.62,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 13.5,
          "ask": 13.75,
          "fill_est": 0.0
@@ -438,7 +440,7 @@
          "right": "CE",
          "strike": 26200.0,
          "price": 8.77,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 8.6,
          "ask": 8.95,
          "fill_est": 0.0
@@ -448,7 +450,7 @@
          "right": "PE",
          "strike": 25700.0,
          "price": 26.68,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 26.55,
          "ask": 26.8,
          "fill_est": 0.0
@@ -458,7 +460,7 @@
          "right": "CE",
          "strike": 26100.0,
          "price": 20.35,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 20.15,
          "ask": 20.55,
          "fill_est": 0.0
@@ -493,7 +495,7 @@
      "expiry": "2026-12-29",
      "days": 22,
      "atm": 25900.0,
-     "atm_iv_pct": 13.75,
+     "atm_iv_pct": 13.73,
      "expected_move": 703.58,
      "fill_day": "2026-12-08",
      "rows": [
@@ -502,8 +504,8 @@
        "strike": 25800.0,
        "CE": {
         "price": 463.25,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 13.48,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 13.41,
         "bid": 462.5,
         "ask": 464.0,
         "listed": true,
@@ -514,8 +516,8 @@
        },
        "PE": {
         "price": 260.08,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 14.25,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 14.35,
         "bid": 259.3,
         "ask": 260.85,
         "listed": true,
@@ -524,15 +526,15 @@
         "fill_est_buy": 256.46,
         "fill_est_sell": 251.38
        },
-       "source": "real Zerodha chain (mid)"
+       "source": "real NSE chain (mid)"
       },
       {
        "offset": -1,
        "strike": 25850.0,
        "CE": {
         "price": 431.23,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 13.36,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 13.35,
         "bid": 428.45,
         "ask": 434.0,
         "listed": true,
@@ -543,8 +545,8 @@
        },
        "PE": {
         "price": 281.2,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 14.26,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 14.32,
         "bid": 280.15,
         "ask": 282.25,
         "listed": true,
@@ -553,15 +555,15 @@
         "fill_est_buy": 277.78,
         "fill_est_sell": 272.28
        },
-       "source": "real Zerodha chain (mid)"
+       "source": "real NSE chain (mid)"
       },
       {
        "offset": 0,
        "strike": 25900.0,
        "CE": {
         "price": 402.93,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 13.35,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 13.25,
         "bid": 401.85,
         "ask": 404.0,
         "listed": true,
@@ -572,8 +574,8 @@
        },
        "PE": {
         "price": 300.65,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 14.16,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 14.28,
         "bid": 299.65,
         "ask": 301.65,
         "listed": true,
@@ -582,15 +584,15 @@
         "fill_est_buy": 297.51,
         "fill_est_sell": 291.62
        },
-       "source": "real Zerodha chain (mid)"
+       "source": "real NSE chain (mid)"
       },
       {
        "offset": 1,
        "strike": 25950.0,
        "CE": {
         "price": 375.55,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 13.33,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 13.25,
         "bid": 374.25,
         "ask": 376.85,
         "listed": true,
@@ -601,8 +603,8 @@
        },
        "PE": {
         "price": 323.45,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 14.15,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 14.25,
         "bid": 322.55,
         "ask": 324.35,
         "listed": true,
@@ -611,15 +613,15 @@
         "fill_est_buy": 320.59,
         "fill_est_sell": 314.25
        },
-       "source": "real Zerodha chain (mid)"
+       "source": "real NSE chain (mid)"
       },
       {
        "offset": 2,
        "strike": 26000.0,
        "CE": {
         "price": 347.6,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 13.24,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 13.09,
         "bid": 346.5,
         "ask": 348.7,
         "listed": true,
@@ -630,8 +632,8 @@
        },
        "PE": {
         "price": 343.93,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 14.0,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 14.13,
         "bid": 343.3,
         "ask": 344.55,
         "listed": true,
@@ -640,7 +642,7 @@
         "fill_est_buy": 341.44,
         "fill_est_sell": 334.68
        },
-       "source": "real Zerodha chain (mid)"
+       "source": "real NSE chain (mid)"
       }
      ],
      "structures": [
@@ -654,7 +656,7 @@
          "right": "CE",
          "strike": 25900.0,
          "price": 402.93,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 401.85,
          "ask": 404.0,
          "fill_est": 396.63
@@ -664,7 +666,7 @@
          "right": "CE",
          "strike": 26000.0,
          "price": 347.6,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 346.5,
          "ask": 348.7,
          "fill_est": 334.18
@@ -698,8 +700,7 @@
        "slots": "PASS",
        "max_lots": 1,
        "verdict": "PASS",
-       "why": "",
-       "zerodha_margin": 37386.31
+       "why": ""
       },
       {
        "name": "Bear put spread",
@@ -711,7 +712,7 @@
          "right": "PE",
          "strike": 25900.0,
          "price": 300.65,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 299.65,
          "ask": 301.65,
          "fill_est": 297.51
@@ -721,7 +722,7 @@
          "right": "PE",
          "strike": 25800.0,
          "price": 260.08,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 259.3,
          "ask": 260.85,
          "fill_est": 251.38
@@ -755,8 +756,7 @@
        "slots": "PASS",
        "max_lots": 2,
        "verdict": "PASS",
-       "why": "",
-       "zerodha_margin": 36375.56
+       "why": ""
       },
       {
        "name": "Long straddle",
@@ -768,7 +768,7 @@
          "right": "CE",
          "strike": 25900.0,
          "price": 402.93,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 401.85,
          "ask": 404.0,
          "fill_est": 396.63
@@ -778,7 +778,7 @@
          "right": "PE",
          "strike": 25900.0,
          "price": 300.65,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 299.65,
          "ask": 301.65,
          "fill_est": 297.51
@@ -813,8 +813,7 @@
        "slots": "PASS",
        "max_lots": 1,
        "verdict": "PASS",
-       "why": "",
-       "zerodha_margin": 45805.5
+       "why": ""
       },
       {
        "name": "Bull put spread",
@@ -828,7 +827,7 @@
          "right": "PE",
          "strike": 25100.0,
          "price": 83.82,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 82.05,
          "ask": 85.6,
          "fill_est": 79.97
@@ -838,7 +837,7 @@
          "right": "PE",
          "strike": 25200.0,
          "price": 99.92,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 98.85,
          "ask": 101.0,
          "fill_est": 93.96
@@ -872,8 +871,7 @@
        "slots": "PASS",
        "max_lots": 7,
        "verdict": "PASS",
-       "why": "",
-       "zerodha_margin": 38807.31
+       "why": ""
       },
       {
        "name": "Bear call spread",
@@ -887,7 +885,7 @@
          "right": "CE",
          "strike": 26700.0,
          "price": 97.05,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 96.3,
          "ask": 97.8,
          "fill_est": 91.61
@@ -897,7 +895,7 @@
          "right": "CE",
          "strike": 26600.0,
          "price": 119.62,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 118.9,
          "ask": 120.35,
          "fill_est": 111.45
@@ -931,8 +929,7 @@
        "slots": "PASS",
        "max_lots": 7,
        "verdict": "PASS",
-       "why": "",
-       "zerodha_margin": 38264.31
+       "why": ""
       },
       {
        "name": "Iron condor",
@@ -946,7 +943,7 @@
          "right": "PE",
          "strike": 25100.0,
          "price": 83.82,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 82.05,
          "ask": 85.6,
          "fill_est": 79.97
@@ -956,7 +953,7 @@
          "right": "CE",
          "strike": 26700.0,
          "price": 97.05,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 96.3,
          "ask": 97.8,
          "fill_est": 91.61
@@ -966,7 +963,7 @@
          "right": "PE",
          "strike": 25200.0,
          "price": 99.92,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 98.85,
          "ask": 101.0,
          "fill_est": 93.96
@@ -976,7 +973,7 @@
          "right": "CE",
          "strike": 26600.0,
          "price": 119.62,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 118.9,
          "ask": 120.35,
          "fill_est": 111.45
@@ -1011,8 +1008,7 @@
        "slots": "PASS",
        "max_lots": 6,
        "verdict": "PASS",
-       "why": "",
-       "zerodha_margin": 70957.62
+       "why": ""
       }
      ]
     },
@@ -1021,7 +1017,7 @@
      "expiry": "2027-01-25",
      "days": 49,
      "atm": 25900.0,
-     "atm_iv_pct": 14.17,
+     "atm_iv_pct": 14.11,
      "expected_move": 1090.25,
      "fill_day": "2026-12-08",
      "rows": [
@@ -1030,8 +1026,8 @@
        "strike": 25800.0,
        "CE": {
         "price": 736.62,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 14.53,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 14.35,
         "bid": 735.5,
         "ask": 737.75,
         "listed": true,
@@ -1042,8 +1038,8 @@
        },
        "PE": {
         "price": 374.95,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 14.08,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 14.19,
         "bid": 373.9,
         "ask": 376.0,
         "listed": true,
@@ -1052,15 +1048,15 @@
         "fill_est_buy": 375.27,
         "fill_est_sell": 367.84
        },
-       "source": "real Zerodha chain (mid)"
+       "source": "real NSE chain (mid)"
       },
       {
        "offset": -1,
        "strike": 25850.0,
        "CE": {
         "price": 700.7,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 14.33,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 14.12,
         "bid": 691.55,
         "ask": 709.85,
         "listed": true,
@@ -1071,8 +1067,8 @@
        },
        "PE": {
         "price": 395.4,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 14.08,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 14.24,
         "bid": 393.65,
         "ask": 397.15,
         "listed": true,
@@ -1081,15 +1077,15 @@
         "fill_est_buy": 395.94,
         "fill_est_sell": 388.1
        },
-       "source": "real Zerodha chain (mid)"
+       "source": "real NSE chain (mid)"
       },
       {
        "offset": 0,
        "strike": 25900.0,
        "CE": {
         "price": 675.7,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 14.42,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 14.15,
         "bid": 673.0,
         "ask": 678.4,
         "listed": true,
@@ -1100,8 +1096,8 @@
        },
        "PE": {
         "price": 414.55,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 14.02,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 14.15,
         "bid": 413.35,
         "ask": 415.75,
         "listed": true,
@@ -1110,15 +1106,15 @@
         "fill_est_buy": 415.33,
         "fill_est_sell": 407.11
        },
-       "source": "real Zerodha chain (mid)"
+       "source": "real NSE chain (mid)"
       },
       {
        "offset": 1,
        "strike": 25950.0,
        "CE": {
         "price": 642.08,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 14.26,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 13.94,
         "bid": 633.5,
         "ask": 650.65,
         "listed": true,
@@ -1129,8 +1125,8 @@
        },
        "PE": {
         "price": 434.0,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 13.95,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 14.04,
         "bid": 431.95,
         "ask": 436.05,
         "listed": true,
@@ -1139,15 +1135,15 @@
         "fill_est_buy": 435.03,
         "fill_est_sell": 426.42
        },
-       "source": "real Zerodha chain (mid)"
+       "source": "real NSE chain (mid)"
       },
       {
        "offset": 2,
        "strike": 26000.0,
        "CE": {
         "price": 617.5,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 14.31,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 14.12,
         "bid": 617.0,
         "ask": 618.0,
         "listed": true,
@@ -1158,8 +1154,8 @@
        },
        "PE": {
         "price": 455.65,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 13.92,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 14.04,
         "bid": 454.25,
         "ask": 457.05,
         "listed": true,
@@ -1168,7 +1164,7 @@
         "fill_est_buy": 456.95,
         "fill_est_sell": 447.91
        },
-       "source": "real Zerodha chain (mid)"
+       "source": "real NSE chain (mid)"
       }
      ],
      "structures": [
@@ -1182,7 +1178,7 @@
          "right": "CE",
          "strike": 25900.0,
          "price": 675.7,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 673.0,
          "ask": 678.4,
          "fill_est": 674.32
@@ -1192,7 +1188,7 @@
          "right": "CE",
          "strike": 26000.0,
          "price": 617.5,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 617.0,
          "ask": 618.0,
          "fill_est": 603.45
@@ -1226,8 +1222,7 @@
        "slots": "PASS",
        "max_lots": 1,
        "verdict": "PASS",
-       "why": "",
-       "zerodha_margin": 37337.56
+       "why": ""
       },
       {
        "name": "Bear put spread",
@@ -1239,7 +1234,7 @@
          "right": "PE",
          "strike": 25900.0,
          "price": 414.55,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 413.35,
          "ask": 415.75,
          "fill_est": 415.33
@@ -1249,7 +1244,7 @@
          "right": "PE",
          "strike": 25800.0,
          "price": 374.95,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 373.9,
          "ask": 376.0,
          "fill_est": 367.84
@@ -1283,8 +1278,7 @@
        "slots": "PASS",
        "max_lots": 1,
        "verdict": "PASS",
-       "why": "",
-       "zerodha_margin": 36287.81
+       "why": ""
       },
       {
        "name": "Long straddle",
@@ -1296,7 +1290,7 @@
          "right": "CE",
          "strike": 25900.0,
          "price": 675.7,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 673.0,
          "ask": 678.4,
          "fill_est": 674.32
@@ -1306,7 +1300,7 @@
          "right": "PE",
          "strike": 25900.0,
          "price": 414.55,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 413.35,
          "ask": 415.75,
          "fill_est": 415.33
@@ -1341,8 +1335,7 @@
        "slots": "PASS",
        "max_lots": 1,
        "verdict": "PASS",
-       "why": "",
-       "zerodha_margin": 70638.75
+       "why": ""
       },
       {
        "name": "Bull put spread",
@@ -1356,7 +1349,7 @@
          "right": "PE",
          "strike": 24700.0,
          "price": 116.75,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 115.45,
          "ask": 118.05,
          "fill_est": 115.11
@@ -1366,7 +1359,7 @@
          "right": "PE",
          "strike": 24800.0,
          "price": 134.0,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 128.05,
          "ask": 139.95,
          "fill_est": 129.73
@@ -1400,8 +1393,7 @@
        "slots": "PASS",
        "max_lots": 6,
        "verdict": "PASS",
-       "why": "",
-       "zerodha_margin": 37950.81
+       "why": ""
       },
       {
        "name": "Bear call spread",
@@ -1415,7 +1407,7 @@
          "right": "CE",
          "strike": 27100.0,
          "price": 180.28,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 170.55,
          "ask": 190.0,
          "fill_est": 176.84
@@ -1425,7 +1417,7 @@
          "right": "CE",
          "strike": 27000.0,
          "price": 195.35,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 195.2,
          "ask": 195.5,
          "fill_est": 188.09
@@ -1461,8 +1453,7 @@
        "slots": "PASS",
        "max_lots": 4,
        "verdict": "PASS",
-       "why": "",
-       "zerodha_margin": 37280.31
+       "why": ""
       },
       {
        "name": "Iron condor",
@@ -1476,7 +1467,7 @@
          "right": "PE",
          "strike": 24700.0,
          "price": 116.75,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 115.45,
          "ask": 118.05,
          "fill_est": 115.11
@@ -1486,7 +1477,7 @@
          "right": "CE",
          "strike": 27100.0,
          "price": 180.28,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 170.55,
          "ask": 190.0,
          "fill_est": 176.84
@@ -1496,7 +1487,7 @@
          "right": "PE",
          "strike": 24800.0,
          "price": 134.0,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 128.05,
          "ask": 139.95,
          "fill_est": 129.73
@@ -1506,7 +1497,7 @@
          "right": "CE",
          "strike": 27000.0,
          "price": 195.35,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 195.2,
          "ask": 195.5,
          "fill_est": 188.09
@@ -1543,8 +1534,7 @@
        "slots": "PASS",
        "max_lots": 4,
        "verdict": "PASS",
-       "why": "",
-       "zerodha_margin": 70087.12
+       "why": ""
       }
      ]
     }
@@ -1561,9 +1551,9 @@
    "spot": 64265.6,
    "spot_date": "2026-12-07",
    "chain": {
-    "timestamp": "07-Dec-2026 16:51:15",
+    "timestamp": "07-Dec-2026 15:45:00",
     "underlying": 64265.6,
-    "source": "zerodha"
+    "source": "NSE option-chain-v3"
    },
    "warnings": [],
    "expiries": [
@@ -1572,7 +1562,7 @@
      "expiry": "2026-12-29",
      "days": 22,
      "atm": 64300.0,
-     "atm_iv_pct": 16.68,
+     "atm_iv_pct": 16.67,
      "expected_move": 2104.64,
      "fill_day": "2026-12-08",
      "rows": [
@@ -1581,8 +1571,8 @@
        "strike": 64100.0,
        "CE": {
         "price": 1241.45,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 16.26,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 16.22,
         "bid": 1235.2,
         "ask": 1247.7,
         "listed": true,
@@ -1593,8 +1583,8 @@
        },
        "PE": {
         "price": 886.05,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 17.24,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 17.31,
         "bid": 882.1,
         "ask": 890.0,
         "listed": true,
@@ -1603,15 +1593,15 @@
         "fill_est_buy": 875.23,
         "fill_est_sell": 857.9
        },
-       "source": "real Zerodha chain (mid)"
+       "source": "real NSE chain (mid)"
       },
       {
        "offset": -1,
        "strike": 64200.0,
        "CE": {
         "price": 1180.72,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 16.16,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 16.07,
         "bid": 1178.55,
         "ask": 1182.9,
         "listed": true,
@@ -1622,8 +1612,8 @@
        },
        "PE": {
         "price": 925.58,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 17.15,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 17.11,
         "bid": 919.0,
         "ask": 932.15,
         "listed": true,
@@ -1632,15 +1622,15 @@
         "fill_est_buy": 915.32,
         "fill_est_sell": 897.2
        },
-       "source": "real Zerodha chain (mid)"
+       "source": "real NSE chain (mid)"
       },
       {
        "offset": 0,
        "strike": 64300.0,
        "CE": {
         "price": 1128.62,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 16.18,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 16.15,
         "bid": 1121.25,
         "ask": 1136.0,
         "listed": true,
@@ -1651,8 +1641,8 @@
        },
        "PE": {
         "price": 976.02,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 17.21,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 17.26,
         "bid": 971.05,
         "ask": 981.0,
         "listed": true,
@@ -1661,15 +1651,15 @@
         "fill_est_buy": 966.25,
         "fill_est_sell": 947.12
        },
-       "source": "real Zerodha chain (mid)"
+       "source": "real NSE chain (mid)"
       },
       {
        "offset": 1,
        "strike": 64400.0,
        "CE": {
         "price": 1075.4,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 16.15,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 16.11,
         "bid": 1070.8,
         "ask": 1080.0,
         "listed": true,
@@ -1680,8 +1670,8 @@
        },
        "PE": {
         "price": 1024.0,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 17.2,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 17.35,
         "bid": 1019.0,
         "ask": 1029.0,
         "listed": true,
@@ -1690,15 +1680,15 @@
         "fill_est_buy": 1014.82,
         "fill_est_sell": 994.72
        },
-       "source": "real Zerodha chain (mid)"
+       "source": "real NSE chain (mid)"
       },
       {
        "offset": 2,
        "strike": 64500.0,
        "CE": {
         "price": 1026.57,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 16.17,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 16.06,
         "bid": 1024.8,
         "ask": 1028.35,
         "listed": true,
@@ -1709,8 +1699,8 @@
        },
        "PE": {
         "price": 1067.75,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 17.11,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 17.26,
         "bid": 1065.05,
         "ask": 1070.45,
         "listed": true,
@@ -1719,7 +1709,7 @@
         "fill_est_buy": 1059.28,
         "fill_est_sell": 1038.31
        },
-       "source": "real Zerodha chain (mid)"
+       "source": "real NSE chain (mid)"
       }
      ],
      "structures": [
@@ -1733,7 +1723,7 @@
          "right": "CE",
          "strike": 64300.0,
          "price": 1128.62,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 1121.25,
          "ask": 1136.0,
          "fill_est": 1110.33
@@ -1743,7 +1733,7 @@
          "right": "CE",
          "strike": 64500.0,
          "price": 1026.57,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 1024.8,
          "ask": 1028.35,
          "fill_est": 987.55
@@ -1777,8 +1767,7 @@
        "slots": "PASS",
        "max_lots": 1,
        "verdict": "PASS",
-       "why": "",
-       "zerodha_margin": 41802.36
+       "why": ""
       },
       {
        "name": "Bear put spread",
@@ -1790,7 +1779,7 @@
          "right": "PE",
          "strike": 64300.0,
          "price": 976.02,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 971.05,
          "ask": 981.0,
          "fill_est": 966.25
@@ -1800,7 +1789,7 @@
          "right": "PE",
          "strike": 64100.0,
          "price": 886.05,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 882.1,
          "ask": 890.0,
          "fill_est": 857.9
@@ -1834,8 +1823,7 @@
        "slots": "PASS",
        "max_lots": 1,
        "verdict": "PASS",
-       "why": "",
-       "zerodha_margin": 41221.86
+       "why": ""
       },
       {
        "name": "Long straddle",
@@ -1847,7 +1835,7 @@
          "right": "CE",
          "strike": 64300.0,
          "price": 1128.62,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 1121.25,
          "ask": 1136.0,
          "fill_est": 1110.33
@@ -1857,7 +1845,7 @@
          "right": "PE",
          "strike": 64300.0,
          "price": 976.02,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 971.05,
          "ask": 981.0,
          "fill_est": 966.25
@@ -1892,8 +1880,7 @@
        "slots": "PASS",
        "max_lots": 1,
        "verdict": "PASS",
-       "why": "",
-       "zerodha_margin": 63217.5
+       "why": ""
       },
       {
        "name": "Bull put spread",
@@ -1907,7 +1894,7 @@
          "right": "PE",
          "strike": 62000.0,
          "price": 304.32,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 302.5,
          "ask": 306.15,
          "fill_est": 291.44
@@ -1917,7 +1904,7 @@
          "right": "PE",
          "strike": 62200.0,
          "price": 337.57,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 335.65,
          "ask": 339.5,
          "fill_est": 317.96
@@ -1951,8 +1938,7 @@
        "slots": "PASS",
        "max_lots": 5,
        "verdict": "PASS",
-       "why": "",
-       "zerodha_margin": 42805.36
+       "why": ""
       },
       {
        "name": "Bear call spread",
@@ -1966,7 +1952,7 @@
          "right": "CE",
          "strike": 66600.0,
          "price": 304.85,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 303.7,
          "ask": 306.0,
          "fill_est": 288.49
@@ -1976,7 +1962,7 @@
          "right": "CE",
          "strike": 66400.0,
          "price": 346.05,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 344.55,
          "ask": 347.55,
          "fill_est": 322.36
@@ -2010,8 +1996,7 @@
        "slots": "PASS",
        "max_lots": 5,
        "verdict": "PASS",
-       "why": "",
-       "zerodha_margin": 42654.86
+       "why": ""
       },
       {
        "name": "Iron condor",
@@ -2025,7 +2010,7 @@
          "right": "PE",
          "strike": 62000.0,
          "price": 304.32,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 302.5,
          "ask": 306.15,
          "fill_est": 291.44
@@ -2035,7 +2020,7 @@
          "right": "CE",
          "strike": 66600.0,
          "price": 304.85,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 303.7,
          "ask": 306.0,
          "fill_est": 288.49
@@ -2045,7 +2030,7 @@
          "right": "PE",
          "strike": 62200.0,
          "price": 337.57,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 335.65,
          "ask": 339.5,
          "fill_est": 317.96
@@ -2055,7 +2040,7 @@
          "right": "CE",
          "strike": 66400.0,
          "price": 346.05,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 344.55,
          "ask": 347.55,
          "fill_est": 322.36
@@ -2090,8 +2075,7 @@
        "slots": "PASS",
        "max_lots": 5,
        "verdict": "PASS",
-       "why": "",
-       "zerodha_margin": 80275.22
+       "why": ""
       }
      ]
     },
@@ -2100,7 +2084,7 @@
      "expiry": "2027-01-25",
      "days": 49,
      "atm": 64300.0,
-     "atm_iv_pct": 16.89,
+     "atm_iv_pct": 16.41,
      "expected_move": 3151.66,
      "fill_day": "2026-12-08",
      "rows": [
@@ -2109,8 +2093,8 @@
        "strike": 64100.0,
        "CE": {
         "price": 1922.2,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 16.42,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 16.41,
         "bid": 1874.7,
         "ask": 1969.7,
         "listed": true,
@@ -2120,26 +2104,26 @@
         "fill_est_sell": 1881.38
        },
        "PE": {
-        "price": 1242.43,
+        "price": 1248.86,
         "src": "model (BS on NSE chain IV)",
-        "iv_pct": 16.89,
+        "iv_pct": 16.96,
         "bid": 1150.05,
         "ask": 0.0,
         "listed": true,
-        "per_lot": 37272.9,
-        "pct": 7.46,
-        "fill_est_buy": 1243.81,
-        "fill_est_sell": 1219.18
+        "per_lot": 37465.8,
+        "pct": 7.5,
+        "fill_est_buy": 1250.24,
+        "fill_est_sell": 1225.48
        },
-       "source": "CE: real Zerodha chain (mid); PE: model (BS on NSE chain IV)"
+       "source": "CE: real NSE chain (mid); PE: model (BS on NSE chain IV)"
       },
       {
        "offset": -1,
        "strike": 64200.0,
        "CE": {
         "price": 1894.53,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 16.72,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 16.56,
         "bid": 1870.3,
         "ask": 1918.75,
         "listed": true,
@@ -2150,8 +2134,8 @@
        },
        "PE": {
         "price": 1337.53,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 17.44,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 16.98,
         "bid": 1235.05,
         "ask": 1440.0,
         "listed": true,
@@ -2160,15 +2144,15 @@
         "fill_est_buy": 1339.39,
         "fill_est_sell": 1312.87
        },
-       "source": "real Zerodha chain (mid)"
+       "source": "real NSE chain (mid)"
       },
       {
        "offset": 0,
        "strike": 64300.0,
        "CE": {
         "price": 1836.58,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 16.68,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 15.29,
         "bid": 1813.2,
         "ask": 1859.95,
         "listed": true,
@@ -2179,8 +2163,8 @@
        },
        "PE": {
         "price": 1315.08,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 16.71,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 16.95,
         "bid": 1230.15,
         "ask": 1400.0,
         "listed": true,
@@ -2189,15 +2173,15 @@
         "fill_est_buy": 1317.45,
         "fill_est_sell": 1291.36
        },
-       "source": "real Zerodha chain (mid)"
+       "source": "real NSE chain (mid)"
       },
       {
        "offset": 1,
        "strike": 64400.0,
        "CE": {
         "price": 1770.83,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 16.55,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 16.41,
         "bid": 1746.65,
         "ask": 1795.0,
         "listed": true,
@@ -2208,8 +2192,8 @@
        },
        "PE": {
         "price": 1497.53,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 18.18,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 16.7,
         "bid": 1345.05,
         "ask": 1650.0,
         "listed": true,
@@ -2218,15 +2202,15 @@
         "fill_est_buy": 1500.41,
         "fill_est_sell": 1470.7
        },
-       "source": "real Zerodha chain (mid)"
+       "source": "real NSE chain (mid)"
       },
       {
        "offset": 2,
        "strike": 64500.0,
        "CE": {
         "price": 1715.88,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 16.52,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 16.38,
         "bid": 1696.75,
         "ask": 1735.0,
         "listed": true,
@@ -2237,8 +2221,8 @@
        },
        "PE": {
         "price": 1402.08,
-        "src": "real Zerodha chain (mid)",
-        "iv_pct": 16.65,
+        "src": "real NSE chain (mid)",
+        "iv_pct": 17.01,
         "bid": 1400.0,
         "ask": 1404.15,
         "listed": true,
@@ -2247,7 +2231,7 @@
         "fill_est_buy": 1405.51,
         "fill_est_sell": 1377.68
        },
-       "source": "real Zerodha chain (mid)"
+       "source": "real NSE chain (mid)"
       }
      ],
      "structures": [
@@ -2261,7 +2245,7 @@
          "right": "CE",
          "strike": 64300.0,
          "price": 1836.58,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 1813.2,
          "ask": 1859.95,
          "fill_est": 1832.73
@@ -2271,7 +2255,7 @@
          "right": "CE",
          "strike": 64500.0,
          "price": 1715.88,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 1696.75,
          "ask": 1735.0,
          "fill_est": 1677.19
@@ -2317,7 +2301,7 @@
          "right": "PE",
          "strike": 64300.0,
          "price": 1315.08,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 1230.15,
          "ask": 1400.0,
          "fill_est": 1317.45
@@ -2326,35 +2310,35 @@
          "side": "SELL",
          "right": "PE",
          "strike": 64100.0,
-         "price": 1242.43,
+         "price": 1248.86,
          "src": "model (BS on NSE chain IV)",
          "bid": 1150.05,
          "ask": 0.0,
-         "fill_est": 1219.18
+         "fill_est": 1225.48
         }
        ],
        "units": 30,
-       "net_debit": 72.65,
-       "net_debit_lot": 2179.5,
-       "entry_charges": 136.55,
-       "max_loss": 2316.05,
-       "max_gain": 3683.95,
+       "net_debit": 66.22,
+       "net_debit_lot": 1986.6,
+       "entry_charges": 136.92,
+       "max_loss": 2123.52,
+       "max_gain": 3876.48,
        "breakevens": [
-        64227.35
+        64233.78
        ],
-       "max_loss_pct": 0.46,
+       "max_loss_pct": 0.43,
        "event_size": "fits",
        "quotes": [
         "wide quotes: BUY PE 64,300 bid/ask 1,230.15/1,400.00 (13% of mid)",
         "wide quotes: SELL PE 64,100 one-sided (bid 1,150.05 / ask 0.00), model price"
        ],
-       "fill_est_debit": 98.27,
-       "fill_est_lot": 2948.1,
+       "fill_est_debit": 91.97,
+       "fill_est_lot": 2759.1,
        "long_leg_max": 39452.4,
        "long_leg_pct": 7.9,
        "margin": 38559.36,
-       "cash_change": -40875.41,
-       "cash_need": 40875.41,
+       "cash_change": -40682.88,
+       "cash_need": 40682.88,
        "slots_needed": 2,
        "order_risk": 39452.4,
        "order_risk_what": "premium (BUY PE 64,300)",
@@ -2364,8 +2348,7 @@
        "slots": "PASS",
        "max_lots": 1,
        "verdict": "PASS",
-       "why": "",
-       "zerodha_margin": 41199.86
+       "why": ""
       },
       {
        "name": "Long straddle",
@@ -2377,7 +2360,7 @@
          "right": "CE",
          "strike": 64300.0,
          "price": 1836.58,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 1813.2,
          "ask": 1859.95,
          "fill_est": 1832.73
@@ -2387,7 +2370,7 @@
          "right": "PE",
          "strike": 64300.0,
          "price": 1315.08,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 1230.15,
          "ask": 1400.0,
          "fill_est": 1317.45
@@ -2438,7 +2421,7 @@
          "right": "PE",
          "strike": 60900.0,
          "price": 397.18,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 394.75,
          "ask": 399.6,
          "fill_est": 391.97
@@ -2448,7 +2431,7 @@
          "right": "PE",
          "strike": 61100.0,
          "price": 429.75,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 427.55,
          "ask": 431.95,
          "fill_est": 416.17
@@ -2482,8 +2465,7 @@
        "slots": "PASS",
        "max_lots": 4,
        "verdict": "PASS",
-       "why": "",
-       "zerodha_margin": 43912.66
+       "why": ""
       },
       {
        "name": "Bear call spread",
@@ -2497,7 +2479,7 @@
          "right": "CE",
          "strike": 67700.0,
          "price": 523.03,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 518.85,
          "ask": 527.2,
          "fill_est": 513.4
@@ -2507,7 +2489,7 @@
          "right": "CE",
          "strike": 67500.0,
          "price": 572.45,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 570.0,
          "ask": 574.9,
          "fill_est": 551.5
@@ -2541,8 +2523,7 @@
        "slots": "PASS",
        "max_lots": 3,
        "verdict": "PASS",
-       "why": "",
-       "zerodha_margin": 41152.36
+       "why": ""
       },
       {
        "name": "Iron condor",
@@ -2556,7 +2537,7 @@
          "right": "PE",
          "strike": 60900.0,
          "price": 397.18,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 394.75,
          "ask": 399.6,
          "fill_est": 391.97
@@ -2566,7 +2547,7 @@
          "right": "CE",
          "strike": 67700.0,
          "price": 523.03,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 518.85,
          "ask": 527.2,
          "fill_est": 513.4
@@ -2576,7 +2557,7 @@
          "right": "PE",
          "strike": 61100.0,
          "price": 429.75,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 427.55,
          "ask": 431.95,
          "fill_est": 416.17
@@ -2586,7 +2567,7 @@
          "right": "CE",
          "strike": 67500.0,
          "price": 572.45,
-         "src": "real Zerodha chain (mid)",
+         "src": "real NSE chain (mid)",
          "bid": 570.0,
          "ask": 574.9,
          "fill_est": 551.5
@@ -2621,18 +2602,17 @@
        "slots": "PASS",
        "max_lots": 3,
        "verdict": "PASS",
-       "why": "",
-       "zerodha_margin": 80838.02
+       "why": ""
       }
      ]
     }
    ]
   }
  ],
- "india_vix": 15.0600004196167,
+ "india_vix": 14.960000038146973,
  "sources": [
-  "CE: real Zerodha chain (mid); PE: model (BS on NSE chain IV)",
-  "real Zerodha chain (mid)"
+  "CE: real NSE chain (mid); PE: model (BS on NSE chain IV)",
+  "real NSE chain (mid)"
  ],
  "calendar": [
   {
@@ -2686,6 +2666,5 @@
     }
    ]
   }
- ],
- "zerodha_margin": true
+ ]
 }
