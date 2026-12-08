@@ -1,7 +1,7 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-12-08 09:52 IST. High score = 6+. Feeds OK: NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news. Failed: NSE announcements (ParseError: no element found: line 1, column 124704); Business Standard (HTTPError: HTTP Error 403: Forbidden).
-Quotes: 54 symbols checked, 4 moving.
+Generated 2026-12-08 11:53 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via Google News RSS), CNBC top news. Failed: Business Standard (HTTPError: HTTP Error 403: Forbidden).
+Quotes: 54 symbols checked, 3 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
 
@@ -15,7 +15,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 9
 - Alert id: 561734b38dd6
-- Second-order candidates: 
+- Second-order candidates: Winner: none clear - block-deal round-up; SBI Life is a buyer of a small stake for its investment book, not an operating event for SBILIFE or SBIN. / Losers: none clear - a PE exit and a fund trim; TTK Prestige (TTKPRESTIG) faces supply overhang from the 3.3% sale, but that is a flow effect, not a mechanism. / Catalyst: surprise - unscheduled block-deal disclosure - one clause: no dated follow-on event. / Thesis fit: none (matched symbols SBILIFE/SBIN are incidental; headline is about Corona Remedies and TTK Prestige)
 
 ## 2. [7 HIGH] Larsen & Toubro Ltd: Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)
 
@@ -27,7 +27,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 7
 - Alert id: 66fce81348e9
-- Second-order candidates: 
+- Second-order candidates: Winner: L&T (LT) - new order adds to backlog; size and category not verified (filing PDF not readable from the sandbox). / Losers: none clear - no named competitor displaced in the headline. / Catalyst: surprise - unscheduled order intimation - one clause: L&T announces orders routinely, usually priced in. / Thesis fit: none
 
 ## 3. [7 HIGH] ONGC, Coal India among top 10 dividend-yield stocks. Do you own any?
 
@@ -41,19 +41,31 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 9222aa07ddf9
 - Second-order candidates: False match: evergreen yield-ranking slideshow, no new event for ONGC or COALINDIA; yields rise only as prices fall, so it carries no catalyst.
 
-## 4. [7 HIGH] Vascon Engineers Limited: Bagging of Order from HDFC Bank Limited amounting to Rs.159.00 Crore
+## 4. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO as on December 07, 2026 is Rs. 39.6694.
 
-- Time: 2026-12-07 11:40 IST
+- Time: 2026-12-08 07:00 IST
 - Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/VASCONEQ_07122026114026_07122026LetterofIntent_HDFC_Sd.pdf
-- Matched symbols: HDFCBANK
-- Keywords: order win
+- Link: 
+- Matched symbols: RELIANCE
+- Keywords: results
 - Thesis match: none
-- Score: 7
-- Alert id: 846385960a6c
-- Second-order candidates: False match: the matched symbol HDFCBANK is the customer, not the beneficiary; Vascon (small-cap contractor) is the winner and HDFC Bank is the client (likely fit-out/construction work), so no HDFC Bank trade angle. / Winner: Vascon Engineers - order is a letter of intent, size is meaningful only against its small order book; execution and margin are the real test. / Losers: none clear - a single private-client contract, no named competitor displaced. / Catalyst: surprise - unscheduled order announcement; value is a one-off, no follow-on event dated. / Thesis fit: none
+- Score: 6
+- Alert id: 793095d04729
+- Second-order candidates: 
 
-## 5. [6 HIGH] Bajaj Finance Ltd: Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome
+## 5. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO as on December 07, 2026 is Rs. 13.7466.
+
+- Time: 2026-12-08 07:00 IST
+- Source: NSE announcements
+- Link: 
+- Matched symbols: RELIANCE
+- Keywords: results
+- Thesis match: none
+- Score: 6
+- Alert id: 88f80445ef94
+- Second-order candidates: 
+
+## 6. [6 HIGH] Bajaj Finance Ltd: Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome
 
 - Time: 2026-12-07 22:07 IST
 - Source: BSE announcements
@@ -63,9 +75,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 42261e7be92d
-- Second-order candidates: 
+- Second-order candidates: Winner: none clear - routine meeting transcript/outcome filing, no new numbers known. / Losers: none clear. / Catalyst: surprise - unscheduled filing - one clause: management commentary only; could shift guidance sentiment, content not verified. / Thesis fit: none
 
-## 6. [6 HIGH] VA Tech Wabag Limited: Approval for acquisition of further 50% equity stake in WABAG Belhasa JV W.L.L, Bahrain, a Joint Venture Company
+## 7. [6 HIGH] VA Tech Wabag Limited: Approval for acquisition of further 50% equity stake in WABAG Belhasa JV W.L.L, Bahrain, a Joint Venture Company
 
 - Time: 2026-12-07 20:05 IST
 - Source: NSE announcements
@@ -75,9 +87,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 0d8032394876
-- Second-order candidates: 
+- Second-order candidates: Winner: VA Tech Wabag (WABAG) - takes full ownership of a Gulf water JV, so it consolidates all of its revenue and margin instead of an equity share; price paid not verified. / Losers: none clear - a private JV partner exits; no listed competitor displaced. / Catalyst: surprise - unscheduled approval - one clause: completion and consideration are the real tests, no dated event known. / Thesis fit: none
 
-## 7. [6 HIGH] Grasim Industries Limited: Acquisition (including agreement to acquire)
+## 8. [6 HIGH] Grasim Industries Limited: Acquisition (including agreement to acquire)
 
 - Time: 2026-12-07 19:13 IST
 - Source: NSE announcements
@@ -87,9 +99,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 7a2d75d95a7d
-- Second-order candidates: 
+- Second-order candidates: Winner: Grasim (GRASIM) - the three alerts together point to a new subsidiary, Aditya Birla Insulators Ltd, and an acquisition into it; likely an expansion into electrical insulators. Target and price not verified. / Losers: none clear - existing listed insulator makers cannot be named with a reason. / Catalyst: surprise - unscheduled corporate action - one clause: no dated follow-on event. / Thesis fit: none
 
-## 8. [6 HIGH] Grasim Industries Limited: Incorporation of Aditya Birla Insulators Limited, as a Wholly Owned Subsidiary of the Company
+## 9. [6 HIGH] Grasim Industries Limited: Incorporation of Aditya Birla Insulators Limited, as a Wholly Owned Subsidiary of the Company
 
 - Time: 2026-12-07 19:05 IST
 - Source: NSE announcements
@@ -99,9 +111,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 2c7b8b3c363a
-- Second-order candidates: 
+- Second-order candidates: False match: duplicate of the Grasim acquisition event noted under [7a2d75d95a7d]; incorporation is a routine formality.
 
-## 9. [6 HIGH] Grasim Industries Ltd: Announcement under Regulation 30 (LODR)-Acquisition
+## 10. [6 HIGH] Grasim Industries Ltd: Announcement under Regulation 30 (LODR)-Acquisition
 
 - Time: 2026-12-07 19:05 IST
 - Source: BSE announcements
@@ -111,9 +123,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: de8b74c1365e
-- Second-order candidates: 
+- Second-order candidates: False match: BSE copy of the same Grasim acquisition filing noted under [7a2d75d95a7d].
 
-## 10. [6 HIGH] Paramatrix Technologies Limited: the completion of the third tranche of acquisition of stake in Metasys Software Private Limited
+## 11. [6 HIGH] Paramatrix Technologies Limited: the completion of the third tranche of acquisition of stake in Metasys Software Private Limited
 
 - Time: 2026-12-07 18:28 IST
 - Source: NSE announcements
@@ -125,7 +137,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: b1b592ce418a
 - Second-order candidates: 
 
-## 11. [6 HIGH] SBI Funds Management Limited: voting results.
+## 12. [6 HIGH] SBI Funds Management Limited: voting results.
 
 - Time: 2026-12-07 17:31 IST
 - Source: NSE announcements
@@ -135,9 +147,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: d2094ee89bc1
-- Second-order candidates: 
+- Second-order candidates: False match: routine postal-ballot outcome of an unlisted SBI subsidiary, no business event for SBIN.
 
-## 12. [6 HIGH] Reliance Industries stock rating: Goldman eyes 32% rally as O2C, Jio earnings growth offset retail weakness
+## 13. [6 HIGH] Reliance Industries stock rating: Goldman eyes 32% rally as O2C, Jio earnings growth offset retail weakness
 
 - Time: 2026-12-07 14:53 IST
 - Source: Moneycontrol
@@ -149,29 +161,17 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: cb9ebe4f8422
 - Second-order candidates: Winner: Reliance - Goldman's view is that O2C and Jio earnings growth outweigh retail weakness; a single broker rating, so a sentiment support rather than new information. / Losers: none clear - a broker target names no displaced competitor; retail weakness is Reliance's own segment. / Catalyst: surprise - analyst rating note, unscheduled - one clause: no dated follow-on event, so not a thesis candidate. / Thesis fit: none
 
-## 13. [6 HIGH] Coal India Limited: The Exchange has sought clarification from Coal India Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.
+## 14. [6 HIGH] Smallcap stock under Rs 50 jumps 17% after securing Rs 159 crore order from HDFC Bank
 
-- Time: 2026-12-07 11:00 IST
-- Source: NSE announcements
-- Link: 
-- Matched symbols: COALINDIA
-- Keywords: results
+- Time: 2026-12-07 13:41 IST
+- Source: Moneycontrol
+- Link: https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRkMySDZzTlhESXdlTmFxT1lpYnM3SXNhSEJ1a2NVWC1rdlV0WEdhc3NjT3YzS2hselNXOVZuYlZkc0lfZk9ocXUyQ0dIazBkdE1mSHJSN0dDRVc1aktpRHUtSk43X1FFOUM2U3lPRjIyV0puYkd5UHI1NERLUU5PNTMzLVNaUUh2VkpTd2JrYm9RWWVRLUJwUjZJRDk2bkFveFJVOWVBVEt1VWhWVEMyZXRqOWtvTzlkVGw2a1ZnbkhIVDlqOFVtOHNIMWtFRGR1X0RtM0hSdHFwQjlkdGd6TkNOcw?oc=5
+- Matched symbols: HDFCBANK
+- Keywords: order win
 - Thesis match: none
 - Score: 6
-- Alert id: 09264d9c299b
-- Second-order candidates: False match: routine exchange query on a quarterly filing (response awaited), no new business event for COALINDIA.
-
-## 14. [6 HIGH] Dr. Reddy's Laboratories Limited: The Exchange has sought clarification from Dr. Reddy's Laboratories Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.
-
-- Time: 2026-12-07 10:34 IST
-- Source: NSE announcements
-- Link: 
-- Matched symbols: DRREDDY
-- Keywords: results
-- Thesis match: none
-- Score: 6
-- Alert id: e0a3db171efd
-- Second-order candidates: False match: routine exchange query on a quarterly filing (response awaited), no new business event for DRREDDY.
+- Alert id: 54a66b8de5ae
+- Second-order candidates: 
 
 ## 15. [5] Stock Market Live Updates: Sensex trades choppy, Nifty above 25,900; BEL, Tech Mahindra fall up to 3%
 
