@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-08T20:19+05:30",
+ "generated_at": "2026-12-08T20:55+05:30",
  "feeds": [
   {
    "id": "nse",
    "name": "NSE announcements",
-   "ok": true,
-   "items": 1468,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden",
    "optional": false,
-   "seconds": 0.3
+   "seconds": 1.7
   },
   {
    "id": "nse_results",
    "name": "NSE results",
-   "ok": true,
-   "items": 3,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden",
    "optional": false,
-   "seconds": 0.5
+   "seconds": 1.7
   },
   {
    "id": "bse",
@@ -28,7 +28,7 @@
    "optional": false,
    "path": "cffi_api",
    "skipped": [],
-   "seconds": 2.5
+   "seconds": 1.9
   },
   {
    "id": "et_markets",
@@ -55,7 +55,7 @@
    "items": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden",
    "optional": false,
-   "seconds": 1.7
+   "seconds": 1.8
   },
   {
    "id": "bl_markets",
@@ -64,21 +64,20 @@
    "items": 60,
    "error": null,
    "optional": false,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "id": "moneycontrol",
    "name": "Moneycontrol",
    "ok": true,
-   "items": 100,
+   "items": 25,
    "error": null,
    "optional": false,
-   "path": "Google News RSS",
+   "path": "curl_cffi HTML listing",
    "skipped": [
-    "curl_cffi RSS: ParseError: not well-formed (invalid token): line 6, column 305",
-    "curl_cffi HTML listing: ValueError: listing page parsed to 0 articles (layout changed?)"
+    "curl_cffi RSS: ValueError: RSS stale (newest item 2024-04-23)"
    ],
-   "seconds": 2.4
+   "seconds": 2.2
   },
   {
    "id": "cnbc",
@@ -87,26 +86,172 @@
    "items": 30,
    "error": null,
    "optional": false,
-   "seconds": 0.2
+   "seconds": 0.3
   }
  ],
  "optional_unavailable": [],
  "quotes_checked": 54,
  "movers": 1,
  "quotes_error": null,
- "new_alerts": 181,
+ "new_alerts": 7,
  "high_score": 6,
- "seconds": 5.5,
+ "seconds": 3.3,
  "theses": [],
  "watchlist_size": 54,
  "alerts": [
+  {
+   "id": "ebdae58e392c",
+   "kind": "news",
+   "time": null,
+   "source": "Moneycontrol",
+   "headline": "Veritas Finance raises Rs 355 crore from 13 anchor investors ahead of Rs 1,184-crore IPO",
+   "summary": "Veritas Finance IPO | The company is set to open its Rs 1,183.57-crore initial public offering for public subscription on December 9 and close on December 11.",
+   "link": "https://www.moneycontrol.com/news/business/ipo/veritas-finance-raises-rs-355-crore-from-13-anchor-investors-ahead-of-rs-1-184-crore-ipo-14099128.html",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "IPO"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-08T20:55+05:30"
+  },
+  {
+   "id": "769c494f3cb7",
+   "kind": "news",
+   "time": null,
+   "source": "Moneycontrol",
+   "headline": "SEBI uncovers ‘spicy’ money trail at Spice Islands: Rs 6.59-crore diversion, circular funding alleged as stock surges over 1,000%",
+   "summary": "Regulator finds company-linked entities funded preferential allottees, while Rs 6.59 crore of issue proceeds was allegedly diverted to management-linked persons; questions business announcements and broker’s role in trading",
+   "link": "https://www.moneycontrol.com/news/business/markets/sebi-uncovers-spicy-money-trail-at-spice-islands-rs-6-59-crore-diversion-circular-funding-alleged-as-stock-surges-over-1-000-14098957.html",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "SEBI"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-08T20:55+05:30"
+  },
+  {
+   "id": "9ffd835dc61a",
+   "kind": "news",
+   "time": null,
+   "source": "Moneycontrol",
+   "headline": "Tata Steel's Rs 16,756 crore open offer for APL Apollo to open on January 15: Key dates, price, other details",
+   "summary": "Tata Steel's Rs 16,756-crore open offer to acquire a 26 percent stake in APL Apollo Tubes will run from January 15 to 29, 2027, at Rs 2,301.40 per share, a premium of over 46 percent to the prevailing market price. APL Apollo shares swung i",
+   "link": "https://www.moneycontrol.com/news/business/markets/tata-steel-s-rs-16-756-crore-open-offer-for-apl-apollo-to-open-on-january-15-key-dates-price-and-other-details-14098833.html",
+   "symbols": [
+    "TATASTEEL"
+   ],
+   "symbol_keys": [
+    "TATASTEEL"
+   ],
+   "keywords": [
+    "M&A"
+   ],
+   "moving": [],
+   "score": 5,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-08T20:55+05:30"
+  },
+  {
+   "id": "598eb0e7eac9",
+   "kind": "news",
+   "time": null,
+   "source": "Moneycontrol",
+   "headline": "Mehta Hitech Industries IPO fully subscribed on Day 1; all portions booked",
+   "summary": "Shares of the company are likely to be listed on December 15, while allotment date is fixed on December 11.",
+   "link": "https://www.moneycontrol.com/news/business/ipo/mehta-hitech-industries-ipo-subscribed-27-on-day-1-so-far-nii-retail-investors-lead-14098589.html",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "IPO"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-08T20:55+05:30"
+  },
+  {
+   "id": "15c3bd2644b4",
+   "kind": "news",
+   "time": null,
+   "source": "Moneycontrol",
+   "headline": "TMC Transformers IPO subscribed 3.3x on final day; NII, retail portions see 5x demand",
+   "summary": "The initial public offering (IPO) of Gujarat-based transformer manufacturer TMC Transformers (India) saw a pick-up in investor interest on the last day of bidding, with the issue receiving 3.32 times subscription by 5:20 pm on December 8, a",
+   "link": "https://www.moneycontrol.com/news/business/ipo/tmc-transformers-ipo-subscription-status-today-should-you-apply-14098624.html",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "IPO"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-08T20:55+05:30"
+  },
+  {
+   "id": "a6210773cf9e",
+   "kind": "news",
+   "time": null,
+   "source": "Moneycontrol",
+   "headline": "Integris Medtech IPO subscribed nearly 2x on Day 3; allotment likely tomorrow",
+   "summary": "The initial public offering (IPO) of Integris Medtech saw a pick-up in investor demand on the last day of bidding, with the issue receiving 1.95 times subscription by 5:15 pm on December 8, according to NSE data.",
+   "link": "https://www.moneycontrol.com/news/business/ipo/integris-medtech-ipo-subscription-status-today-should-you-apply-14098598.html",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "IPO"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-08T20:55+05:30"
+  },
+  {
+   "id": "d69de4269299",
+   "kind": "news",
+   "time": "2026-12-08T20:38+05:30",
+   "source": "BSE announcements",
+   "headline": "JM Financial Ltd-$: Disclosure Under Regulation 30 Of The SEBI Listing Regulations",
+   "summary": "Company Update. Please find attached intimation under Regulation 30 of SEBI Listing Regulations with respect to the ESG Rating provided by SES ESG Research Private Limited.",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ae5a534d-fb1a-441b-9fb1-51529ff6add0.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "listing",
+    "SEBI",
+    "rating"
+   ],
+   "moving": [],
+   "score": 5,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-08T20:55+05:30"
+  },
   {
    "id": "765d8476c121",
    "kind": "price",
    "time": "2026-12-08T20:19+05:30",
    "source": "Yahoo quotes",
    "headline": "WAAREEENER +4.3% vs previous close (close 2444.0, bar 2026-12-08)",
-   "summary": "Headlines this run: Waaree Energies Limited: ESG Rating. | Waaree Energies Ltd: Announcement under Regulation 30 (LODR)-Credit Rating",
+   "summary": "Headlines this run: Waaree Energies Ltd: Announcement under Regulation 30 (LODR)-Credit Rating",
    "link": "https://finance.yahoo.com/quote/WAAREEENER.NS",
    "symbols": [
     "WAAREEENER"
@@ -3023,148 +3168,6 @@
    "headline": "IndiGrid Infrastructure Trust: IDBI Trusteeship Services Limited has informed the exchange for IndiGrid Infrastructure Trust regarding Statement of value for Debt Service Reserve Account or any other form of security offered of ISIN INE219X07199 for Q2 for the FY 2026-2027",
    "summary": "IDBI Trusteeship Services Limited has informed the exchange for IndiGrid Infrastructure Trust regarding Statement of value for Debt Service Reserve Account or any other form of security offered of ISIN INE219X07199 for Q2 for the FY 2026-20",
    "link": "https://nsearchives.nseindia.in/obj/latest/corporates/announcements/DT_DISCLOSURE/IDBITSL_08122026144234_DSRA.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-08T20:19+05:30"
-  },
-  {
-   "id": "7f017f2e2e7d",
-   "kind": "news",
-   "time": "2026-12-08T14:42+05:30",
-   "source": "NSE announcements",
-   "headline": "IndiGrid Infrastructure Trust: IDBI Trusteeship Services Limited has informed the exchange for IndiGrid Infrastructure Trust regarding Statement of value for Debt Service Reserve Account or any other form of security offered of ISIN INE219X07223 for Q2 for the FY 2026-2027",
-   "summary": "IDBI Trusteeship Services Limited has informed the exchange for IndiGrid Infrastructure Trust regarding Statement of value for Debt Service Reserve Account or any other form of security offered of ISIN INE219X07223 for Q2 for the FY 2026-20",
-   "link": "https://nsearchives.nseindia.in/obj/latest/corporates/announcements/DT_DISCLOSURE/IDBITSL_08122026144234_DSRA.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-08T20:19+05:30"
-  },
-  {
-   "id": "85f6d95dc33d",
-   "kind": "news",
-   "time": "2026-12-08T14:42+05:30",
-   "source": "NSE announcements",
-   "headline": "IndiGrid Infrastructure Trust: IDBI Trusteeship Services Limited has informed the exchange for IndiGrid Infrastructure Trust regarding Statement of value for Debt Service Reserve Account or any other form of security offered of ISIN INE219X07231 for Q2 for the FY 2026-2027",
-   "summary": "IDBI Trusteeship Services Limited has informed the exchange for IndiGrid Infrastructure Trust regarding Statement of value for Debt Service Reserve Account or any other form of security offered of ISIN INE219X07231 for Q2 for the FY 2026-20",
-   "link": "https://nsearchives.nseindia.in/obj/latest/corporates/announcements/DT_DISCLOSURE/IDBITSL_08122026144234_DSRA.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-08T20:19+05:30"
-  },
-  {
-   "id": "c808cf1c57c5",
-   "kind": "news",
-   "time": "2026-12-08T14:42+05:30",
-   "source": "NSE announcements",
-   "headline": "Kamdhenu Ventures Limited: 'Submission of machine-readable and legible copies of Un-Audited Financial Results for the quarter and half year ended on 30th September, 2026.'.",
-   "summary": "KAMOPAINTS: Kamdhenu Ventures Limited has informed the Exchange regarding 'Submission of machine-readable and legible copies of Un-Audited Financial Results for the quarter and half year ended on 30th September, 2026.'. |SUBJECT: Updates",
-   "link": "https://nsearchives.nseindia.in/corporate/KVENTURES_08122026144155_NSE_Reply.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-08T20:19+05:30"
-  },
-  {
-   "id": "8cf81d945d44",
-   "kind": "news",
-   "time": "2026-12-08T14:39+05:30",
-   "source": "BusinessLine",
-   "headline": "JSW Steel’s November output rises 16% to 24.40 lakh tonnes",
-   "summary": "Indian operations produced 23.51 lakh tonnes, compared with 20.27 lakh tonnes in November 2025, also a 16% increase",
-   "link": "https://www.thehindubusinessline.com/markets/stock-markets/jsw-steels-november-output-rises-16-to-2440-lakh-tonnes/article71790624.ece",
-   "symbols": [
-    "JSWSTEEL"
-   ],
-   "symbol_keys": [
-    "JSWSTEEL"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-08T20:19+05:30"
-  },
-  {
-   "id": "f250662ad91b",
-   "kind": "news",
-   "time": "2026-12-08T14:20+05:30",
-   "source": "NSE announcements",
-   "headline": "IIFL Samasta Finance Limited: Beacon Trusteeship Limited has informed the exchange for IIFL Samasta Finance Limited regarding Statement of value for Debt Service Reserve Account or any other form of security offered of ISIN INE413U07210 for Q2 for the FY 2026-2027",
-   "summary": "Beacon Trusteeship Limited has informed the exchange for IIFL Samasta Finance Limited regarding Statement of value for Debt Service Reserve Account or any other form of security offered of ISIN INE413U07210 for Q2 for the FY 2026-2027 |SUBJ",
-   "link": "https://nsearchives.nseindia.in/obj/latest/corporates/announcements/DT_DISCLOSURE/BTL_08122026142046_SignedSecurityCoverCertificateISFL.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-08T20:19+05:30"
-  },
-  {
-   "id": "f23f32cb8e01",
-   "kind": "news",
-   "time": "2026-12-08T14:20+05:30",
-   "source": "NSE announcements",
-   "headline": "IIFL Samasta Finance Limited: Beacon Trusteeship Limited has informed the exchange for IIFL Samasta Finance Limited regarding Statement of value for Debt Service Reserve Account or any other form of security offered of ISIN INE413U07293 for Q2 for the FY 2026-2027",
-   "summary": "Beacon Trusteeship Limited has informed the exchange for IIFL Samasta Finance Limited regarding Statement of value for Debt Service Reserve Account or any other form of security offered of ISIN INE413U07293 for Q2 for the FY 2026-2027 |SUBJ",
-   "link": "https://nsearchives.nseindia.in/obj/latest/corporates/announcements/DT_DISCLOSURE/BTL_08122026142046_SignedSecurityCoverCertificateISFL.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-08T20:19+05:30"
-  },
-  {
-   "id": "1119e13b4f05",
-   "kind": "news",
-   "time": "2026-12-08T14:20+05:30",
-   "source": "NSE announcements",
-   "headline": "IIFL Samasta Finance Limited: Beacon Trusteeship Limited has informed the exchange for IIFL Samasta Finance Limited regarding Statement of value for Debt Service Reserve Account or any other form of security offered of ISIN INE413U07327 for Q2 for the FY 2026-2027",
-   "summary": "Beacon Trusteeship Limited has informed the exchange for IIFL Samasta Finance Limited regarding Statement of value for Debt Service Reserve Account or any other form of security offered of ISIN INE413U07327 for Q2 for the FY 2026-2027 |SUBJ",
-   "link": "https://nsearchives.nseindia.in/obj/latest/corporates/announcements/DT_DISCLOSURE/BTL_08122026142046_SignedSecurityCoverCertificateISFL.pdf",
    "symbols": [],
    "symbol_keys": [],
    "keywords": [
