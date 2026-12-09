@@ -1,7 +1,7 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-12-09 09:46 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news. Failed: Business Standard (HTTPError: HTTP Error 403: Forbidden).
-Quotes: 54 symbols checked, 0 moving.
+Generated 2026-12-09 11:46 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news. Failed: Business Standard (HTTPError: HTTP Error 403: Forbidden).
+Quotes: 54 symbols checked, 1 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
 
@@ -15,21 +15,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 9
 - Alert id: 38a270e72e45
-- Second-order candidates: 
+- Second-order candidates: Winner: Infosys (INFY) - a multi-year transformation/AI services mandate adds recurring revenue; Titan is the client, not a beneficiary of the deal itself. / Losers: none clear - deal size undisclosed, and other IT vendors at Titan (e.g. TCS, Wipro) are unnamed, so displacement cannot be shown. / Catalyst: surprise - corporate announcement with no dated follow-up event. / Thesis fit: none
 
-## 2. [9 HIGH] ChrysCapital exits Corona Remedies by selling 3% stake to SBI Life; SBI Mutual Fund sells 3.3% shares in TTK Prestige
-
-- Time: 2026-12-08 09:52 IST
-- Source: Moneycontrol
-- Link: https://www.moneycontrol.com/news/business/markets/chryscapital-exits-corona-remedies-by-selling-3-stake-to-sbi-life-sbi-mutual-fund-sells-3-3-shares-in-ttk-prestige-14098178.html
-- Matched symbols: SBILIFE, SBIN
-- Keywords: stake sale
-- Thesis match: none
-- Score: 9
-- Alert id: 561734b38dd6
-- Second-order candidates: Winner: none clear - block-deal round-up; SBI Life is a buyer of a small stake for its investment book, not an operating event for SBILIFE or SBIN. / Losers: none clear - a PE exit and a fund trim; TTK Prestige (TTKPRESTIG) faces supply overhang from the 3.3% sale, but that is a flow effect, not a mechanism. / Catalyst: surprise - unscheduled block-deal disclosure - one clause: no dated follow-on event. / Thesis fit: none (matched symbols SBILIFE/SBIN are incidental; headline is about Corona Remedies and TTK Prestige)
-
-## 3. [7 HIGH] Waaree Energies Ltd: Announcement under Regulation 30 (LODR)-Credit Rating
+## 2. [7 HIGH] Waaree Energies Ltd: Announcement under Regulation 30 (LODR)-Credit Rating
 
 - Time: 2026-12-08 19:39 IST
 - Source: BSE announcements
@@ -39,9 +27,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 7
 - Alert id: 14e91f374418
-- Second-order candidates: 
+- Second-order candidates: Winner: Waaree Energies (WAAREEENER) only if the rating was upgraded, which lowers borrowing cost for capacity expansion; rating document not readable from the sandbox, direction unverified. / Losers: none clear / Catalyst: surprise - routine rating action, direction unknown - cannot be read here. / Thesis fit: none
 
-## 4. [7 HIGH] Waaree Energies Limited: ESG Rating.
+## 3. [7 HIGH] Waaree Energies Limited: ESG Rating.
 
 - Time: 2026-12-08 19:37 IST
 - Source: NSE announcements
@@ -51,9 +39,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 7
 - Alert id: 2d3cc9f15283
-- Second-order candidates: 
+- Second-order candidates: False match: routine ESG rating disclosure, not a price catalyst; same company as the credit-rating note above.
 
-## 5. [7 HIGH] SEBI, Meta launch WhatsApp scam alerts to flag suspicious investment messages
+## 4. [7 HIGH] SEBI, Meta launch WhatsApp scam alerts to flag suspicious investment messages
 
 - Time: 2026-12-08 15:14 IST
 - Source: BusinessLine
@@ -63,124 +51,136 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 7
 - Alert id: c6fb0ae71066
-- Second-order candidates: 
+- Second-order candidates: Winner: retail investors and regulated intermediaries (brokers, AMCs) through lower fraud losses; no listed company with a clear earnings link. / Losers: none clear - unregulated tip-sellers lose, but none are listed. / Catalyst: surprise - regulatory/platform tie-up, no dated follow-up event. / Thesis fit: none / Note: scanner matched symbol META by name; the story is Indian regulation, not a Meta earnings event.
 
-## 6. [6 HIGH] HDFC MF, ADIA, SBI Life buy 1.47% stake in Shilpa Medicare from promoters
+## 5. [6 HIGH] Shriram Finance Limited: IDBI Trusteeship Services Limited has informed the exchange for Shriram Finance Limited regarding Security Cover Certificate of ISIN INE721A08CX6 for Q2 for the FY 2026-2027
 
-- Time: 2026-12-09 09:46 IST
-- Source: Moneycontrol
-- Link: https://www.moneycontrol.com/news/business/markets/hdfc-mf-adia-sbi-life-buy-1-47-stake-in-shilpa-medicare-from-promoters-14099230.html
-- Matched symbols: SBILIFE
-- Keywords: stake sale
-- Thesis match: none
-- Score: 6
-- Alert id: 03284842d557
-- Second-order candidates: 
-
-## 7. [6 HIGH] GQG Partners, Goldman Sachs offload Rs 10,153 crore worth Adani Power shares; SBI MF buys 1.6% stake in Anthem Biosciences
-
-- Time: 2026-12-09 09:46 IST
-- Source: Moneycontrol
-- Link: https://www.moneycontrol.com/news/business/markets/gqg-partners-goldman-sachs-offload-rs-10-153-crore-worth-adani-power-shares-sbi-mf-buys-1-6-stake-in-anthem-biosciences-14099164.html
-- Matched symbols: SBIN
-- Keywords: stake sale
-- Thesis match: none
-- Score: 6
-- Alert id: 2b3aebe1c4af
-- Second-order candidates: 
-
-## 8. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO as on December 08, 2026 is Rs. 13.7492.
-
-- Time: 2026-12-09 07:00 IST
+- Time: 2026-12-09 10:41 IST
 - Source: NSE announcements
-- Link: 
-- Matched symbols: RELIANCE
+- Link: https://nsearchives.nseindia.in/obj/latest/corporates/announcements/DT_DISCLOSURE/IDBITSL_09122026104118_Signed_Security_Cover_Certificate_SFL_Q2.pdf
+- Matched symbols: SHRIRAMFIN
 - Keywords: results
 - Thesis match: none
 - Score: 6
-- Alert id: b18e932fea2c
+- Alert id: 8e682b7a71a2
 - Second-order candidates: 
 
-## 9. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO as on December 08, 2026 is Rs. 39.6767.
+## 6. [6 HIGH] L&T Finance Limited: IDBI Trusteeship Services Limited has informed the exchange for L&T Finance Limited regarding Security Cover Certificate of ISIN INE027E07BM7 for Q2 for the FY 2026-2027
 
-- Time: 2026-12-09 07:00 IST
+- Time: 2026-12-09 10:33 IST
 - Source: NSE announcements
-- Link: 
-- Matched symbols: RELIANCE
+- Link: https://nsearchives.nseindia.in/obj/latest/corporates/announcements/DT_DISCLOSURE/IDBITSL_09122026103339_Signed_Security_Cover_Certificate_LFL_Q2.pdf
+- Matched symbols: LT
 - Keywords: results
 - Thesis match: none
 - Score: 6
-- Alert id: e1c7a07b3a61
+- Alert id: 98a757df7637
 - Second-order candidates: 
 
-## 10. [6 HIGH] Britannia Industries Ltd: Announcement under Regulation 30 (LODR)-Acquisition
+## 7. [6 HIGH] L&T Finance Limited: IDBI Trusteeship Services Limited has informed the exchange for L&T Finance Limited regarding Security Cover Certificate of ISIN INE027E08079 for Q2 for the FY 2026-2027
 
-- Time: 2026-12-08 20:14 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/5c63373a-6b96-46b5-982e-7223a3ae3381.pdf
-- Matched symbols: none
-- Keywords: listing, SEBI, M&A
-- Thesis match: none
-- Score: 6
-- Alert id: 89250da0151b
-- Second-order candidates: 
-
-## 11. [6 HIGH] Britannia Industries Limited: Pursuant to Regulation 30 read with Clause 1 of Para A of Part A of Schedule III of the SEBI Listing Regulations, 2015, this is to inform you that Britannia Industries Limited, as a part of its Treasury investment operations, has today i.e., 8 December 2026, at 5:58 P.M. IST, received an allotment of 20,000 Cumulative Non-Convertible Redeemable Preference Shares of face value of Rs. 1,00,000/- each, aggregating to Rs. 200 Crores, issued by NIIF Infrastructure Finance Limited on a Private Placement basis.
-
-- Time: 2026-12-08 20:09 IST
+- Time: 2026-12-09 10:33 IST
 - Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/BRITANNIA1_08122026200746_Intimation_signed.pdf
-- Matched symbols: none
-- Keywords: listing, SEBI, M&A
-- Thesis match: none
-- Score: 6
-- Alert id: d469e8d5eb3e
-- Second-order candidates: 
-
-## 12. [6 HIGH] Adani Enterprises Limited: Acquisition of to be incorporated companies
-
-- Time: 2026-12-08 17:12 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_424_WebXMLFile_20261208_171221079.xml
-- Matched symbols: ADANIENT
-- Keywords: M&A
-- Thesis match: none
-- Score: 6
-- Alert id: 5071dec34580
-- Second-order candidates: 
-
-## 13. [6 HIGH] Adani Enterprises Limited: Intimation regarding incorporation of a wholly owned subsidiary by AdaniConneX Private Limited, a joint venture of the Company, namely-AdaniConneX Global IFSC Limited ( ACX Global )
-
-- Time: 2026-12-08 17:11 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/nishant_joshi_adani_com_08122026171038_AELIntimationACXGlobal.pdf
-- Matched symbols: ADANIENT
-- Keywords: M&A
-- Thesis match: none
-- Score: 6
-- Alert id: bc73818c9954
-- Second-order candidates: 
-
-## 14. [6 HIGH] Bajaj Auto Limited: voting results.
-
-- Time: 2026-12-08 15:26 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/lkwalimbe_bajajauto_co_in_08122026152607_SE_VRPB_08122026.pdf
-- Matched symbols: BAJAJ-AUTO
+- Link: https://nsearchives.nseindia.in/obj/latest/corporates/announcements/DT_DISCLOSURE/IDBITSL_09122026103339_Signed_Security_Cover_Certificate_LFL_Q2.pdf
+- Matched symbols: LT
 - Keywords: results
 - Thesis match: none
 - Score: 6
-- Alert id: 0e73ca32db21
+- Alert id: a55fe3f69471
 - Second-order candidates: 
 
-## 15. [6 HIGH] Anthem Biosciences shares fall up to 9% as 3.4% stake changes hands in Rs 1,934-crore block deals
+## 8. [6 HIGH] L&T Finance Limited: IDBI Trusteeship Services Limited has informed the exchange for L&T Finance Limited regarding Security Cover Certificate of ISIN INE027E07BC8 for Q2 for the FY 2026-2027
 
-- Time: 2026-12-08 13:46 IST
-- Source: Moneycontrol
-- Link: https://www.moneycontrol.com/news/business/markets/anthem-biosciences-shares-fall-up-to-9-as-3-4-stake-changes-hands-in-rs-1-934-crore-block-deals-14098680.html
-- Matched symbols: none
-- Keywords: block deal, stake sale
+- Time: 2026-12-09 10:33 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/obj/latest/corporates/announcements/DT_DISCLOSURE/IDBITSL_09122026103339_Signed_Security_Cover_Certificate_LFL_Q2.pdf
+- Matched symbols: LT
+- Keywords: results
 - Thesis match: none
 - Score: 6
-- Alert id: d647769703a9
-- Second-order candidates: Winner: none clear - block-deal buyers get stock at a discount; no operating change. / Losers: none clear - supply overhang on Anthem Biosciences from a large pre-IPO holder selling is a flow effect, not a mechanism. / Catalyst: surprise - unscheduled block deal - no dated follow-on event. / Thesis fit: none
+- Alert id: 54527a5a57ad
+- Second-order candidates: 
+
+## 9. [6 HIGH] L&T Finance Limited: IDBI Trusteeship Services Limited has informed the exchange for L&T Finance Limited regarding Security Cover Certificate of ISIN INE027E07BI5 for Q2 for the FY 2026-2027
+
+- Time: 2026-12-09 10:33 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/obj/latest/corporates/announcements/DT_DISCLOSURE/IDBITSL_09122026103339_Signed_Security_Cover_Certificate_LFL_Q2.pdf
+- Matched symbols: LT
+- Keywords: results
+- Thesis match: none
+- Score: 6
+- Alert id: 6a5dc879dd71
+- Second-order candidates: 
+
+## 10. [6 HIGH] L&T Finance Limited: IDBI Trusteeship Services Limited has informed the exchange for L&T Finance Limited regarding Security Cover Certificate of ISIN INE027E07BB0 for Q2 for the FY 2026-2027
+
+- Time: 2026-12-09 10:33 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/obj/latest/corporates/announcements/DT_DISCLOSURE/IDBITSL_09122026103339_Signed_Security_Cover_Certificate_LFL_Q2.pdf
+- Matched symbols: LT
+- Keywords: results
+- Thesis match: none
+- Score: 6
+- Alert id: e11fadc4dcf1
+- Second-order candidates: 
+
+## 11. [6 HIGH] L&T Finance Limited: IDBI Trusteeship Services Limited has informed the exchange for L&T Finance Limited regarding Security Cover Certificate of ISIN INE027E07BA2 for Q2 for the FY 2026-2027
+
+- Time: 2026-12-09 10:33 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/obj/latest/corporates/announcements/DT_DISCLOSURE/IDBITSL_09122026103339_Signed_Security_Cover_Certificate_LFL_Q2.pdf
+- Matched symbols: LT
+- Keywords: results
+- Thesis match: none
+- Score: 6
+- Alert id: 7861fba16b9f
+- Second-order candidates: 
+
+## 12. [6 HIGH] L&T Finance Limited: IDBI Trusteeship Services Limited has informed the exchange for L&T Finance Limited regarding Security Cover Certificate of ISIN INE027E07AZ1 for Q2 for the FY 2026-2027
+
+- Time: 2026-12-09 10:33 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/obj/latest/corporates/announcements/DT_DISCLOSURE/IDBITSL_09122026103339_Signed_Security_Cover_Certificate_LFL_Q2.pdf
+- Matched symbols: LT
+- Keywords: results
+- Thesis match: none
+- Score: 6
+- Alert id: 19efebf6e540
+- Second-order candidates: 
+
+## 13. [6 HIGH] L&T Finance Limited: IDBI Trusteeship Services Limited has informed the exchange for L&T Finance Limited regarding Security Cover Certificate of ISIN INE027E07AY4 for Q2 for the FY 2026-2027
+
+- Time: 2026-12-09 10:33 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/obj/latest/corporates/announcements/DT_DISCLOSURE/IDBITSL_09122026103339_Signed_Security_Cover_Certificate_LFL_Q2.pdf
+- Matched symbols: LT
+- Keywords: results
+- Thesis match: none
+- Score: 6
+- Alert id: 9759e4d180da
+- Second-order candidates: 
+
+## 14. [6 HIGH] L&T Finance Limited: IDBI Trusteeship Services Limited has informed the exchange for L&T Finance Limited regarding Security Cover Certificate of ISIN INE027E07AX6 for Q2 for the FY 2026-2027
+
+- Time: 2026-12-09 10:33 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/obj/latest/corporates/announcements/DT_DISCLOSURE/IDBITSL_09122026103339_Signed_Security_Cover_Certificate_LFL_Q2.pdf
+- Matched symbols: LT
+- Keywords: results
+- Thesis match: none
+- Score: 6
+- Alert id: fa860cc02841
+- Second-order candidates: 
+
+## 15. [6 HIGH] L&T Finance Limited: IDBI Trusteeship Services Limited has informed the exchange for L&T Finance Limited regarding Security Cover Certificate of ISIN INE027E07AQ0 for Q2 for the FY 2026-2027
+
+- Time: 2026-12-09 10:33 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/obj/latest/corporates/announcements/DT_DISCLOSURE/IDBITSL_09122026103339_Signed_Security_Cover_Certificate_LFL_Q2.pdf
+- Matched symbols: LT
+- Keywords: results
+- Thesis match: none
+- Score: 6
+- Alert id: f61bf9244478
+- Second-order candidates: 
