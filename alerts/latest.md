@@ -1,7 +1,7 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-12-09 11:46 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news. Failed: Business Standard (HTTPError: HTTP Error 403: Forbidden).
-Quotes: 54 symbols checked, 1 moving.
+Generated 2026-12-09 13:47 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news. Failed: Business Standard (HTTPError: HTTP Error 403: Forbidden).
+Quotes: 53 symbols checked, 0 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
 
@@ -63,7 +63,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 8e682b7a71a2
-- Second-order candidates: 
+- Second-order candidates: False match: routine quarterly debenture-trustee security cover certificate for Shriram Finance, a compliance filing with no business event.
 
 ## 6. [6 HIGH] L&T Finance Limited: IDBI Trusteeship Services Limited has informed the exchange for L&T Finance Limited regarding Security Cover Certificate of ISIN INE027E07BM7 for Q2 for the FY 2026-2027
 
@@ -75,7 +75,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 98a757df7637
-- Second-order candidates: 
+- Second-order candidates: False match: routine quarterly debenture-trustee security cover certificate for L&T Finance, a compliance filing with no business event. Also matched to LT (Larsen & Toubro) only by the 'L&T' name; L&T Finance is a separate listed company.
 
 ## 7. [6 HIGH] L&T Finance Limited: IDBI Trusteeship Services Limited has informed the exchange for L&T Finance Limited regarding Security Cover Certificate of ISIN INE027E08079 for Q2 for the FY 2026-2027
 
@@ -87,7 +87,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: a55fe3f69471
-- Second-order candidates: 
+- Second-order candidates: False match: routine quarterly debenture-trustee security cover certificate for L&T Finance, a compliance filing with no business event. Also matched to LT (Larsen & Toubro) only by the 'L&T' name; L&T Finance is a separate listed company.
 
 ## 8. [6 HIGH] L&T Finance Limited: IDBI Trusteeship Services Limited has informed the exchange for L&T Finance Limited regarding Security Cover Certificate of ISIN INE027E07BC8 for Q2 for the FY 2026-2027
 
@@ -99,7 +99,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 54527a5a57ad
-- Second-order candidates: 
+- Second-order candidates: False match: routine quarterly debenture-trustee security cover certificate for L&T Finance, a compliance filing with no business event. Also matched to LT (Larsen & Toubro) only by the 'L&T' name; L&T Finance is a separate listed company.
 
 ## 9. [6 HIGH] L&T Finance Limited: IDBI Trusteeship Services Limited has informed the exchange for L&T Finance Limited regarding Security Cover Certificate of ISIN INE027E07BI5 for Q2 for the FY 2026-2027
 
@@ -111,7 +111,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 6a5dc879dd71
-- Second-order candidates: 
+- Second-order candidates: False match: routine quarterly debenture-trustee security cover certificate for L&T Finance, a compliance filing with no business event. Also matched to LT (Larsen & Toubro) only by the 'L&T' name; L&T Finance is a separate listed company.
 
 ## 10. [6 HIGH] L&T Finance Limited: IDBI Trusteeship Services Limited has informed the exchange for L&T Finance Limited regarding Security Cover Certificate of ISIN INE027E07BB0 for Q2 for the FY 2026-2027
 
@@ -123,7 +123,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: e11fadc4dcf1
-- Second-order candidates: 
+- Second-order candidates: False match: routine quarterly debenture-trustee security cover certificate for L&T Finance, a compliance filing with no business event. Also matched to LT (Larsen & Toubro) only by the 'L&T' name; L&T Finance is a separate listed company.
 
 ## 11. [6 HIGH] L&T Finance Limited: IDBI Trusteeship Services Limited has informed the exchange for L&T Finance Limited regarding Security Cover Certificate of ISIN INE027E07BA2 for Q2 for the FY 2026-2027
 
@@ -135,7 +135,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 7861fba16b9f
-- Second-order candidates: 
+- Second-order candidates: False match: routine quarterly debenture-trustee security cover certificate for L&T Finance, a compliance filing with no business event. Also matched to LT (Larsen & Toubro) only by the 'L&T' name; L&T Finance is a separate listed company.
 
 ## 12. [6 HIGH] L&T Finance Limited: IDBI Trusteeship Services Limited has informed the exchange for L&T Finance Limited regarding Security Cover Certificate of ISIN INE027E07AZ1 for Q2 for the FY 2026-2027
 
@@ -147,7 +147,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 19efebf6e540
-- Second-order candidates: 
+- Second-order candidates: False match: routine quarterly debenture-trustee security cover certificate for L&T Finance, a compliance filing with no business event. Also matched to LT (Larsen & Toubro) only by the 'L&T' name; L&T Finance is a separate listed company.
 
 ## 13. [6 HIGH] L&T Finance Limited: IDBI Trusteeship Services Limited has informed the exchange for L&T Finance Limited regarding Security Cover Certificate of ISIN INE027E07AY4 for Q2 for the FY 2026-2027
 
@@ -159,7 +159,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 9759e4d180da
-- Second-order candidates: 
+- Second-order candidates: False match: routine debenture-trustee security-cover filing; "results" keyword is spurious and the symbol LT is L&T Finance (LTF), not Larsen & Toubro. Not a price catalyst.
 
 ## 14. [6 HIGH] L&T Finance Limited: IDBI Trusteeship Services Limited has informed the exchange for L&T Finance Limited regarding Security Cover Certificate of ISIN INE027E07AX6 for Q2 for the FY 2026-2027
 
@@ -171,7 +171,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: fa860cc02841
-- Second-order candidates: 
+- Second-order candidates: False match: routine debenture-trustee security-cover filing; "results" keyword is spurious and the symbol LT is L&T Finance (LTF), not Larsen & Toubro. Not a price catalyst.
 
 ## 15. [6 HIGH] L&T Finance Limited: IDBI Trusteeship Services Limited has informed the exchange for L&T Finance Limited regarding Security Cover Certificate of ISIN INE027E07AQ0 for Q2 for the FY 2026-2027
 
@@ -183,4 +183,4 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: f61bf9244478
-- Second-order candidates: 
+- Second-order candidates: False match: routine debenture-trustee security-cover filing; "results" keyword is spurious and the symbol LT is L&T Finance (LTF), not Larsen & Toubro. Not a price catalyst.
