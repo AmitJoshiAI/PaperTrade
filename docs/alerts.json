@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T00:19+05:30",
+ "generated_at": "2026-12-11T01:02+05:30",
  "feeds": [
   {
    "id": "nse",
@@ -8,7 +8,7 @@
    "items": 1,
    "error": null,
    "optional": false,
-   "seconds": 0.5
+   "seconds": 0.4
   },
   {
    "id": "nse_results",
@@ -17,7 +17,7 @@
    "items": 3,
    "error": null,
    "optional": false,
-   "seconds": 0.5
+   "seconds": 0.9
   },
   {
    "id": "bse",
@@ -28,7 +28,7 @@
    "optional": false,
    "path": "cffi_api",
    "skipped": [],
-   "seconds": 1.6
+   "seconds": 1.4
   },
   {
    "id": "et_markets",
@@ -37,7 +37,7 @@
    "items": 50,
    "error": null,
    "optional": false,
-   "seconds": 0.3
+   "seconds": 0.1
   },
   {
    "id": "et_stocks",
@@ -46,7 +46,7 @@
    "items": 50,
    "error": null,
    "optional": false,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "id": "bs_markets",
@@ -55,7 +55,7 @@
    "items": 35,
    "error": null,
    "optional": false,
-   "seconds": 0.3
+   "seconds": 0.1
   },
   {
    "id": "bl_markets",
@@ -64,7 +64,7 @@
    "items": 60,
    "error": null,
    "optional": false,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "id": "moneycontrol",
@@ -77,7 +77,7 @@
    "skipped": [
     "curl_cffi RSS: ValueError: RSS stale (newest item 2024-04-23)"
    ],
-   "seconds": 2.0
+   "seconds": 1.0
   },
   {
    "id": "cnbc",
@@ -86,19 +86,39 @@
    "items": 30,
    "error": null,
    "optional": false,
-   "seconds": 0.6
+   "seconds": 0.2
   }
  ],
  "optional_unavailable": [],
  "quotes_checked": 54,
  "movers": 2,
  "quotes_error": null,
- "new_alerts": 64,
+ "new_alerts": 1,
  "high_score": 6,
- "seconds": 6.1,
+ "seconds": 5.1,
  "theses": [],
  "watchlist_size": 54,
  "alerts": [
+  {
+   "id": "3aebe9fdbf04",
+   "kind": "news",
+   "time": "2026-12-11T00:30+05:30",
+   "source": "CNBC top news",
+   "headline": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+   "summary": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year.",
+   "link": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "budget"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-11T01:02+05:30"
+  },
   {
    "id": "fd6be548b1cf",
    "kind": "news",
@@ -224,7 +244,7 @@
    "kind": "price",
    "time": "2026-12-11T00:19+05:30",
    "source": "Yahoo quotes",
-   "headline": "CRWV -6.2% vs previous close (close 44.05, bar 2026-12-10)",
+   "headline": "CRWV -5.4% vs previous close (close 44.42, bar 2026-12-10)",
    "summary": "No matching headline in this run's feeds.",
    "link": "https://finance.yahoo.com/quote/CRWV",
    "symbols": [
@@ -243,8 +263,8 @@
    "high": false,
    "theses": [],
    "second_order_candidates": [],
-   "change_pct": -6.16,
-   "volume_x": 0.4,
+   "change_pct": -5.37,
+   "volume_x": 0.45,
    "first_seen": "2026-12-11T00:19+05:30"
   },
   {
@@ -252,7 +272,7 @@
    "kind": "price",
    "time": "2026-12-11T00:19+05:30",
    "source": "Yahoo quotes",
-   "headline": "NBIS -10.2% vs previous close (close 89.89, bar 2026-12-10)",
+   "headline": "NBIS -9.5% vs previous close (close 90.64, bar 2026-12-10)",
    "summary": "No matching headline in this run's feeds.",
    "link": "https://finance.yahoo.com/quote/NBIS",
    "symbols": [
@@ -271,8 +291,8 @@
    "high": true,
    "theses": [],
    "second_order_candidates": [],
-   "change_pct": -10.21,
-   "volume_x": 0.49,
+   "change_pct": -9.46,
+   "volume_x": 0.53,
    "first_seen": "2026-12-11T00:19+05:30"
   },
   {
@@ -3200,26 +3220,6 @@
    "source": "NSE announcements",
    "headline": "Smarten Power Systems Limited: The Exchange has sought clarification from Smarten Power Systems Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.",
    "summary": "The Exchange has sought clarification from Smarten Power Systems Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the ",
-   "link": "",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-10T11:47+05:30"
-  },
-  {
-   "id": "81843cd3fa6c",
-   "kind": "news",
-   "time": "2026-12-10T10:25+05:30",
-   "source": "NSE announcements",
-   "headline": "Spunweb Nonwoven Limited: The Exchange has sought clarification from Spunweb Nonwoven Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.",
-   "summary": "The Exchange has sought clarification from Spunweb Nonwoven Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Compa",
    "link": "",
    "symbols": [],
    "symbol_keys": [],

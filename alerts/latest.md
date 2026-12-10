@@ -1,11 +1,11 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-12-11 00:19 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
+Generated 2026-12-11 01:02 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
 Quotes: 54 symbols checked, 2 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
 
-## 1. [6 HIGH] NBIS -10.2% vs previous close (close 89.89, bar 2026-12-10)
+## 1. [6 HIGH] NBIS -9.5% vs previous close (close 90.64, bar 2026-12-10)
 
 - Time: 2026-12-11 00:19 IST
 - Source: Yahoo quotes
@@ -173,7 +173,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 28a603d934f6
 - Second-order candidates: 
 
-## 15. [4] CRWV -6.2% vs previous close (close 44.05, bar 2026-12-10)
+## 15. [4] CRWV -5.4% vs previous close (close 44.42, bar 2026-12-10)
 
 - Time: 2026-12-11 00:19 IST
 - Source: Yahoo quotes
