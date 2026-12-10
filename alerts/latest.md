@@ -1,6 +1,6 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-12-10 11:47 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
+Generated 2026-12-10 13:53 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
 Quotes: 54 symbols checked, 2 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
@@ -27,7 +27,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 3bdc332b480a
-- Second-order candidates: 
+- Second-order candidates: Winner: HB Portfolio (HBPORTFOLIO) only if the deal is material; size and target not visible in the alert. / Losers: none clear; small-cap filing with no identifiable competitor effect. / Catalyst: surprise - unscheduled filing, likely immaterial to price. / Thesis fit: none
 
 ## 3. [6 HIGH] Nephrocare Health Services Ltd: Announcement under Regulation 30 (LODR)-Memorandum of Understanding /Agreements
 
@@ -39,7 +39,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: f42f11db81aa
-- Second-order candidates: 
+- Second-order candidates: Winner: Nephrocare (NEPHROCARE) marginally; an MoU is non-binding and terms are not in the alert. / Losers: none clear; an MoU alone moves no competitor. / Catalyst: surprise - unscheduled MoU filing, immaterial until binding terms appear. / Thesis fit: none
 
 ## 4. [6 HIGH] Hindalco Industries Limited: Novelis Inc. a wholly owned subsidiary announced entry into a Material Definitive Agreement by Novelis Corporation, its wholly owned subsidiary.
 
@@ -51,7 +51,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: de89fce1626f
-- Second-order candidates: 
+- Second-order candidates: Winner: Hindalco (HINDALCO) via its Novelis subsidiary; terms not visible in the alert (filing is a PDF), so the mechanism is unconfirmed. / Losers: none clear; counterparty and deal type unknown without the 8-K text. / Catalyst: surprise - unscheduled 8-K filing; nature (financing, supply contract or capex) not verified. / Thesis fit: none
 
 ## 5. [6 HIGH] Hindalco Industries Ltd: Novelis Inc., A Wholly Owned Subsidiary Announced Entry Into A Material Definitive Agreement By Novelis Corporation, Its Wholly Owned Subsidiary.
 
@@ -63,7 +63,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 6c2b6784d0e9
-- Second-order candidates: 
+- Second-order candidates: Winner: same event as alert de89fce1626f (duplicate of the NSE filing). / Losers: none clear; see note on de89fce1626f. / Catalyst: surprise - same filing, see de89fce1626f. / Thesis fit: none
 
 ## 6. [6 HIGH] Mphasis shares fall 3% as 11.8% stake changes hands in Rs 5,545 crore block deal
 
@@ -135,7 +135,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: c5cc6a6e6c13
-- Second-order candidates: 
+- Second-order candidates: Winner: block-deal buyers taking the stake at a discount; Blackstone gets its exit. / Losers: none clear; Mphasis (MPHASIS) carried short-term overhang until the deal cleared. / Catalyst: surprise - pre-deal report, now completed; see note on alert 34e40c5324f4 (same event). / Thesis fit: none
 
 ## 12. [6 HIGH] Apollo Hospitals Enterprise Limited: The Exchange has sought clarification from Apollo Hospitals Enterprise Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.
 
