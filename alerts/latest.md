@@ -1,6 +1,6 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-12-10 09:51 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news. Failed: Business Standard (HTTPError: HTTP Error 403: Forbidden).
+Generated 2026-12-10 11:47 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
 Quotes: 54 symbols checked, 2 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
@@ -15,9 +15,57 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 7
 - Alert id: 8ba99e797a46
+- Second-order candidates: Winner: Coal India, if the order is a real revenue contract; the filing PDF could not be read from this sandbox, so size and counterparty are unverified. / Losers: none clear / Catalyst: surprise - an order filing of unknown size; for a company of Coal India's scale most such orders are routine. / Thesis fit: none
+
+## 2. [6 HIGH] HB Portfolio Ltd: Announcement under Regulation 30 (LODR)-Acquisition
+
+- Time: 2026-12-10 11:12 IST
+- Source: BSE announcements
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/58d84bb8-9d3c-4cb1-8f53-8ac7fd8ba889.pdf
+- Matched symbols: none
+- Keywords: listing, SEBI, M&A
+- Thesis match: none
+- Score: 6
+- Alert id: 3bdc332b480a
 - Second-order candidates: 
 
-## 2. [6 HIGH] Mphasis shares fall 3% as 11.8% stake changes hands in Rs 5,545 crore block deal
+## 3. [6 HIGH] Nephrocare Health Services Ltd: Announcement under Regulation 30 (LODR)-Memorandum of Understanding /Agreements
+
+- Time: 2026-12-10 10:45 IST
+- Source: BSE announcements
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/f2e60d1e-21c3-4c95-b8b5-311772a75459.pdf
+- Matched symbols: none
+- Keywords: listing, SEBI, M&A
+- Thesis match: none
+- Score: 6
+- Alert id: f42f11db81aa
+- Second-order candidates: 
+
+## 4. [6 HIGH] Hindalco Industries Limited: Novelis Inc. a wholly owned subsidiary announced entry into a Material Definitive Agreement by Novelis Corporation, its wholly owned subsidiary.
+
+- Time: 2026-12-10 09:58 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/corporate/HINDALCOIND_10122026095729_Novelis_8K_signed.pdf
+- Matched symbols: HINDALCO
+- Keywords: enters/launches business
+- Thesis match: none
+- Score: 6
+- Alert id: de89fce1626f
+- Second-order candidates: 
+
+## 5. [6 HIGH] Hindalco Industries Ltd: Novelis Inc., A Wholly Owned Subsidiary Announced Entry Into A Material Definitive Agreement By Novelis Corporation, Its Wholly Owned Subsidiary.
+
+- Time: 2026-12-10 09:54 IST
+- Source: BSE announcements
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/1839f6c1-8ef3-47cd-b212-aaf7aee32091.pdf
+- Matched symbols: HINDALCO
+- Keywords: enters/launches business
+- Thesis match: none
+- Score: 6
+- Alert id: 6c2b6784d0e9
+- Second-order candidates: 
+
+## 6. [6 HIGH] Mphasis shares fall 3% as 11.8% stake changes hands in Rs 5,545 crore block deal
 
 - Time: 2026-12-10 09:51 IST
 - Source: Moneycontrol
@@ -27,9 +75,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 34e40c5324f4
-- Second-order candidates: 
+- Second-order candidates: Winner: the block-deal buyers (institutions taking the stake at a discount); Blackstone gets its exit. Same event as alerts 14a53175523f and 64e3d1246247. / Losers: Mphasis (MPHASIS) short-term, because the overhang is cleared but the discount sets the price; listed IT mid-cap peers (COFORGE, PERSISTENT) are not hit by it directly. / Catalyst: surprise - promoter/PE stake sale, now completed; the overhang is resolved. / Thesis fit: none
 
-## 3. [6 HIGH] NBIS +8.2% vs previous close (close 100.11, bar 2026-12-09)
+## 7. [6 HIGH] NBIS +8.2% vs previous close (close 100.11, bar 2026-12-09)
 
 - Time: 2026-12-10 09:51 IST
 - Source: Yahoo quotes
@@ -39,9 +87,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 1bef81d3806c
-- Second-order candidates: 
+- Second-order candidates: Winner: Nebius (NBIS); the cause is not clear. / Losers: none clear / Catalyst: unknown - no news found / Thesis fit: none
 
-## 4. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO as on December 09, 2026 is Rs. 39.6822.
+## 8. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO as on December 09, 2026 is Rs. 39.6822.
 
 - Time: 2026-12-10 07:00 IST
 - Source: NSE announcements
@@ -51,9 +99,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 7c32383eb449
-- Second-order candidates: 
+- Second-order candidates: False match: mutual fund NAV notice (Reliance MF), not Reliance Industries; no listed-company catalyst.
 
-## 5. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO as on December 09, 2026 is Rs. 13.7511.
+## 9. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO as on December 09, 2026 is Rs. 13.7511.
 
 - Time: 2026-12-10 07:00 IST
 - Source: NSE announcements
@@ -63,9 +111,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 7c86d21f907c
-- Second-order candidates: 
+- Second-order candidates: False match: mutual fund NAV notice (Reliance MF), not Reliance Industries; no listed-company catalyst.
 
-## 6. [6 HIGH] Blackstone may offload $450 million Mphasis stake in block deal
+## 10. [6 HIGH] Blackstone may offload $450 million Mphasis stake in block deal
 
 - Time: 2026-12-09 22:45 IST
 - Source: Moneycontrol
@@ -75,9 +123,21 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 14a53175523f
+- Second-order candidates: Winner: block-deal buyers taking the stake at a discount; Blackstone gets its exit. / Losers: none clear; Mphasis (MPHASIS) carried short-term overhang until the deal cleared. / Catalyst: surprise - pre-deal report, now completed; see note on alert 34e40c5324f4 (same event). / Thesis fit: none
+
+## 11. [6 HIGH] Blackstone eyes ₹4,159 crore Mphasis stake sale through block deal
+
+- Time: 2026-12-09 22:41 IST
+- Source: Business Standard
+- Link: https://www.business-standard.com/markets/news/blackstone-eyes-4-159-crore-mphasis-stake-sale-through-block-deal-126120901169_1.html
+- Matched symbols: none
+- Keywords: block deal, stake sale
+- Thesis match: none
+- Score: 6
+- Alert id: c5cc6a6e6c13
 - Second-order candidates: 
 
-## 7. [6 HIGH] Apollo Hospitals Enterprise Limited: The Exchange has sought clarification from Apollo Hospitals Enterprise Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.
+## 12. [6 HIGH] Apollo Hospitals Enterprise Limited: The Exchange has sought clarification from Apollo Hospitals Enterprise Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.
 
 - Time: 2026-12-09 21:53 IST
 - Source: NSE announcements
@@ -87,9 +147,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 7d68a96107d9
-- Second-order candidates: 
+- Second-order candidates: Winner: none clear / Losers: Apollo Hospitals (APOLLOHOSP) until the reply is filed; a routine clarification query, not by itself a result miss. / Catalyst: scheduled - the company's reply to the exchange is due and awaited. / Thesis fit: none
 
-## 8. [6 HIGH] Blackstone to sell up to ₹4,159 crore of Mphasis stake in block deal
+## 13. [6 HIGH] Blackstone to sell up to ₹4,159 crore of Mphasis stake in block deal
 
 - Time: 2026-12-09 20:07 IST
 - Source: BusinessLine
@@ -99,9 +159,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 64e3d1246247
-- Second-order candidates: 
+- Second-order candidates: Winner: block-deal buyers taking the stake at a discount; Blackstone gets its exit. / Losers: none clear; Mphasis (MPHASIS) carried short-term overhang until the deal cleared. / Catalyst: surprise - pre-deal report, now completed; see note on alert 34e40c5324f4 (same event). / Thesis fit: none
 
-## 9. [6 HIGH] Maruti Interior Products Ltd: Adoption Of Unaudited Standalone And Consolidated Financial Results Of The Company For The Half Year Ended On 30Th September, 2026
+## 14. [6 HIGH] Maruti Interior Products Ltd: Adoption Of Unaudited Standalone And Consolidated Financial Results Of The Company For The Half Year Ended On 30Th September, 2026
 
 - Time: 2026-12-09 19:10 IST
 - Source: BSE announcements
@@ -111,9 +171,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 1849ca6608cc
-- Second-order candidates: 
+- Second-order candidates: False match: Maruti Interior Products Ltd is a small unrelated company, not Maruti Suzuki (MARUTI).
 
-## 10. [6 HIGH] A-One Steels India Limited: Acquisition of additional equity stake in Vanya Steels Private Limited, Subsidiary Company.
+## 15. [6 HIGH] A-One Steels India Limited: Acquisition of additional equity stake in Vanya Steels Private Limited, Subsidiary Company.
 
 - Time: 2026-12-09 19:07 IST
 - Source: NSE announcements
@@ -123,64 +183,4 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: c5032a76c172
-- Second-order candidates: 
-
-## 11. [6 HIGH] Aditya Infotech Limited: Acquisition of stake in ThroughTek Co., Ltd.
-
-- Time: 2026-12-09 17:22 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/CPPLUS_09122026171922_seintimation.pdf
-- Matched symbols: none
-- Keywords: stake sale, M&A
-- Thesis match: none
-- Score: 6
-- Alert id: 55c5427b2062
-- Second-order candidates: 
-
-## 12. [6 HIGH] Power Grid Corporation of India Limited: ISTS Scheme allotted to POWERGRID under Regulated Tariff Mechanism
-
-- Time: 2026-12-09 15:24 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/POWERGRID1_09122026152410_BSENSEReg30DT09122026LOI_Signed.pdf
-- Matched symbols: POWERGRID
-- Keywords: tariff
-- Thesis match: none
-- Score: 6
-- Alert id: 139d415c743f
-- Second-order candidates: 
-
-## 13. [6 HIGH] ETERNAL +6.0% vs previous close, volume 3.9x 20-day average (close 402.35, bar 2026-12-09)
-
-- Time: 2026-12-09 11:46 IST
-- Source: Yahoo quotes
-- Link: https://finance.yahoo.com/quote/ETERNAL.NS
-- Matched symbols: ETERNAL (moving today: ETERNAL)
-- Keywords: price move
-- Thesis match: none
-- Score: 6
-- Alert id: 1b5d92a72a7e
-- Second-order candidates: 
-
-## 14. [6 HIGH] Shriram Finance Limited: IDBI Trusteeship Services Limited has informed the exchange for Shriram Finance Limited regarding Security Cover Certificate of ISIN INE721A08CX6 for Q2 for the FY 2026-2027
-
-- Time: 2026-12-09 10:41 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/obj/latest/corporates/announcements/DT_DISCLOSURE/IDBITSL_09122026104118_Signed_Security_Cover_Certificate_SFL_Q2.pdf
-- Matched symbols: SHRIRAMFIN
-- Keywords: results
-- Thesis match: none
-- Score: 6
-- Alert id: 8e682b7a71a2
-- Second-order candidates: False match: routine quarterly debenture-trustee security cover certificate for Shriram Finance, a compliance filing with no business event.
-
-## 15. [6 HIGH] L&T Finance Limited: IDBI Trusteeship Services Limited has informed the exchange for L&T Finance Limited regarding Security Cover Certificate of ISIN INE027E07BM7 for Q2 for the FY 2026-2027
-
-- Time: 2026-12-09 10:33 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/obj/latest/corporates/announcements/DT_DISCLOSURE/IDBITSL_09122026103339_Signed_Security_Cover_Certificate_LFL_Q2.pdf
-- Matched symbols: LT
-- Keywords: results
-- Thesis match: none
-- Score: 6
-- Alert id: 98a757df7637
-- Second-order candidates: False match: routine quarterly debenture-trustee security cover certificate for L&T Finance, a compliance filing with no business event. Also matched to LT (Larsen & Toubro) only by the 'L&T' name; L&T Finance is a separate listed company.
+- Second-order candidates: Winner: A-One Steels (AONESTEELS) marginally, via tighter control of a subsidiary; no external beneficiary. / Losers: none clear; an intra-group stake increase moves no competitor. / Catalyst: surprise - small intra-group filing, immaterial to price. / Thesis fit: none
