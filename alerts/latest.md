@@ -1,11 +1,47 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-12-11 09:46 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
-Quotes: 54 symbols checked, 2 moving.
+Generated 2026-12-11 11:58 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
+Quotes: 54 symbols checked, 3 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
 
-## 1. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO as on December 10, 2026 is Rs. 13.7531.
+## 1. [8 HIGH] Auto stocks outperform; Eicher Motors hits new; Tata Motors PV, M&M gain 2%
+
+- Time: 2026-12-11 11:10 IST
+- Source: Business Standard
+- Link: https://www.business-standard.com/markets/news/auto-stocks-outperform-eicher-motors-hits-new-tata-motors-pv-m-m-gain-2-126121100281_1.html
+- Matched symbols: EICHERMOT, TMPV, M&M (moving today: TMPV)
+- Keywords: none
+- Thesis match: none
+- Score: 8
+- Alert id: 0ad0b16c6752
+- Second-order candidates: 
+
+## 2. [6 HIGH] Tata Motors Limited: a press release dated December 11, 2026, titled "Tata Motors Limited (formerly TML Commercial Vehicles Limited) to increase price of its Commercial Vehicles w.e.f. January 2027".
+
+- Time: 2026-12-11 11:09 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/corporate/TMLCOMMERCIAL_11122026110909_Pressrelease.pdf
+- Matched symbols: TMPV (moving today: TMPV)
+- Keywords: none
+- Thesis match: none
+- Score: 6
+- Alert id: 34622e814f51
+- Second-order candidates: 
+
+## 3. [6 HIGH] Tata Motors Ltd: Announcement under Regulation 30 (LODR)-Press Release / Media Release
+
+- Time: 2026-12-11 11:02 IST
+- Source: BSE announcements
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/6f1bf052-ae9c-49f1-91c4-351060eda98d.pdf
+- Matched symbols: TMPV (moving today: TMPV)
+- Keywords: none
+- Thesis match: none
+- Score: 6
+- Alert id: be2e5cd3c6b0
+- Second-order candidates: 
+
+## 4. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO as on December 10, 2026 is Rs. 13.7531.
 
 - Time: 2026-12-11 07:00 IST
 - Source: NSE announcements
@@ -15,9 +51,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 298b05a794d2
-- Second-order candidates: 
+- Second-order candidates: False match: mutual fund NAV notice (Reliance MF), not Reliance Industries; no listed-company catalyst.
 
-## 2. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO as on December 10, 2026 is Rs. 39.6879.
+## 5. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO as on December 10, 2026 is Rs. 39.6879.
 
 - Time: 2026-12-11 07:00 IST
 - Source: NSE announcements
@@ -27,9 +63,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 4ce31ea9cbe3
-- Second-order candidates: 
+- Second-order candidates: False match: mutual fund NAV notice (Reliance MF), not Reliance Industries; no listed-company catalyst.
 
-## 3. [6 HIGH] NBIS -9.9% vs previous close (close 90.23, bar 2026-12-10)
+## 6. [6 HIGH] NBIS -9.9% vs previous close (close 90.23, bar 2026-12-10)
 
 - Time: 2026-12-11 00:19 IST
 - Source: Yahoo quotes
@@ -39,9 +75,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: b713e2b5fbed
-- Second-order candidates: 
+- Second-order candidates: Winner: none clear; second straight large move after +8.2% on 12-09, so the stock is whipsawing rather than trending. / Losers: CoreWeave (CRWV) moves with it (-5.4% same bar); read-across is AI-cloud sentiment, not a company-specific fact. / Catalyst: unknown - no news found for 12-10; early-December weakness traced in press to a cut 2026 revenue outlook and 2026 capex raised to about $27B, so financing/capex worry is the likely backdrop. / Thesis fit: none
 
-## 4. [6 HIGH] ArisInfra Solutions Ltd: Announcement under Regulation 30 (LODR)-Acquisition
+## 7. [6 HIGH] ArisInfra Solutions Ltd: Announcement under Regulation 30 (LODR)-Acquisition
 
 - Time: 2026-12-10 22:03 IST
 - Source: BSE announcements
@@ -51,9 +87,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 64f4416736ad
-- Second-order candidates: 
+- Second-order candidates: Winner: ArisInfra (ARISINFRA) only if the target is material; size and target not visible in the alert (PDF filing, not readable from here). / Losers: none clear; small-cap filing, no identifiable competitor effect. / Catalyst: surprise - unscheduled acquisition filing, unverified materiality. / Thesis fit: none
 
-## 5. [6 HIGH] Kotak Mahindra Bank Ltd: Update On Acquisition By The Bank, Of The Non-Treasury Investments From Kotak Mahindra Investments Limited
+## 8. [6 HIGH] Kotak Mahindra Bank Ltd: Update On Acquisition By The Bank, Of The Non-Treasury Investments From Kotak Mahindra Investments Limited
 
 - Time: 2026-12-10 20:55 IST
 - Source: BSE announcements
@@ -63,81 +99,33 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 97a16e54f40c
+- Second-order candidates: Winner: none clear; this is an intra-group transfer between the bank and its own subsidiary, so no outside party gains. / Losers: none clear; no competitor is affected by an internal restructuring. / Catalyst: scheduled - completion step of an already-announced group consolidation, update only - little new information. / Thesis fit: none
+
+## 9. [5] Deal, Dosti and Disgorgement: Rs 2.62-crore price of an old friendship, SAT upholds SEBI insider trading order against former Wipro executive
+
+- Time: 2026-12-11 11:58 IST
+- Source: Moneycontrol
+- Link: https://www.moneycontrol.com/news/business/markets/deal-dosti-and-disgorgement-rs-2-62-crore-price-of-an-old-friendship-sat-upholds-sebi-insider-trading-order-against-former-wipro-executive-14101187.html
+- Matched symbols: WIPRO
+- Keywords: SEBI
+- Thesis match: none
+- Score: 5
+- Alert id: 79a57eb6d42b
 - Second-order candidates: 
 
-## 6. [6 HIGH] HB Portfolio Ltd: Announcement under Regulation 30 (LODR)-Acquisition
+## 10. [5] Tokyo Plast International Ltd: Disclosure Under Regulation 7(2) Of The Securities And Exchange Board Of India (Prohibition Of Insider Trading) Regulations, 2015 (''''SEBI PIT Regulations'''')
 
-- Time: 2026-12-10 11:12 IST
+- Time: 2026-12-11 11:49 IST
 - Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/58d84bb8-9d3c-4cb1-8f53-8ac7fd8ba889.pdf
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/60d869de-af8e-48e9-9a2c-6c5ef95b8f61.pdf
 - Matched symbols: none
-- Keywords: listing, SEBI, M&A
+- Keywords: SEBI, M&A
 - Thesis match: none
-- Score: 6
-- Alert id: 3bdc332b480a
-- Second-order candidates: Winner: HB Portfolio (HBPORTFOLIO) only if the deal is material; size and target not visible in the alert. / Losers: none clear; small-cap filing with no identifiable competitor effect. / Catalyst: surprise - unscheduled filing, likely immaterial to price. / Thesis fit: none
+- Score: 5
+- Alert id: 08e5fb0c830c
+- Second-order candidates: 
 
-## 7. [6 HIGH] Nephrocare Health Services Ltd: Announcement under Regulation 30 (LODR)-Memorandum of Understanding /Agreements
-
-- Time: 2026-12-10 10:45 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/f2e60d1e-21c3-4c95-b8b5-311772a75459.pdf
-- Matched symbols: none
-- Keywords: listing, SEBI, M&A
-- Thesis match: none
-- Score: 6
-- Alert id: f42f11db81aa
-- Second-order candidates: Winner: Nephrocare (NEPHROCARE) marginally; an MoU is non-binding and terms are not in the alert. / Losers: none clear; an MoU alone moves no competitor. / Catalyst: surprise - unscheduled MoU filing, immaterial until binding terms appear. / Thesis fit: none
-
-## 8. [6 HIGH] Hindalco Industries Limited: Novelis Inc. a wholly owned subsidiary announced entry into a Material Definitive Agreement by Novelis Corporation, its wholly owned subsidiary.
-
-- Time: 2026-12-10 09:58 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/HINDALCOIND_10122026095729_Novelis_8K_signed.pdf
-- Matched symbols: HINDALCO
-- Keywords: enters/launches business
-- Thesis match: none
-- Score: 6
-- Alert id: de89fce1626f
-- Second-order candidates: Winner: Hindalco (HINDALCO) via its Novelis subsidiary; terms not visible in the alert (filing is a PDF), so the mechanism is unconfirmed. / Losers: none clear; counterparty and deal type unknown without the 8-K text. / Catalyst: surprise - unscheduled 8-K filing; nature (financing, supply contract or capex) not verified. / Thesis fit: none
-
-## 9. [6 HIGH] Hindalco Industries Ltd: Novelis Inc., A Wholly Owned Subsidiary Announced Entry Into A Material Definitive Agreement By Novelis Corporation, Its Wholly Owned Subsidiary.
-
-- Time: 2026-12-10 09:54 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/1839f6c1-8ef3-47cd-b212-aaf7aee32091.pdf
-- Matched symbols: HINDALCO
-- Keywords: enters/launches business
-- Thesis match: none
-- Score: 6
-- Alert id: 6c2b6784d0e9
-- Second-order candidates: Winner: same event as alert de89fce1626f (duplicate of the NSE filing). / Losers: none clear; see note on de89fce1626f. / Catalyst: surprise - same filing, see de89fce1626f. / Thesis fit: none
-
-## 10. [6 HIGH] Mphasis shares fall 3% as 11.8% stake changes hands in Rs 5,545 crore block deal
-
-- Time: 2026-12-10 09:51 IST
-- Source: Moneycontrol
-- Link: https://www.moneycontrol.com/news/business/markets/mphasis-shares-fall-3-as-11-8-stake-changes-hands-in-rs-5-545-crore-block-deal-14100370.html
-- Matched symbols: none
-- Keywords: block deal, stake sale
-- Thesis match: none
-- Score: 6
-- Alert id: 34e40c5324f4
-- Second-order candidates: Winner: the block-deal buyers (institutions taking the stake at a discount); Blackstone gets its exit. Same event as alerts 14a53175523f and 64e3d1246247. / Losers: Mphasis (MPHASIS) short-term, because the overhang is cleared but the discount sets the price; listed IT mid-cap peers (COFORGE, PERSISTENT) are not hit by it directly. / Catalyst: surprise - promoter/PE stake sale, now completed; the overhang is resolved. / Thesis fit: none
-
-## 11. [6 HIGH] NBIS +8.2% vs previous close (close 100.11, bar 2026-12-09)
-
-- Time: 2026-12-10 09:51 IST
-- Source: Yahoo quotes
-- Link: https://finance.yahoo.com/quote/NBIS
-- Matched symbols: NBIS (moving today: NBIS)
-- Keywords: price move
-- Thesis match: none
-- Score: 6
-- Alert id: 1bef81d3806c
-- Second-order candidates: Winner: Nebius (NBIS); the cause is not clear. / Losers: none clear / Catalyst: unknown - no news found / Thesis fit: none
-
-## 12. [5] Nifty breaks 4-day winning streak as US Fed’s hawkish outlook & IT sell-off weigh; Reliance, JSW Steel top losers
+## 11. [5] Nifty breaks 4-day winning streak as US Fed’s hawkish outlook & IT sell-off weigh; Reliance, JSW Steel top losers
 
 - Time: 2026-12-10 17:47 IST
 - Source: BusinessLine
@@ -149,7 +137,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 6e6626ab6f0f
 - Second-order candidates: 
 
-## 13. [5] Kotak Nifty Bank ETF: the Net Asset Value (per unit) of Kotak Mahindra MF - Kotak Banking ETF - Dividend Payout Option as on December 09, 2026 is Rs. 66.8008.
+## 12. [5] Kotak Nifty Bank ETF: the Net Asset Value (per unit) of Kotak Mahindra MF - Kotak Banking ETF - Dividend Payout Option as on December 09, 2026 is Rs. 66.8008.
 
 - Time: 2026-12-10 13:02 IST
 - Source: NSE announcements
@@ -161,26 +149,38 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 28a603d934f6
 - Second-order candidates: 
 
-## 14. [4] SBI Mutual Fund - SBI NIFTY 1D Rate Liquid ETF - Growth: the Net Asset Value (per unit) of SBI Mutual Fund - SBI NIFTY 1D Rate Liquid ETF - Growth as on December 10, 2026 is Rs. 1068.9383.
+## 13. [4] TMPV +4.3% vs previous close (close 269.0, bar 2026-12-11)
 
-- Time: 2026-12-11 07:00 IST
-- Source: NSE announcements
-- Link: 
-- Matched symbols: SBIN
-- Keywords: none
+- Time: 2026-12-11 11:58 IST
+- Source: Yahoo quotes
+- Link: https://finance.yahoo.com/quote/TMPV.NS
+- Matched symbols: TMPV (moving today: TMPV)
+- Keywords: price move
 - Thesis match: none
 - Score: 4
-- Alert id: 4250172d4b52
+- Alert id: 7f6520f2f7a1
 - Second-order candidates: 
 
-## 15. [4] SBI Mutual Fund - SBI BSE PSU Bank ETF: the Net Asset Value (per unit) of SBI Mutual Fund - SBI BSE PSU Bank ETF as on December 10, 2026 is Rs. 57.1535.
+## 14. [4] Reliance Industries Limited: Update to disclosure dated March 4, 2025 on the KG D6 Gas Migration Claims against RelianceIndustries Limited (RIL) by Government of India (GoI)
 
-- Time: 2026-12-11 07:00 IST
+- Time: 2026-12-11 11:57 IST
 - Source: NSE announcements
-- Link: 
-- Matched symbols: SBIN
+- Link: https://nsearchives.nseindia.in/corporate/kavinavora_11122026115709_SE_11122026Reg30_signed.pdf
+- Matched symbols: RELIANCE
 - Keywords: none
 - Thesis match: none
 - Score: 4
-- Alert id: 4496b259bb2c
+- Alert id: 636a59c71bca
+- Second-order candidates: 
+
+## 15. [4] Reliance Industries Ltd: Update To Disclosure Dated March 4, 2025 On The KG D6 - Gas Migration Claims Against Reliance Industries Limited (RIL) By Government Of India (Goi)
+
+- Time: 2026-12-11 11:53 IST
+- Source: BSE announcements
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/6484253b-0cdd-4b16-9a52-2ae19f537b6e.pdf
+- Matched symbols: RELIANCE
+- Keywords: none
+- Thesis match: none
+- Score: 4
+- Alert id: 5d14b4e73d2a
 - Second-order candidates: 
