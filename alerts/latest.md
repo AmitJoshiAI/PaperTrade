@@ -1,186 +1,186 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-12-12 02:15 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
+Generated 2026-12-14 09:46 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
 Quotes: 54 symbols checked, 3 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
 
-## 1. [8 HIGH] Auto stocks outperform; Eicher Motors hits new; Tata Motors PV, M&M gain 2%
+## 1. [7 HIGH] L&T Technology Services Ltd: Announcement under Regulation 30 (LODR)-Credit Rating
 
-- Time: 2026-12-11 11:10 IST
-- Source: Business Standard
-- Link: https://www.business-standard.com/markets/news/auto-stocks-outperform-eicher-motors-hits-new-tata-motors-pv-m-m-gain-2-126121100281_1.html
-- Matched symbols: EICHERMOT, TMPV, M&M (moving today: TMPV)
-- Keywords: none
+- Time: 2026-12-13 22:45 IST
+- Source: BSE announcements
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/3efde335-9a22-4cee-920d-fb093f478807.pdf
+- Matched symbols: LT
+- Keywords: SEBI, rating
 - Thesis match: none
-- Score: 8
-- Alert id: 0ad0b16c6752
-- Second-order candidates: Winner: Sector round-up of auto strength (Eicher at a fresh high, TMPV and M&M up about 2%); no single company event behind it. / Losers: none clear / Catalyst: unknown - round-up of price moves, no scheduled or surprise trigger named in the headline / Thesis fit: none (round-up, no thesis drafted)
+- Score: 7
+- Alert id: e8c18f7a1f03
+- Second-order candidates: 
 
-## 2. [6 HIGH] Infosys, HCL Tech, TCS among top Nifty losers: IT stocks fall despite market rebound; H-1B rules, US Fed weigh
+## 2. [6 HIGH] Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?
 
-- Time: 2026-12-12 01:30 IST
+- Time: 2026-12-14 09:46 IST
 - Source: Moneycontrol
-- Link: https://www.moneycontrol.com/news/business/markets/infosys-hcl-tech-tcs-among-top-nifty-losers-it-stocks-fall-despite-market-rebound-h-1b-rules-us-fed-weigh-14101787.html
-- Matched symbols: HCLTECH, INFY, TCS
+- Link: https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html
+- Matched symbols: INDIGO, AXISBANK
 - Keywords: none
 - Thesis match: none
 - Score: 6
-- Alert id: 59e57ad94c67
+- Alert id: c0eaf22b011f
 - Second-order candidates: 
 
-## 3. [6 HIGH] Top Nifty laggards of 2026: Infosys, HDFC Bank and 8 others that weighed on the index. See the full list
+## 3. [5] Sun Pharma stock rises 3%, top Nifty gainer after $11.75 billion Organon acquisition; Nomura eyes synergy gains
 
-- Time: 2026-12-11 14:26 IST
-- Source: ET Markets
-- Link: https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-laggards-of-2026-infosys-hdfc-bank-and-8-others-that-weighed-on-the-index-see-the-full-list/slideshow/136649745.cms
-- Matched symbols: HDFCBANK, INFY
-- Keywords: none
-- Thesis match: none
-- Score: 6
-- Alert id: ff3444fe067e
-- Second-order candidates: 
-
-## 4. [6 HIGH] Tech Mahindra Limited: Acquisition of to be incorporated companies
-
-- Time: 2026-12-11 13:21 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_2421_WebXMLFile_20261211_132107854.xml
-- Matched symbols: TECHM
+- Time: 2026-12-14 09:46 IST
+- Source: Moneycontrol
+- Link: https://www.moneycontrol.com/news/business/markets/sun-pharma-stock-rises-3-top-nifty-gainer-after-11-75-billion-organon-acquisition-nomura-eyes-synergy-gains-14102980.html
+- Matched symbols: SUNPHARMA
 - Keywords: M&A
 - Thesis match: none
-- Score: 6
-- Alert id: 97b8fb9d1e56
-- Second-order candidates: Winner: none clear; a filing about setting up new group entities (restructuring), with no named target, price or customer, so no outside party benefits. / Losers: none clear / Catalyst: surprise - routine corporate-structure filing, no dated follow-up event identified from the XML title alone. / Thesis fit: none
-
-## 5. [6 HIGH] Bhavnagar Municipal Corporation: SBI CAP TRUSTEE COMPANY LIMITED has informed the exchange for Bhavnagar Municipal Corporation regarding Security Cover Certificate of ISIN INE2EGM24012 for Q2 for the FY 2026-2027
-
-- Time: 2026-12-11 12:56 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/obj/latest/corporates/announcements/DT_DISCLOSURE/SBICTSL_11122026125643_BMC.pdf
-- Matched symbols: SBIN
-- Keywords: results
-- Thesis match: none
-- Score: 6
-- Alert id: 5419e25b1780
-- Second-order candidates: False match: a trustee's quarterly security-cover certificate for a municipal bond, matched to SBIN only because of the "SBI CAP" name; SBI Bank is not involved.
-
-## 6. [6 HIGH] Auto stocks outperform; Eicher Motors hits new high; TaMo PV, M&M gain 2%
-
-- Time: 2026-12-11 11:10 IST
-- Source: Business Standard
-- Link: https://www.business-standard.com/markets/news/auto-stocks-outperform-eicher-motors-hits-new-tata-motors-pv-m-m-gain-2-126121100281_1.html
-- Matched symbols: EICHERMOT, M&M
-- Keywords: none
-- Thesis match: none
-- Score: 6
-- Alert id: 42fef10c743e
-- Second-order candidates: False match: same Business Standard round-up already noted under 0ad0b16c6752; no separate note.
-
-## 7. [6 HIGH] Tata Motors Limited: a press release dated December 11, 2026, titled "Tata Motors Limited (formerly TML Commercial Vehicles Limited) to increase price of its Commercial Vehicles w.e.f. January 2027".
-
-- Time: 2026-12-11 11:09 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/TMLCOMMERCIAL_11122026110909_Pressrelease.pdf
-- Matched symbols: TMPV (moving today: TMPV)
-- Keywords: none
-- Thesis match: none
-- Score: 6
-- Alert id: 34622e814f51
-- Second-order candidates: Winner: The commercial-vehicle entity itself, which passes through input costs and protects margin; the January effective date may also pull some fleet orders into December. / Losers: Fleet and logistics operators who buy trucks and buses (cost up; no clean listed loser). Weak read-across to Ashok Leyland (ASHOKLEY) and Eicher/VECV (EICHERMOT) only if they do not follow with their own hikes and lose share. The scanner matched TMPV (passenger vehicles), which is a different listed entity after the demerger. / Catalyst: scheduled - price increase takes effect January 2027; December orders and January volumes are the checkpoints. / Thesis fit: none
-
-## 8. [6 HIGH] Tata Motors Ltd: Announcement under Regulation 30 (LODR)-Press Release / Media Release
-
-- Time: 2026-12-11 11:02 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/6f1bf052-ae9c-49f1-91c4-351060eda98d.pdf
-- Matched symbols: TMPV (moving today: TMPV)
-- Keywords: none
-- Thesis match: none
-- Score: 6
-- Alert id: be2e5cd3c6b0
-- Second-order candidates: False match: BSE copy of the same Tata Motors CV price-hike press release (see [34622e814f51]); symbol match to TMPV is the passenger-vehicle company, not the CV business.
-
-## 9. [6 HIGH] Stock Market Live Highlights: Sensex rallies 765 pts, Nifty ends above 25,900; TMPV, IndiGo jump up to 3%
-
-- Time: 2026-12-11 07:17 IST
-- Source: ET Markets
-- Link: https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-group-adani-green-share-price-11-december-2026/liveblog/136640386.cms
-- Matched symbols: INDIGO, TMPV
-- Keywords: none
-- Thesis match: none
-- Score: 6
-- Alert id: 7bc9f5890e82
+- Score: 5
+- Alert id: d8b7315a12f9
 - Second-order candidates: 
 
-## 10. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO as on December 10, 2026 is Rs. 13.7531.
+## 4. [4] Daily Voice: Consumption, capex sectors offer better earnings visibility in H2, says Riddhiman Jain
 
-- Time: 2026-12-11 07:00 IST
-- Source: NSE announcements
-- Link: 
-- Matched symbols: RELIANCE
-- Keywords: results
+- Time: 2026-12-14 09:46 IST
+- Source: Moneycontrol
+- Link: https://www.moneycontrol.com/news/business/markets/daily-voice-consumption-capex-sectors-offer-better-earnings-visibility-in-h2-says-riddhiman-jain-14102850.html
+- Matched symbols: none
+- Keywords: results, capex
 - Thesis match: none
-- Score: 6
-- Alert id: 298b05a794d2
-- Second-order candidates: False match: mutual fund NAV notice (Reliance MF), not Reliance Industries; no listed-company catalyst.
+- Score: 4
+- Alert id: b15e0ddb81d5
+- Second-order candidates: 
 
-## 11. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO as on December 10, 2026 is Rs. 39.6879.
+## 5. [4] META +5.8% vs previous close (close 687.34, bar 2026-12-11)
 
-- Time: 2026-12-11 07:00 IST
-- Source: NSE announcements
-- Link: 
-- Matched symbols: RELIANCE
-- Keywords: results
-- Thesis match: none
-- Score: 6
-- Alert id: 4ce31ea9cbe3
-- Second-order candidates: False match: mutual fund NAV notice (Reliance MF), not Reliance Industries; no listed-company catalyst.
-
-## 12. [5] Meta soars in a tough week for the market. What's going right there
-
-- Time: 2026-12-12 00:53 IST
-- Source: CNBC top news
-- Link: https://www.cnbc.com/investingclub/2026/12/11/meta-soars-in-a-tough-week-for-the-market-whats-going-right-there.html
+- Time: 2026-12-14 09:46 IST
+- Source: Yahoo quotes
+- Link: https://finance.yahoo.com/quote/META
 - Matched symbols: META (moving today: META)
-- Keywords: none
+- Keywords: price move
 - Thesis match: none
-- Score: 5
-- Alert id: 02be03061f05
+- Score: 4
+- Alert id: 0fdd1f6b4fec
 - Second-order candidates: 
 
-## 13. [5] Stocks making the biggest moves Friday: Broadcom, United Airlines, CoreWeave, Principal Financial & more
+## 6. [4] CRWV -7.2% vs previous close (close 40.75, bar 2026-12-11)
 
-- Time: 2026-12-11 23:52 IST
-- Source: CNBC top news
-- Link: https://www.cnbc.com/2026/12/11/stocks-moving-the-most-today-live-updates.html
+- Time: 2026-12-14 09:46 IST
+- Source: Yahoo quotes
+- Link: https://finance.yahoo.com/quote/CRWV
 - Matched symbols: CRWV (moving today: CRWV)
-- Keywords: none
+- Keywords: price move
 - Thesis match: none
-- Score: 5
-- Alert id: 151ecf9ba967
+- Score: 4
+- Alert id: 80b96d6341ca
 - Second-order candidates: 
 
-## 14. [5] The CoreWeave panic is overdone. Here's why
+## 7. [4] NBIS -6.6% vs previous close (close 84.29, bar 2026-12-11)
 
-- Time: 2026-12-11 22:51 IST
-- Source: CNBC top news
-- Link: https://www.cnbc.com/2026/12/11/the-coreweave-panic-is-overdone-heres-why.html
-- Matched symbols: CRWV (moving today: CRWV)
-- Keywords: none
+- Time: 2026-12-14 09:46 IST
+- Source: Yahoo quotes
+- Link: https://finance.yahoo.com/quote/NBIS
+- Matched symbols: NBIS (moving today: NBIS)
+- Keywords: price move
 - Thesis match: none
-- Score: 5
-- Alert id: 690b2ece8b3f
+- Score: 4
+- Alert id: 5ba0f041bfd9
 - Second-order candidates: 
 
-## 15. [5] Kotak Nifty Bank ETF: the Net Asset Value (per unit) of Kotak Mahindra MF - Kotak Banking ETF - Dividend Payout Option as on December 10, 2026 is Rs. 66.3575.
+## 8. [4] Aurionpro Solutions Ltd: Announcement under Regulation 30 (LODR)-Press Release / Media Release
 
-- Time: 2026-12-11 12:47 IST
+- Time: 2026-12-14 09:02 IST
+- Source: BSE announcements
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/2006b93a-d3b0-44de-9c29-ab736f481f3a.pdf
+- Matched symbols: none
+- Keywords: order win
+- Thesis match: none
+- Score: 4
+- Alert id: 01a84e963ba7
+- Second-order candidates: 
+
+## 9. [4] Aurionpro Solutions Limited: a press release dated December 14, 2026, titled "Aurionpro Secures US$7 Million Order from a Leading Southeast Asian Bank to Transform its Corporate Banking Platform.".
+
+- Time: 2026-12-14 08:58 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/corporate/AURIONPRO_14122026085807_SE.pdf
+- Matched symbols: none
+- Keywords: order win
+- Thesis match: none
+- Score: 4
+- Alert id: c059d9d36ec1
+- Second-order candidates: 
+
+## 10. [4] L&T Technology Services Ltd: Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS
+
+- Time: 2026-12-13 19:45 IST
+- Source: BSE announcements
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/db3e3247-f9a3-4ca5-92b8-ffbbf6cb225b.pdf
+- Matched symbols: LT
+- Keywords: none
+- Thesis match: none
+- Score: 4
+- Alert id: 3a57878a4b03
+- Second-order candidates: 
+
+## 11. [3] Shah Investor's Home Limited: The Exchange has sought clarification from Shah Investor's Home Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.
+
+- Time: 2026-12-14 09:43 IST
 - Source: NSE announcements
 - Link: 
-- Matched symbols: KOTAKBANK
-- Keywords: dividend
+- Matched symbols: none
+- Keywords: results
 - Thesis match: none
-- Score: 5
-- Alert id: fa384b8a472d
+- Score: 3
+- Alert id: 2b535ba7917d
+- Second-order candidates: 
+
+## 12. [3] Gujarat Apollo Industries Limited: The Exchange has sought clarification from Gujarat Apollo Industries Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.
+
+- Time: 2026-12-14 09:40 IST
+- Source: NSE announcements
+- Link: 
+- Matched symbols: none
+- Keywords: results
+- Thesis match: none
+- Score: 3
+- Alert id: 1ed40aece3a2
+- Second-order candidates: 
+
+## 13. [3] Vikram Solar Limited: The Exchange has sought clarification from Vikram Solar Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.
+
+- Time: 2026-12-14 09:38 IST
+- Source: NSE announcements
+- Link: 
+- Matched symbols: none
+- Keywords: results
+- Thesis match: none
+- Score: 3
+- Alert id: 100e79ade3e1
+- Second-order candidates: 
+
+## 14. [3] Virtual Galaxy Infotech Limited: a press release dated December 14, 2026, titled "Intimation of Press Release Launch of NEXIVAULT, a New Data Protection Product ".
+
+- Time: 2026-12-14 09:35 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/corporate/VIRTUAL_14122026093258_Intimation_of_Press_Release__1_.pdf
+- Matched symbols: none
+- Keywords: enters/launches business
+- Thesis match: none
+- Score: 3
+- Alert id: f4b32a956ffa
+- Second-order candidates: 
+
+## 15. [3] Easy Trip Planners Limited: The Exchange has sought clarification from Easy Trip Planners Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.
+
+- Time: 2026-12-14 09:33 IST
+- Source: NSE announcements
+- Link: 
+- Matched symbols: none
+- Keywords: results
+- Thesis match: none
+- Score: 3
+- Alert id: 576b43ef2baf
 - Second-order candidates: 
