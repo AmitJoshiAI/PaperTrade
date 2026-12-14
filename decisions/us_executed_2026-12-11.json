@@ -1,0 +1,118 @@
+[
+  {
+    "order": {
+      "action": "CLOSE",
+      "position": "EEM:2026-12-18:P49:S",
+      "decision_date": "2026-12-10",
+      "reason": "event-trade exit per rule (EEM condor, FOMC 9 Dec / CPI 10 Dec cluster): US CPI 10 Dec has printed, close all four legs at the first US open after it (strategist 5 Dec item 3). EEM 59.00 sits 0.50 under the short 59.5 call with 9 days to expiry; never run a short to expiry. Shorts first. Model marks, so P&L is an estimate."
+    },
+    "status": "filled",
+    "detail": "closed 1 lot(s) of EEM:2026-12-18:P49:S @ 0.00 (MODEL, not a quote: Black-Scholes on the IV 41.98% backed out of 5 near-the-money last trade(s) of the 2026-12-11 session (no bid/ask: US pre-market), spot 57.30 (2026-12-11), r 4%, T 7/365 (EEM261218P00049000)); realised 38.66",
+    "fill": {
+      "date": "2026-12-11",
+      "position": "EEM:2026-12-18:P49:S",
+      "underlying": "EEM",
+      "instrument": "EEM 2026-12-18 49 PUT",
+      "action": "CLOSE",
+      "side": "BUY",
+      "lots": 1,
+      "units": 100,
+      "price": 0.0032,
+      "notional": 0.32,
+      "charges": 0.0,
+      "margin": 100.0,
+      "cash_change": 99.68,
+      "realised_pnl": 38.66,
+      "pricing": "MODEL, not a quote: Black-Scholes on the IV 41.98% backed out of 5 near-the-money last trade(s) of the 2026-12-11 session (no bid/ask: US pre-market), spot 57.30 (2026-12-11), r 4%, T 7/365 (EEM261218P00049000)",
+      "label": "model (BS on IV implied by last trades)",
+      "reason": "event-trade exit per rule (EEM condor, FOMC 9 Dec / CPI 10 Dec cluster): US CPI 10 Dec has printed, close all four legs at the first US open after it (strategist 5 Dec item 3). EEM 59.00 sits 0.50 under the short 59.5 call with 9 days to expiry; never run a short to expiry. Shorts first. Model marks, so P&L is an estimate."
+    }
+  },
+  {
+    "order": {
+      "action": "CLOSE",
+      "position": "EEM:2026-12-18:C59.5:S",
+      "decision_date": "2026-12-10",
+      "reason": "event-trade exit per rule (EEM condor, FOMC 9 Dec / CPI 10 Dec cluster): US CPI 10 Dec has printed, close all four legs at the first US open after it (strategist 5 Dec item 3). EEM 59.00 sits 0.50 under the short 59.5 call with 9 days to expiry; never run a short to expiry. Shorts first. Model marks, so P&L is an estimate."
+    },
+    "status": "filled",
+    "detail": "closed 1 lot(s) of EEM:2026-12-18:C59.5:S @ 0.54 (MODEL, not a quote: Black-Scholes on the IV 41.98% backed out of 5 near-the-money last trade(s) of the 2026-12-11 session (no bid/ask: US pre-market), spot 57.30 (2026-12-11), r 4%, T 7/365 (EEM261218C00059500)); realised 24.44",
+    "fill": {
+      "date": "2026-12-11",
+      "position": "EEM:2026-12-18:C59.5:S",
+      "underlying": "EEM",
+      "instrument": "EEM 2026-12-18 59.5 CALL",
+      "action": "CLOSE",
+      "side": "BUY",
+      "lots": 1,
+      "units": 100,
+      "price": 0.5404,
+      "notional": 54.04,
+      "charges": 0.0,
+      "margin": 50.0,
+      "cash_change": -4.04,
+      "realised_pnl": 24.44,
+      "pricing": "MODEL, not a quote: Black-Scholes on the IV 41.98% backed out of 5 near-the-money last trade(s) of the 2026-12-11 session (no bid/ask: US pre-market), spot 57.30 (2026-12-11), r 4%, T 7/365 (EEM261218C00059500)",
+      "label": "model (BS on IV implied by last trades)",
+      "reason": "event-trade exit per rule (EEM condor, FOMC 9 Dec / CPI 10 Dec cluster): US CPI 10 Dec has printed, close all four legs at the first US open after it (strategist 5 Dec item 3). EEM 59.00 sits 0.50 under the short 59.5 call with 9 days to expiry; never run a short to expiry. Shorts first. Model marks, so P&L is an estimate."
+    }
+  },
+  {
+    "order": {
+      "action": "CLOSE",
+      "position": "EEM:2026-12-18:P48:L",
+      "decision_date": "2026-12-10",
+      "reason": "event-trade exit per rule (EEM condor, FOMC 9 Dec / CPI 10 Dec cluster): US CPI 10 Dec has printed, close all four legs at the first US open after it (strategist 5 Dec item 3). EEM 59.00 sits 0.50 under the short 59.5 call with 9 days to expiry; never run a short to expiry. Shorts first. Model marks, so P&L is an estimate."
+    },
+    "status": "filled",
+    "detail": "closed 1 lot(s) of EEM:2026-12-18:P48:L @ 0.00 (MODEL, not a quote: Black-Scholes on the IV 41.98% backed out of 5 near-the-money last trade(s) of the 2026-12-11 session (no bid/ask: US pre-market), spot 57.30 (2026-12-11), r 4%, T 7/365 (EEM261218P00048000)); realised -25.43",
+    "fill": {
+      "date": "2026-12-11",
+      "position": "EEM:2026-12-18:P48:L",
+      "underlying": "EEM",
+      "instrument": "EEM 2026-12-18 48 PUT",
+      "action": "CLOSE",
+      "side": "SELL",
+      "lots": 1,
+      "units": 100,
+      "price": 0.0009,
+      "notional": 0.09,
+      "charges": 0.02,
+      "margin": 0.0,
+      "cash_change": 0.07,
+      "realised_pnl": -25.43,
+      "pricing": "MODEL, not a quote: Black-Scholes on the IV 41.98% backed out of 5 near-the-money last trade(s) of the 2026-12-11 session (no bid/ask: US pre-market), spot 57.30 (2026-12-11), r 4%, T 7/365 (EEM261218P00048000)",
+      "label": "model (BS on IV implied by last trades)",
+      "reason": "event-trade exit per rule (EEM condor, FOMC 9 Dec / CPI 10 Dec cluster): US CPI 10 Dec has printed, close all four legs at the first US open after it (strategist 5 Dec item 3). EEM 59.00 sits 0.50 under the short 59.5 call with 9 days to expiry; never run a short to expiry. Shorts first. Model marks, so P&L is an estimate."
+    }
+  },
+  {
+    "order": {
+      "action": "CLOSE",
+      "position": "EEM:2026-12-18:C60:L",
+      "decision_date": "2026-12-10",
+      "reason": "event-trade exit per rule (EEM condor, FOMC 9 Dec / CPI 10 Dec cluster): US CPI 10 Dec has printed, close all four legs at the first US open after it (strategist 5 Dec item 3). EEM 59.00 sits 0.50 under the short 59.5 call with 9 days to expiry; never run a short to expiry. Shorts first. Model marks, so P&L is an estimate."
+    },
+    "status": "filled",
+    "detail": "closed 1 lot(s) of EEM:2026-12-18:C60:L @ 0.42 (MODEL, not a quote: Black-Scholes on the IV 41.98% backed out of 5 near-the-money last trade(s) of the 2026-12-11 session (no bid/ask: US pre-market), spot 57.30 (2026-12-11), r 4%, T 7/365 (EEM261218C00060000)); realised -22.52",
+    "fill": {
+      "date": "2026-12-11",
+      "position": "EEM:2026-12-18:C60:L",
+      "underlying": "EEM",
+      "instrument": "EEM 2026-12-18 60 CALL",
+      "action": "CLOSE",
+      "side": "SELL",
+      "lots": 1,
+      "units": 100,
+      "price": 0.425,
+      "notional": 42.5,
+      "charges": 0.02,
+      "margin": 0.0,
+      "cash_change": 42.48,
+      "realised_pnl": -22.52,
+      "pricing": "MODEL, not a quote: Black-Scholes on the IV 41.98% backed out of 5 near-the-money last trade(s) of the 2026-12-11 session (no bid/ask: US pre-market), spot 57.30 (2026-12-11), r 4%, T 7/365 (EEM261218C00060000)",
+      "label": "model (BS on IV implied by last trades)",
+      "reason": "event-trade exit per rule (EEM condor, FOMC 9 Dec / CPI 10 Dec cluster): US CPI 10 Dec has printed, close all four legs at the first US open after it (strategist 5 Dec item 3). EEM 59.00 sits 0.50 under the short 59.5 call with 9 days to expiry; never run a short to expiry. Shorts first. Model marks, so P&L is an estimate."
+    }
+  }
+]
