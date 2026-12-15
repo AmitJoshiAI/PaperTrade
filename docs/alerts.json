@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T13:47+05:30",
+ "generated_at": "2026-12-16T05:13+05:30",
  "feeds": [
   {
    "id": "nse",
    "name": "NSE announcements",
    "ok": true,
-   "items": 640,
+   "items": 3,
    "error": null,
    "optional": false,
    "seconds": 0.5
@@ -17,18 +17,18 @@
    "items": 3,
    "error": null,
    "optional": false,
-   "seconds": 0.4
+   "seconds": 0.6
   },
   {
    "id": "bse",
    "name": "BSE announcements",
    "ok": true,
-   "items": 100,
+   "items": 52,
    "error": null,
    "optional": false,
    "path": "cffi_api",
    "skipped": [],
-   "seconds": 1.2
+   "seconds": 1.8
   },
   {
    "id": "et_markets",
@@ -53,9 +53,9 @@
    "name": "Business Standard",
    "ok": false,
    "items": 0,
-   "error": "ParseError: not well-formed (invalid token): line 41, column 27",
+   "error": "ParseError: not well-formed (invalid token): line 227, column 27",
    "optional": false,
-   "seconds": 0.1
+   "seconds": 0.3
   },
   {
    "id": "bl_markets",
@@ -77,7 +77,7 @@
    "skipped": [
     "curl_cffi RSS: ValueError: RSS stale (newest item 2024-04-23)"
    ],
-   "seconds": 2.6
+   "seconds": 1.0
   },
   {
    "id": "cnbc",
@@ -90,15 +90,929 @@
   }
  ],
  "optional_unavailable": [],
- "quotes_checked": 53,
+ "quotes_checked": 54,
  "movers": 1,
  "quotes_error": null,
- "new_alerts": 77,
+ "new_alerts": 44,
  "high_score": 6,
- "seconds": 4.5,
+ "seconds": 5.4,
  "theses": [],
  "watchlist_size": 54,
  "alerts": [
+  {
+   "id": "576ddc5267c9",
+   "kind": "news",
+   "time": null,
+   "source": "Moneycontrol",
+   "headline": "Ananya Birla-led Svatantra Microfin raises Rs 631 crore from anchor investors ahead of December 16 IPO",
+   "summary": "Svatantra Microfin IPO | The Rs 2,115-crore public issue will open for subscription on December 16, with a price band of Rs 104-110 per share. The issue will close on December 18.",
+   "link": "https://www.moneycontrol.com/news/business/ipo/ananya-birla-led-svatantra-microfin-raises-rs-631-crore-from-anchor-investors-ahead-of-december-16-ipo-14104744.html",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "IPO"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "04172d712686",
+   "kind": "news",
+   "time": null,
+   "source": "Moneycontrol",
+   "headline": "Bulk Deals: Vijay Kedia buys 2.9% stake in Bajaj Healthcare; Alpha Alternatives acquires 1.72% in Yatra Online",
+   "summary": "Following the transactions, Bajaj Healthcare shares rallied 8.26 percent to Rs 414.05, extending the previous session's 12.04 percent surge. The gains were accompanied by high trading volumes.",
+   "link": "https://www.moneycontrol.com/news/business/markets/bulk-deals-vijay-kedia-buys-2-9-stake-in-bajaj-healthcare-alpha-alternatives-acquires-1-72-in-yatra-online-14104730.html",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "block deal",
+    "stake sale",
+    "M&A"
+   ],
+   "moving": [],
+   "score": 6,
+   "high": true,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "7deaf5f7b28a",
+   "kind": "news",
+   "time": null,
+   "source": "Moneycontrol",
+   "headline": "Sillverton Industries raises over Rs 127 crore via anchor book ahead of IPO",
+   "summary": "Sillverton Industries IPO | The company is set to open its Rs 425-crore initial public offering for public subscription on December 16 and close on December 18.",
+   "link": "https://www.moneycontrol.com/news/business/ipo/sillverton-industries-raises-over-rs-127-crore-via-anchor-book-ahead-of-ipo-14104650.html",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "IPO"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "50dbe123aa07",
+   "kind": "news",
+   "time": null,
+   "source": "Moneycontrol",
+   "headline": "NDR InvIT Trust fixes IPO price band at Rs 144-145 per unit; issue to open on December 18",
+   "summary": "NDR InvIT Trust will open its IPO for subscription on December 18 and close on December 22, while the anchor book will open for a day on December 17.",
+   "link": "https://www.moneycontrol.com/news/business/ipo/ndr-invit-trust-fixes-ipo-price-band-at-rs-144-145-per-unit-issue-to-open-on-december-18-14104643.html",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "IPO"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "d6f92bf67508",
+   "kind": "news",
+   "time": null,
+   "source": "Moneycontrol",
+   "headline": "Mutual fund CEOs, top executives get relief as SEBI eases AMC remuneration disclosure norms",
+   "summary": "New framework replaces individual-level disclosures with consolidated remuneration data",
+   "link": "https://www.moneycontrol.com/news/business/markets/mutual-fund-ceos-top-executives-get-relief-as-sebi-eases-amc-remuneration-disclosure-norms-14104648.html",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "SEBI"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "d7169e4745a7",
+   "kind": "news",
+   "time": null,
+   "source": "Moneycontrol",
+   "headline": "Nasdaq futures rise 0.5% after better-than-expected results from Oracle",
+   "summary": "In Asian markets, South Korea's Kospi, Japan's Nikkei 225, Shanghai's SSE Composite index and Hong Kong's Hang Seng index ended lower.",
+   "link": "https://www.moneycontrol.com/news/business/markets/nasdaq-futures-rise-to-0-5-after-better-than-expected-results-from-oracle-14104614.html",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "4f4a369b5a25",
+   "kind": "news",
+   "time": null,
+   "source": "Moneycontrol",
+   "headline": "Prasaditya ARC files draft papers with SEBI for Rs 500-crore IPO",
+   "summary": "Prasaditya ARC IPO | The public issue comprises entirely a fresh issue of shares, with no offer-for-sale component.",
+   "link": "https://www.moneycontrol.com/news/business/ipo/prasaditya-arc-files-draft-papers-with-sebi-for-rs-500-crore-ipo-14104529.html",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "IPO",
+    "SEBI"
+   ],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "864f0b45adc1",
+   "kind": "news",
+   "time": null,
+   "source": "Moneycontrol",
+   "headline": "Atomberg IPO draws 133x subscription on final day; allotment likely tomorrow",
+   "summary": "Atomberg shares will make their market debut on December 18.",
+   "link": "https://www.moneycontrol.com/news/business/ipo/atomberg-ipo-sees-bumper-demand-on-final-day-of-bidding-subscribed-over-37-times-so-far-14104275.html",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "IPO"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "c05ff752ffd8",
+   "kind": "price",
+   "time": "2026-12-16T05:13+05:30",
+   "source": "Yahoo quotes",
+   "headline": "CRWV +4.3% vs previous close (close 41.24, bar 2026-12-15)",
+   "summary": "Headlines this run: CoreWeave CDS spread jumps 34 bps to 1,293 as AI debt concerns persist; Oracle, Broadcom spreads narrow",
+   "link": "https://finance.yahoo.com/quote/CRWV",
+   "symbols": [
+    "CRWV"
+   ],
+   "symbol_keys": [
+    "US:CRWV"
+   ],
+   "keywords": [
+    "price move"
+   ],
+   "moving": [
+    "CRWV"
+   ],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "change_pct": 4.27,
+   "volume_x": 0.91,
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "7e13db6b65a5",
+   "kind": "news",
+   "time": "2026-12-16T04:46+05:30",
+   "source": "CNBC top news",
+   "headline": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
+   "summary": "UnitedHealth issued its 2027 guidance ahead of an investor day on Wednesday.",
+   "link": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "guidance"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "9c3e4efd7e25",
+   "kind": "news",
+   "time": "2026-12-16T01:55+05:30",
+   "source": "CNBC top news",
+   "headline": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
+   "summary": "The platform has listed perpetual futures on 55 stocks, including JPMorgan, McDonald's, Berkshire Hathaway, Nvidia and Apple.",
+   "link": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "enters/launches business"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "06da0bb788b2",
+   "kind": "news",
+   "time": "2026-12-16T01:41+05:30",
+   "source": "NSE announcements",
+   "headline": "Mahindra Logistics Limited: 'Intimation of contact details of Key Managerial Personnel under Regulation 30(5) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )'. Detailed disclosure is enclosed.",
+   "summary": "Mahindra Logistics Limited has informed the Exchange regarding 'Intimation of contact details of Key Managerial Personnel under Regulation 30(5) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements)",
+   "link": "https://nsearchives.nseindia.in/corporate/MAHLOG18_16122026013911_SEIntimationDisclosureunderReg30_5_Signed.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "listing",
+    "SEBI"
+   ],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "7e0377d8112d",
+   "kind": "news",
+   "time": "2026-12-16T00:37+05:30",
+   "source": "NSE announcements",
+   "headline": "L&T Finance Limited: Audio Recording/Video Recording",
+   "summary": "L&T Finance Limited has informed the Exchange about Audio Recording/Video Recording |SUBJECT: Analyst/Investor Meet Para A-XBRL",
+   "link": "https://nsearchives.nseindia.in/corporate/xbrl/SAIIM_5123_WebXMLFile_20261216_003736350.xml",
+   "symbols": [
+    "LT"
+   ],
+   "symbol_keys": [
+    "LT"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "e79eccc855c2",
+   "kind": "news",
+   "time": "2026-12-16T00:34+05:30",
+   "source": "NSE announcements",
+   "headline": "L&T Finance Limited: link of audio recording of the Investor Digital Day",
+   "summary": "L&T Finance Limited has informed the Exchange about link of audio recording of the Investor Digital Day |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
+   "link": "https://nsearchives.nseindia.in/corporate/ltfinance_16122026003345_NSEBSEINTIMATION.pdf",
+   "symbols": [
+    "LT"
+   ],
+   "symbol_keys": [
+    "LT"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "3e09401463f0",
+   "kind": "news",
+   "time": "2026-12-16T00:29+05:30",
+   "source": "BSE announcements",
+   "headline": "L&T Finance Ltd: Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+   "summary": "Company Update. Please find attached the intimation regarding the audio recording of Investor Digital Day",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3deadf76-1439-4096-81c9-cc03ef3a6f71.pdf",
+   "symbols": [
+    "LT"
+   ],
+   "symbol_keys": [
+    "LT"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "62a2986263a5",
+   "kind": "news",
+   "time": "2026-12-15T23:21+05:30",
+   "source": "BSE announcements",
+   "headline": "Juniper Green Energy Ltd: Announcement under Regulation 30 (LODR)-Credit Rating",
+   "summary": "Company Update. Intimation regarding credit rating of wholly owned subsidiary",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b5a2ad6a-5792-49d4-a1d3-5cb93440de7b.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "rating"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "3ed229ad94f7",
+   "kind": "news",
+   "time": "2026-12-15T23:07+05:30",
+   "source": "ET Markets",
+   "headline": "JP Morgan, Jefferies cut S&P 500 targets as AI risks and Fed uncertainty cloud outlook",
+   "summary": "J.P. Morgan and Jefferies have lowered their 2027 year end S&P 500 targets amid growing concerns over Federal Reserve policy, AI investment risks and market valuations. While both brokerages continue to expect earnings growth, their revised",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/j-p-morgan-jefferies-cut-sp-500-targets-as-ai-risks-and-fed-uncertainty-cloud-outlook/articleshow/136767535.cms",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "guidance"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "27dc51a0ce8d",
+   "kind": "news",
+   "time": "2026-12-15T22:52+05:30",
+   "source": "BSE announcements",
+   "headline": "SBI Life Insurance Company Ltd: Intimation Under Regulation 30 Read With Para A Of Part A Of Schedule III Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+   "summary": "Company Update. Please find attached intimation under Reg 30 of SEBI LODR",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1a55b53d-1f69-480b-be09-5516a265fdf5.pdf",
+   "symbols": [
+    "SBILIFE"
+   ],
+   "symbol_keys": [
+    "SBILIFE"
+   ],
+   "keywords": [
+    "SEBI"
+   ],
+   "moving": [],
+   "score": 6,
+   "high": true,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "d2ca08e97c7a",
+   "kind": "news",
+   "time": "2026-12-15T22:17+05:30",
+   "source": "BSE announcements",
+   "headline": "Hero Motors Ltd: Announcement under Regulation 30 (LODR)-Acquisition",
+   "summary": "Company Update. Intimation under Regulation 30",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0bd1f726-9fee-43c8-88e8-af5a953ad397.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "M&A"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "55aeb57a0418",
+   "kind": "news",
+   "time": "2026-12-15T21:58+05:30",
+   "source": "BSE announcements",
+   "headline": "One Global Service Provider Ltd: Intimation Regarding Receipt Of Listing Approval From BSE Limited For 7,06,068 Equity Shares On A Preferential Basis",
+   "summary": "Company Update. Please find attached intimation regarding receipt of listing approval from BSE Limited for 7,06,068 equity shares on a Preferential Basis",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c09edaea-a20a-4ed6-ab0d-e64dcb4e55dc.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "listing"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "6f5fc77876df",
+   "kind": "news",
+   "time": "2026-12-15T21:49+05:30",
+   "source": "BSE announcements",
+   "headline": "AXIS Bank Ltd: Announcement under Regulation 30 (LODR)-Credit Rating",
+   "summary": "Company Update. Credit Rating",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/308d13d6-22b9-4ff7-a15a-10f6bdf196bc.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "rating"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "b39381f6a842",
+   "kind": "news",
+   "time": "2026-12-15T21:35+05:30",
+   "source": "BSE announcements",
+   "headline": "Larsen & Toubro Ltd: Announcement under Regulation 30 (LODR)-Diversification / Disinvestment",
+   "summary": "Company Update. Completion of disposal of stake held by the Company in L&T Metro Rail (Hyderabad) Limited",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5c03ca32-5a45-4470-ac15-eab1b68b8dff.pdf",
+   "symbols": [
+    "LT"
+   ],
+   "symbol_keys": [
+    "LT"
+   ],
+   "keywords": [
+    "stake sale"
+   ],
+   "moving": [],
+   "score": 7,
+   "high": true,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "b132a12deba5",
+   "kind": "news",
+   "time": "2026-12-15T21:32+05:30",
+   "source": "BSE announcements",
+   "headline": "ICICI Bank Ltd: Announcement under Regulation 30 (LODR)-Credit Rating",
+   "summary": "Company Update. Moody''s Ratings has assigned a first-time XG Issuer rating of ''Baa3.xg'' to the Bank. XG Issuer Rating reflect an institution''s ability to honor senior unsecured debt and debt-like obligations ....",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f71505ff-2016-4e86-acd6-5a78d1d03a54.pdf",
+   "symbols": [
+    "ICICIBANK"
+   ],
+   "symbol_keys": [
+    "ICICIBANK"
+   ],
+   "keywords": [
+    "rating"
+   ],
+   "moving": [],
+   "score": 5,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "bd8e3d319503",
+   "kind": "news",
+   "time": "2026-12-15T21:24+05:30",
+   "source": "BSE announcements",
+   "headline": "Power Grid Corporation of India Ltd: Announcement under Regulation 30 (LODR)-Acquisition",
+   "summary": "Company Update. Acquisition of Pune West Power Transmission Limited by POWERGRID under TBCB route.",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c4de6456-9cf6-4a42-be2d-b9df9dcd4b51.pdf",
+   "symbols": [
+    "POWERGRID"
+   ],
+   "symbol_keys": [
+    "POWERGRID"
+   ],
+   "keywords": [
+    "M&A"
+   ],
+   "moving": [],
+   "score": 6,
+   "high": true,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "0276dba3f2e6",
+   "kind": "news",
+   "time": "2026-12-15T21:13+05:30",
+   "source": "BSE announcements",
+   "headline": "Deep Industries Ltd: Press Release In Respect Of Letter Of Award Received From Oil And Natural Gas Corporation Limited",
+   "summary": "Company Update. Intimation for Press Release",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2d4a1829-880e-49a8-9656-f32bd29d5dfb.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "order win"
+   ],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "fa2c21c9fec7",
+   "kind": "news",
+   "time": "2026-12-15T21:12+05:30",
+   "source": "BSE announcements",
+   "headline": "Max Healthcare Institute Ltd: Disclosure Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+   "summary": "Company Update. Disclosure under regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/96446953-798a-4501-af99-b39e23a2d7fd.pdf",
+   "symbols": [
+    "MAXHEALTH"
+   ],
+   "symbol_keys": [
+    "MAXHEALTH"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "6d07042e747f",
+   "kind": "news",
+   "time": "2026-12-15T21:12+05:30",
+   "source": "BSE announcements",
+   "headline": "Fluidomat Ltd: Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
+   "summary": "AGM/EGM. Chairperson of the 1/2026-27 EGM has declared the results of voting of the EGM on 15th December, 2026.",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ab25dc61-0c12-4d91-b8d0-3bfd19b2dc7b.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "0885fe79a4a9",
+   "kind": "news",
+   "time": "2026-12-15T20:54+05:30",
+   "source": "BSE announcements",
+   "headline": "Swelect Energy Systems Ltd-$: Announcement under Regulation 30 (LODR)-Acquisition",
+   "summary": "Company Update. SWELECT Energy Systems Limited has informed the Exchange about Additional Investment in the Equity Shares of Sushma Solar Energy Private Limited",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/99bf331a-e63c-4ccc-8f3e-a0119dede2fd.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "M&A"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "9b1027db5a06",
+   "kind": "news",
+   "time": "2026-12-15T20:52+05:30",
+   "source": "BSE announcements",
+   "headline": "FSN E-Commerce Ventures Ltd: Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "summary": "Company Update. Press Release issued by the Company titled \"Nykaa expands House of Nykaa portfolio with a majority stake in Deepika Padukone''s skincare brand\".",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6e9e842f-22dc-408f-9d86-ea88d98b2afe.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "stake sale"
+   ],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "8c0b6ca0378c",
+   "kind": "news",
+   "time": "2026-12-15T20:47+05:30",
+   "source": "BSE announcements",
+   "headline": "FSN E-Commerce Ventures Ltd: Announcement under Regulation 30 (LODR)-Acquisition",
+   "summary": "Company Update. Acquisition of 55% stake in DPKA Universal Consumer Ventures Private Limited (\"82 East\").",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/876a3bbe-f7b2-43bb-bfb2-e4d34c2619c3.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "stake sale",
+    "M&A"
+   ],
+   "moving": [],
+   "score": 6,
+   "high": true,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "51eeb29401b8",
+   "kind": "news",
+   "time": "2026-12-15T20:43+05:30",
+   "source": "BSE announcements",
+   "headline": "FSN E-Commerce Ventures Ltd: Board Meeting Outcome for Outcome Of Board Meeting Held On December 15, 2026 With Respect To The Acquisition Of 55% Stake In DPKA Universal Consumer Ventures Private Limited (\"82 East\")",
+   "summary": "Others. Outcome of Board Meeting held on December 15, 2026 with respect to the acquisition of 55% stake in DPKA Universal Consumer Ventures Private Limited (\"82 East\")",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b93afbdc-1930-4196-88ba-4a9f152a4926.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "stake sale",
+    "M&A"
+   ],
+   "moving": [],
+   "score": 6,
+   "high": true,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "3277b7f016fd",
+   "kind": "news",
+   "time": "2026-12-15T20:43+05:30",
+   "source": "BSE announcements",
+   "headline": "Intelligent Supply Chain Infrastructure Trust: Notice of Offer for Sale of Units & Floor Price",
+   "summary": "Company Update. Reliance Retail Ventures Ltd (\"Seller\") has informed BSE about an announcement with respect to Offer for units through Stock Exchange Mechanism for sale upto 3,62,00,000 Units of Intelligent ....",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0A9B2653-CED1-43D5-9E7E-E8E41DF7BCE9-205224.pdf",
+   "symbols": [
+    "RELIANCE"
+   ],
+   "symbol_keys": [
+    "RELIANCE"
+   ],
+   "keywords": [
+    "stake sale"
+   ],
+   "moving": [],
+   "score": 7,
+   "high": true,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "3f6522a9b16a",
+   "kind": "news",
+   "time": "2026-12-15T20:21+05:30",
+   "source": "ET Markets",
+   "headline": "Sebi demands Rs 10.3 cr from Avadhut Sathe, academy over unregistered advisory services",
+   "summary": "Sebi issued recovery notices demanding Rs 10.3 crore from Avadhut Sathe Academy and its founder for unpaid penalties and interest imposed in October. It warned that failure to pay within 15 days could prompt asset sales, bank account attach",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-demands-rs-10-3-cr-from-avadhut-sathe-academy-over-unregistered-advisory-services/articleshow/136763214.cms",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "SEBI"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "8ca2c7edc50f",
+   "kind": "news",
+   "time": "2026-12-15T20:17+05:30",
+   "source": "BusinessLine",
+   "headline": "SEBI rejigs MF pay disclosures to protect employee privacy",
+   "summary": "Individual details of highly paid staff dropped for privacy; top 10 and CEO-to-median ratio retained, with scheme-level requests allowed",
+   "link": "https://www.thehindubusinessline.com/markets/sebi-eases-executive-pay-disclosure-rules-for-amcs-and-mutual-funds/article71818511.ece",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "SEBI"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "4dbe77773050",
+   "kind": "news",
+   "time": "2026-12-15T19:51+05:30",
+   "source": "BusinessLine",
+   "headline": "Kotak Neo sees Nifty 50 at 28,980 by December 2027 on earnings recovery",
+   "summary": "Brokerage expects Nifty companies’ profits to grow 17 per cent in FY27 and 14 per cent in each of the next two years",
+   "link": "https://www.thehindubusinessline.com/markets/kotak-neo-sees-nifty-50-at-28980-by-december-2027-on-earnings-recovery/article71818405.ece",
+   "symbols": [
+    "KOTAKBANK"
+   ],
+   "symbol_keys": [
+    "KOTAKBANK"
+   ],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 5,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "bef24cb68013",
+   "kind": "news",
+   "time": "2026-12-15T19:41+05:30",
+   "source": "BusinessLine",
+   "headline": "Atomberg Technologies IPO receives stellar response on closing day",
+   "summary": "The ₹1,329-crore public issue comprises a fresh issue of shares worth ₹425 crore and an offer-for-sale (OFS) of 7.12 crore shares by existing shareholders",
+   "link": "https://www.thehindubusinessline.com/markets/atomberg-technologies-ipo-subscribed-90-times-so-far-on-closing-day/article71817476.ece",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "IPO"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "cf23e09c2c76",
+   "kind": "news",
+   "time": "2026-12-15T19:31+05:30",
+   "source": "BusinessLine",
+   "headline": "OYO IPO Day 3: Issue subscribed nearly 2X on final day",
+   "summary": "",
+   "link": "https://www.thehindubusinessline.com/markets/oyo-ipo-day-3-issue-subscribed-128-times-so-far-on-final-day/article71817108.ece",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "IPO"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "ba1b94ee49e0",
+   "kind": "news",
+   "time": "2026-12-15T18:59+05:30",
+   "source": "ET Markets",
+   "headline": "Sebi proposes uniform dormancy rules for demat, trading accounts",
+   "summary": "Sebi proposes extending demat-account dormancy from 12 to 24 months, matching trading accounts. Debit freezes could follow five years of inactivity, while credits remain allowed and investors receive prior notice. Zero-balance demat account",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-uniform-dormancy-rules-for-demat-trading-accounts/articleshow/136760758.cms",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "SEBI"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "966f16ae03a7",
+   "kind": "news",
+   "time": "2026-12-15T17:22+05:30",
+   "source": "ET Markets",
+   "headline": "Svatantra Microfin's Rs 2,115 crore IPO opens on December 16. 7 key things to know",
+   "summary": "Ananya Birla-founded Svatantra Microfin is launching a Rs 2,115-crore IPO from December 16-18, with a price band of Rs 104-110. India's second-largest NBFC-MFI aims to strengthen capital, expand lending and improve its market position.",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/svatantra-microfins-rs-2115-crore-ipo-opens-on-december-16-7-key-things-to-know/slideshow/136758019.cms",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "IPO"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "c76a08d03f52",
+   "kind": "news",
+   "time": "2026-12-15T16:24+05:30",
+   "source": "BusinessLine",
+   "headline": "Sensex today | Stock Market Highlights: Sensex closes 140 pts down, Nifty at 25,900 as FMCG, IT, Banks drag; Sun Pharma, SBI Life top gainers",
+   "summary": "Sensex, Nifty, Share Prices Highlights: Market benchmark indices Sensex and Nifty ended lower on Tuesday amid an elevated domestic inflation reading and weak global trends",
+   "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-15-december-2026/article71814692.ece",
+   "symbols": [
+    "SUNPHARMA",
+    "SBILIFE"
+   ],
+   "symbol_keys": [
+    "SUNPHARMA",
+    "SBILIFE"
+   ],
+   "keywords": [
+    "round-up"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "bcdf5714bf23",
+   "kind": "news",
+   "time": "2026-12-15T15:44+05:30",
+   "source": "BusinessLine",
+   "headline": "OpenAI taps Chinese ad firms to boost revenue ahead of IPO",
+   "summary": "For OpenAI, which the Wall Street Journal reported was significantly behind its revenue targets in the fourth quarter, topline growth is now a paramount concern",
+   "link": "https://www.thehindubusinessline.com/markets/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo/article71817543.ece",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "IPO"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "bbb2b705f39b",
+   "kind": "news",
+   "time": "2026-12-15T14:29+05:30",
+   "source": "ET Markets",
+   "headline": "Pernod Ricard India likely to file papers for $1 billion IPO in December",
+   "summary": "Pernod Ricard India is preparing to confidentially file draft IPO papers this month for a potential $1 billion listing, entirely through an offer for sale by its French parent.",
+   "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricard-india-likely-to-file-papers-for-1-billion-ipo-in-december/articleshow/136752356.cms",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "IPO"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
+  {
+   "id": "7522a4bc2a9a",
+   "kind": "news",
+   "time": "2026-12-15T14:27+05:30",
+   "source": "BusinessLine",
+   "headline": "Tech Mahindra shares hit 52-week high as stock extends rally",
+   "summary": "The stock’s strong performance comes alongside corporate developments involving employee stock options and the incorporation of a new overseas subsidiary",
+   "link": "https://www.thehindubusinessline.com/markets/stock-markets/tech-mahindra-hits-52-week-high-as-stock-extends-rally/article71816878.ece",
+   "symbols": [
+    "TECHM"
+   ],
+   "symbol_keys": [
+    "TECHM"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:13+05:30"
+  },
   {
    "id": "0a007a528e42",
    "kind": "news",
@@ -698,7 +1612,12 @@
    "score": 6,
    "high": true,
    "theses": [],
-   "second_order_candidates": [],
+   "second_order_candidates": [
+    "Winner: TVS Motor (TVSMOTOR) gains whatever capability or market the target adds; target and price are not visible in the headline (PDF not readable from this sandbox).",
+    "Losers: none clear; without the target, deal size or segment no peer can be named with a reason.",
+    "Catalyst: surprise - Reg 30 filing today at 13:03 IST; closing and approvals dates unknown until the PDF is read.",
+    "Thesis fit: none (no draft: target and terms unknown, fails checklist)"
+   ],
    "first_seen": "2026-12-15T13:47+05:30"
   },
   {
@@ -1677,7 +2596,9 @@
    "score": 6,
    "high": true,
    "theses": [],
-   "second_order_candidates": [],
+   "second_order_candidates": [
+    "False match: round-up of a broker study list, no company-specific event or mechanism."
+   ],
    "first_seen": "2026-12-15T13:47+05:30"
   },
   {
@@ -1949,7 +2870,9 @@
    "score": 6,
    "high": true,
    "theses": [],
-   "second_order_candidates": [],
+   "second_order_candidates": [
+    "False match: round-up of a broker study list, no company-specific event or mechanism."
+   ],
    "first_seen": "2026-12-15T13:47+05:30"
   },
   {
@@ -2365,934 +3288,6 @@
    "theses": [],
    "second_order_candidates": [],
    "first_seen": "2026-12-15T11:46+05:30"
-  },
-  {
-   "id": "4f5928c3812b",
-   "kind": "news",
-   "time": "2026-12-15T10:14+05:30",
-   "source": "BusinessLine",
-   "headline": "Anjali Labtech to launch ₹1,100-cr IPO on Dec 18; valuation pegged at ₹9,000 crore",
-   "summary": "The IPO will close on December 22, while bidding for anchor investors will take place on December 17",
-   "link": "https://www.thehindubusinessline.com/markets/anjali-labtech-to-launch-1100-cr-ipo-on-dec-18-valuation-pegged-at-9000-crore/article71816556.ece",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO",
-    "enters/launches business"
-   ],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T11:46+05:30"
-  },
-  {
-   "id": "d5b2f515b157",
-   "kind": "news",
-   "time": "2026-12-15T10:13+05:30",
-   "source": "BSE announcements",
-   "headline": "Hatsun Agro Product Ltd: Announcement under Regulation 30 (LODR)-Newspaper Publication",
-   "summary": "Company Update. Newspaper advertisement on Transfer of unclaimed dividend and shares to IEPF and Special window for transfer and dematerialisation of physical securities",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fb849c07-07c8-46a3-8c92-47d694f2f2ee.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "dividend"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T11:46+05:30"
-  },
-  {
-   "id": "09c0d92dc750",
-   "kind": "news",
-   "time": "2026-12-15T10:05+05:30",
-   "source": "Business Standard",
-   "headline": "Indian IPOs outshine market with double-digit gains, boost 2027 outlook",
-   "summary": "More than three-fourths of Indian companies that raised at least $100 million through IPOs this year have posted double-digit gains, compared with a 1 per cent decline in the Nifty 50",
-   "link": "https://www.business-standard.com/markets/ipo/indian-ipos-outshine-market-with-double-digit-gains-boost-2027-outlook-126121500250_1.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "guidance"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T11:46+05:30"
-  },
-  {
-   "id": "05253e6ec395",
-   "kind": "news",
-   "time": "2026-12-15T10:04+05:30",
-   "source": "Business Standard",
-   "headline": "Mehta Hitech shares make firm start, list at 12.5% premium over IPO price",
-   "summary": "The ₹153.24-crore IPO was subscribed 82.93 times overall. Investors bid for 37,43,02,200 shares against 45,13,200 shares on offer.",
-   "link": "https://www.business-standard.com/markets/news/mehta-hitech-shares-make-firm-start-list-at-12-5-premium-over-ipo-price-126121500241_1.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO",
-    "listing"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T11:46+05:30"
-  },
-  {
-   "id": "91b8fdc74697",
-   "kind": "news",
-   "time": "2026-12-15T10:01+05:30",
-   "source": "NSE announcements",
-   "headline": "Bajaj Finserv Nifty 1D Rate Liquid ETF-Growth: the Net Asset Value (per unit) of Bajaj Finserv Mutual Fund - Bajaj Finserv Nifty 1D Rate Liquid ETF as on December 14, 2026 is Rs. 1112.6145.",
-   "summary": "BAJAJ ASSET MANAGEMENT LIMITED has informed the Exchange that the Net Asset Value (per unit) of Bajaj Finserv Mutual Fund - Bajaj Finserv Nifty 1D Rate Liquid ETF as on December 14, 2026 is Rs. 1112.6145. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [
-    "BAJAJFINSV"
-   ],
-   "symbol_keys": [
-    "BAJAJFINSV"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T11:46+05:30"
-  },
-  {
-   "id": "e65681cdee0f",
-   "kind": "news",
-   "time": "2026-12-15T10:01+05:30",
-   "source": "NSE announcements",
-   "headline": "BAJAJ FINSERV MUTUAL FUND - Bajaj Finserv BSE Top 10 Banks ETF: the Net Asset Value (per unit) of BAJAJ FINSERV MUTUAL FUND - Bajaj Finserv BSE Top 10 Banks ETF as on December 14, 2026 is Rs. 24.0725.",
-   "summary": "BAJAJ ASSET MANAGEMENT LIMITED has informed the Exchange that the Net Asset Value (per unit) of BAJAJ FINSERV MUTUAL FUND - Bajaj Finserv BSE Top 10 Banks ETF as on December 14, 2026 is Rs. 24.0725. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [
-    "BAJAJFINSV"
-   ],
-   "symbol_keys": [
-    "BAJAJFINSV"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T11:46+05:30"
-  },
-  {
-   "id": "831f15fd8981",
-   "kind": "news",
-   "time": "2026-12-15T10:01+05:30",
-   "source": "NSE announcements",
-   "headline": "Bajaj Finserv Mutual Fund - Bajaj Finserv Nifty Bank ETF: the Net Asset Value (per unit) of Bajaj Finserv Mutual Fund - Bajaj Finserv Nifty Bank ETF as on December 14, 2026 is Rs. 65.5422.",
-   "summary": "BANKBETF : BAJAJ ASSET MANAGEMENT LIMITED has informed the Exchange that the Net Asset Value (per unit) of Bajaj Finserv Mutual Fund - Bajaj Finserv Nifty Bank ETF as on December 14, 2026 is Rs. 65.5422. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [
-    "BAJAJFINSV"
-   ],
-   "symbol_keys": [
-    "BAJAJFINSV"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T11:46+05:30"
-  },
-  {
-   "id": "6adb83a72a91",
-   "kind": "news",
-   "time": "2026-12-15T10:01+05:30",
-   "source": "NSE announcements",
-   "headline": "Bajaj Finserv Mutual Fund - Bajaj Finserv Nifty 50 ETF: the Net Asset Value (per unit) of Bajaj Finserv Mutual Fund - Bajaj Finserv Nifty 50 ETF as on December 14, 2026 is Rs. 267.3564.",
-   "summary": "NIFTYBETF : BAJAJ ASSET MANAGEMENT LIMITED has informed the Exchange that the Net Asset Value (per unit) of Bajaj Finserv Mutual Fund - Bajaj Finserv Nifty 50 ETF as on December 14, 2026 is Rs. 267.3564. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [
-    "BAJAJFINSV"
-   ],
-   "symbol_keys": [
-    "BAJAJFINSV"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T11:46+05:30"
-  },
-  {
-   "id": "9c40e7091505",
-   "kind": "news",
-   "time": "2026-12-15T10:00+05:30",
-   "source": "BSE announcements",
-   "headline": "Integra Engineering India Ltd: Announcement under Regulation 30 (LODR)-Newspaper Publication",
-   "summary": "Company Update. Submission of copies of Newspaper advertisements regarding proposed transfer of physical shares under SEBI circular",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/553fa632-6eb5-4600-978f-e70699aab3b8.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "SEBI"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T11:46+05:30"
-  },
-  {
-   "id": "12949340184e",
-   "kind": "news",
-   "time": "2026-12-15T10:00+05:30",
-   "source": "Business Standard",
-   "headline": "Milestone Gears shares debut at 2% premium after tepid demand for IPO",
-   "summary": "Milestone Gears IPO was a book-built issue of ₹975 crore, which included a fresh share sale of ₹800 crore and an offer for sale (OFS) of ₹175 crore.",
-   "link": "https://www.business-standard.com/markets/news/milestone-gears-ipo-listing-milestone-gears-shares-debut-at-2-premium-after-tepid-demand-for-ipo-126121500236_1.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO",
-    "listing"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T11:46+05:30"
-  },
-  {
-   "id": "acac5cbbcf90",
-   "kind": "news",
-   "time": "2026-12-15T09:56+05:30",
-   "source": "Business Standard",
-   "headline": "Sebi proposes debit freeze on demat accounts dormant for five years",
-   "summary": "The regulator has also proposed closing zero-balance demat accounts with no linked trading account after seven years, as part of measures to curb fraud and align dormancy rules",
-   "link": "https://www.business-standard.com/markets/news/sebi-proposes-debit-freeze-on-demat-accounts-inactive-for-five-years-126121500237_1.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "SEBI"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T11:46+05:30"
-  },
-  {
-   "id": "00e3107c3bbb",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "Yatra Online shares jump 5.5%, ixigo gains 2% on Rs 1,081-crore stake acquisition deal",
-   "summary": "Yatra Online shares surged 5.5 percent and ixigo gained 2 percent after the latter announced a deal to acquire up to 62.66 percent stake in its rival for Rs 1,081 crore, bolstering its corporate travel business.",
-   "link": "https://www.moneycontrol.com/news/business/markets/yatra-online-shares-jump-5-5-ixigo-gains-2-on-rs-1-081-crore-stake-acquisition-deal-14103996.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "stake sale",
-    "M&A"
-   ],
-   "moving": [],
-   "score": 5,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T09:47+05:30"
-  },
-  {
-   "id": "7a420fc46ed2",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "Anjali Labtech to open Rs 1,100-crore IPO on December 18, sets price band at Rs 512-539 per share",
-   "summary": "Anjali Labtech IPO | The company plans to raise Rs 925 crore through a fresh issue of equity shares, while promoters will sell shares worth up to Rs 175 crore through an offer-for-sale.",
-   "link": "https://www.moneycontrol.com/news/business/ipo/anjali-labtech-to-open-rs-1-100-crore-ipo-on-december-18-sets-price-band-at-rs-512-539-per-share-14103899.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T09:47+05:30"
-  },
-  {
-   "id": "5e48ff022c81",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "IPO fundraising hits a new peak in 2026; fresh capital jumps 47%",
-   "summary": "India’s IPO market raised an all-time high of Rs 1.93 lakh crore in 2026 so far, extending its record fundraising streak to a third consecutive year, while fresh capital jumped 47 percent. While 11 newly listed stocks have doubled investors",
-   "link": "https://www.moneycontrol.com/news/business/markets/ipo-fundraising-hits-a-new-peak-in-2026-fresh-capital-jumps-47-14103639.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T09:47+05:30"
-  },
-  {
-   "id": "f888dd191242",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "Stocks to Watch Today: GMR Airports, Petronet LNG, Powerica, Mehta Hitech, Milestone Gears, Apollo Hospitals, Fedbank Financial, UltraTech in focus on 15 December",
-   "summary": "Stocks to Watch, 15 Dec: Stocks like Wanbury, Larsen and Toubro, ACME Solar Holdings, Happiest Minds Technologies, Fedbank Financial Services, Star Cement, UltraTech Cement, Apollo Hospitals Enterprise, and Capri Global Capital will be in f",
-   "link": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-gmr-airports-petronet-lng-powerica-mehta-hitech-milestone-gears-apollo-hospitals-fedbank-financial-ultratech-in-focus-on-15-december-14103854.html",
-   "symbols": [
-    "APOLLOHOSP",
-    "ULTRACEMCO"
-   ],
-   "symbol_keys": [
-    "APOLLOHOSP",
-    "ULTRACEMCO"
-   ],
-   "keywords": [
-    "round-up"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T09:47+05:30"
-  },
-  {
-   "id": "c5a96d433200",
-   "kind": "price",
-   "time": "2026-12-15T09:47+05:30",
-   "source": "Yahoo quotes",
-   "headline": "META -4.1% vs previous close (close 659.14, bar 2026-12-14)",
-   "summary": "Headlines this run: Alphabet vs Meta: Which AI stock is a better buy for 2027?",
-   "link": "https://finance.yahoo.com/quote/META",
-   "symbols": [
-    "META"
-   ],
-   "symbol_keys": [
-    "US:META"
-   ],
-   "keywords": [
-    "price move"
-   ],
-   "moving": [
-    "META"
-   ],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "change_pct": -4.1,
-   "volume_x": 1.07,
-   "first_seen": "2026-12-15T09:47+05:30"
-  },
-  {
-   "id": "61e3d6ee41e7",
-   "kind": "news",
-   "time": "2026-12-15T09:46+05:30",
-   "source": "NSE announcements",
-   "headline": "Mirae Asset BSE LargeMid (60:40) Stable Dividend 50 ETF: the Net Asset Value (per unit) of Mirae Asset BSE LargeMid (60:40) Stable Dividend 50 ETF as on December 14, 2026 is Rs. 38.2205.",
-   "summary": "Mirae Asset Investment Managers (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Mirae Asset BSE LargeMid (60:40) Stable Dividend 50 ETF as on December 14, 2026 is Rs. 38.2205. |SUBJECT: Declaration o",
-   "link": "",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "dividend"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T11:46+05:30"
-  },
-  {
-   "id": "ddf0a80192ab",
-   "kind": "news",
-   "time": "2026-12-15T09:46+05:30",
-   "source": "NSE announcements",
-   "headline": "Mirae Asset Mutual Fund - Mirae Asset BSE 500 Dividend Leaders 50 ETF: the Net Asset Value (per unit) of Mirae Asset Mutual Fund - Mirae Asset BSE 500 Dividend Leaders 50 ETF as on December 14, 2026 is Rs. 35.5265.",
-   "summary": "DIVIDEND : Mirae Asset Investment Managers (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Mirae Asset Mutual Fund - Mirae Asset BSE 500 Dividend Leaders 50 ETF as on December 14, 2026 is Rs. 35.5265",
-   "link": "",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "dividend"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T11:46+05:30"
-  },
-  {
-   "id": "d2aedef7ef1a",
-   "kind": "news",
-   "time": "2026-12-15T09:46+05:30",
-   "source": "NSE announcements",
-   "headline": "Mirae Asset Mutual Fund - Mirae Asset BSE Select IPO ETF: the Net Asset Value (per unit) of Mirae Asset Mutual Fund - Mirae Asset BSE Select IPO ETF as on December 14, 2026 is Rs. 48.9502.",
-   "summary": "SELECTIPO : Mirae Asset Investment Managers (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Mirae Asset Mutual Fund - Mirae Asset BSE Select IPO ETF as on December 14, 2026 is Rs. 48.9502. |SUBJECT: ",
-   "link": "",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T11:46+05:30"
-  },
-  {
-   "id": "eee08860d97c",
-   "kind": "news",
-   "time": "2026-12-15T09:26+05:30",
-   "source": "Business Standard",
-   "headline": "MFs offload ₹7,543 cr of HDFC, buy Mahanadi Coalfields, Reliance Industries",
-   "summary": "Domestic funds also sold ICICI Bank, Bharti Airtel and SBI, while Reliance Industries and TCS were among their biggest purchases amid a sharp market rally",
-   "link": "https://www.business-standard.com/markets/mutual-fund/mutual-funds-sell-hdfc-bank-buy-mahanadi-coalfields-reliance-industries-november-126121500199_1.html",
-   "symbols": [
-    "RELIANCE"
-   ],
-   "symbol_keys": [
-    "RELIANCE"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T09:47+05:30"
-  },
-  {
-   "id": "7365c72467be",
-   "kind": "news",
-   "time": "2026-12-15T09:16+05:30",
-   "source": "NSE announcements",
-   "headline": "Nippon India ETF Nifty Dividend Opportunities 50: the Net Asset Value (per unit) of NIPPON INDIA ETF DIVIDEND OPPORTUNITIES as on December 14, 2026 is Rs. 79.1477.",
-   "summary": "Nippon Life India Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of NIPPON INDIA ETF DIVIDEND OPPORTUNITIES as on December 14, 2026 is Rs. 79.1477. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "dividend"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T09:47+05:30"
-  },
-  {
-   "id": "4478fabe4e44",
-   "kind": "news",
-   "time": "2026-12-15T09:15+05:30",
-   "source": "NSE announcements",
-   "headline": "Adani Green Energy Limited: Credit Rating",
-   "summary": "Adani Green Energy Limited has informed the Exchange about Credit Rating |SUBJECT: Credit Rating",
-   "link": "https://nsearchives.nseindia.in/corporate/ADANIGREEN_15122026091528_Letters.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "rating"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T09:47+05:30"
-  },
-  {
-   "id": "e456a96cdbf9",
-   "kind": "news",
-   "time": "2026-12-15T09:01+05:30",
-   "source": "BSE announcements",
-   "headline": "Speciality Restaurants Ltd: Disclosure Of Event Under Para B Of Part A Of Schedule III To Regulation 30 Of Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015",
-   "summary": "Company Update. Disclosure of Event under Para B of Part A of Schedule III to Listing Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a96798e2-0675-46b3-a83c-0df1aa931397.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "listing"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T09:47+05:30"
-  },
-  {
-   "id": "e9b1b0247402",
-   "kind": "news",
-   "time": "2026-12-15T08:57+05:30",
-   "source": "NSE announcements",
-   "headline": "Le Travenues Technology Limited: 'FAQs - ixigo s proposed acquisition of Yatra'.",
-   "summary": "Le Travenues Technology Limited has informed the Exchange regarding 'FAQs - ixigo s proposed acquisition of Yatra'. |SUBJECT: Updates",
-   "link": "https://nsearchives.nseindia.in/corporate/IXIGO_15122026085737_Announcement_FAQs_ixigo_15122026.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "M&A"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T09:47+05:30"
-  },
-  {
-   "id": "49849d2ef04c",
-   "kind": "news",
-   "time": "2026-12-15T08:56+05:30",
-   "source": "NSE announcements",
-   "headline": "Speciality Restaurants Limited: Product launch",
-   "summary": "Speciality Restaurants Limited has informed the Exchange about Product launch |SUBJECT: Product launch",
-   "link": "https://nsearchives.nseindia.in/corporate/SPECIALITY_15122026085551_BSENSELETTERDATED15122026.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "enters/launches business"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T09:47+05:30"
-  },
-  {
-   "id": "6dba613fd0f8",
-   "kind": "news",
-   "time": "2026-12-15T08:56+05:30",
-   "source": "NSE announcements",
-   "headline": "Le Travenues Technology Limited: a press release titled \"ixigo to Acquire a Controlling Stake in Yatra\".",
-   "summary": "Le Travenues Technology Limited has informed the Exchange regarding a press release titled \"ixigo to Acquire a Controlling Stake in Yatra\". |SUBJECT: Press Release",
-   "link": "https://nsearchives.nseindia.in/corporate/IXIGO_15122026085557_Announcement_Press_Release_ixigo_15122026.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "stake sale",
-    "M&A"
-   ],
-   "moving": [],
-   "score": 6,
-   "high": true,
-   "theses": [],
-   "second_order_candidates": [
-    "Winner: ixigo (Le Travenues) gains corporate-travel/B2B share by buying Yatra's customer base; Yatra holders get a control premium.",
-    "Losers: other listed online travel players competing for corporate travel, e.g. MakeMyTrip (MMYT, US) and EaseMyTrip (EASEMYTRIP), lose share if the combined entity bundles corporate and consumer demand; unconfirmed, terms and price not seen.",
-    "Catalyst: surprise - press release today; follow-ups (definitive agreement, open offer if triggered, shareholder approvals) have no dates yet.",
-    "Thesis fit: none (no draft: price, structure and tradable legs unknown, fails checklist)"
-   ],
-   "first_seen": "2026-12-15T09:47+05:30"
-  },
-  {
-   "id": "ce14ab5cd23d",
-   "kind": "news",
-   "time": "2026-12-15T08:53+05:30",
-   "source": "BSE announcements",
-   "headline": "Le Travenues Technology Ltd: Faqs - Ixigo'S Proposed Acquisition Of Yatra",
-   "summary": "Company Update. FAQs - ixigo''s proposed acquisition of Yatra",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/72a051cd-a76f-4f9a-9f60-eebc2d3de24f.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "M&A"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T09:47+05:30"
-  },
-  {
-   "id": "a2275d3d2722",
-   "kind": "news",
-   "time": "2026-12-15T08:53+05:30",
-   "source": "Business Standard",
-   "headline": "Asian stocks near 3-week low as Oracle results fail to ease AI concerns",
-   "summary": "MSCI's Asia-Pacific index fell 1.4% to its lowest since November 25, while South Korea's Kospi dropped 2.4%; Nvidia's 3.1% decline dragged Wall Street lower overnight",
-   "link": "https://www.business-standard.com/markets/news/asian-stocks-near-3-week-low-as-oracle-results-fail-to-ease-ai-concerns-126121500119_1.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T09:47+05:30"
-  },
-  {
-   "id": "3041fffe9d05",
-   "kind": "news",
-   "time": "2026-12-15T08:50+05:30",
-   "source": "BSE announcements",
-   "headline": "Le Travenues Technology Ltd: Announcement under Regulation 30 (LODR)-Press Release / Media Release",
-   "summary": "Company Update. Media release titled ''ixigo to Acquire a Controlling Stake in Yatra''",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/dfbd7859-e741-42c5-ba68-d28da86f7ce0.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "stake sale",
-    "M&A"
-   ],
-   "moving": [],
-   "score": 6,
-   "high": true,
-   "theses": [],
-   "second_order_candidates": [
-    "False match: duplicate of 6dba613fd0f8, the same ixigo/Yatra press release filed on BSE; see that note."
-   ],
-   "first_seen": "2026-12-15T09:47+05:30"
-  },
-  {
-   "id": "1427909734c1",
-   "kind": "news",
-   "time": "2026-12-15T08:45+05:30",
-   "source": "BSE announcements",
-   "headline": "Kalpataru Projects International Ltd: Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)",
-   "summary": "Others. Press Release - KPIL SECURES NEW ORDERS OF RS. 2534 CRORES",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f7488915-32b1-4c48-98a6-113718e834a6.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "order win"
-   ],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T09:47+05:30"
-  },
-  {
-   "id": "b25c35a24a16",
-   "kind": "news",
-   "time": "2026-12-15T08:40+05:30",
-   "source": "BSE announcements",
-   "headline": "Yatra Online Ltd: Open Offer - Public announcement",
-   "summary": "Company Update. Motilal Oswal Investment Advisors Ltd (\"Manager to the Offer\") has submitted to BSE a copy of Public Announcement under Regulation 3(1) and Regulation 4 read with Regulations 13(1), 14 ....",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/C3E6CC9B-C48E-498F-A188-70E32DB6C4F7-084008.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "M&A"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T09:47+05:30"
-  },
-  {
-   "id": "4332cb0fbc9b",
-   "kind": "news",
-   "time": "2026-12-15T08:37+05:30",
-   "source": "BSE announcements",
-   "headline": "SK International Export Ltd: Detailed Public Statement",
-   "summary": "Company Update. Saffron Capital Advisors Pvt Ltd (\"Manager to the Open Offer\") has submitted to BSE a copy of Detailed Public Statement in terms of Regulation 3(1) and 4 read with Regulations 13 (4), 14 ....",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/266CAC43-96C1-4121-8A7E-B1C13A8CDED0-083729.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "M&A"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T09:47+05:30"
-  },
-  {
-   "id": "66fba6185a80",
-   "kind": "news",
-   "time": "2026-12-15T08:04+05:30",
-   "source": "Business Standard",
-   "headline": "Here's why Kotak Neo has 'Buy' rating on Tata Motors CV; 'ADD' on CAMS",
-   "summary": "Kotak Neo has a 'Buy' rating on Tata Motors CV with a target price of ₹500; the brokerage says price hikes should help offset commodity-led margin pressures for the auto maker.",
-   "link": "https://www.business-standard.com/markets/news/here-s-why-kotak-neo-has-buy-rating-on-tata-motors-cv-add-on-cams-126121500127_1.html",
-   "symbols": [
-    "TMPV",
-    "KOTAKBANK"
-   ],
-   "symbol_keys": [
-    "TMPV",
-    "KOTAKBANK"
-   ],
-   "keywords": [
-    "rating"
-   ],
-   "moving": [],
-   "score": 7,
-   "high": true,
-   "theses": [],
-   "second_order_candidates": [
-    "Winner: Tata Motors CV (TMPV matched symbol is loose; check which entity) and CAMS only via sentiment from a broker rating; no operating change.",
-    "Losers: none clear; a single-broker rating is opinion, not a mechanism (link not verified from this sandbox).",
-    "Catalyst: surprise - broker note, no dated follow-up event.",
-    "Thesis fit: none"
-   ],
-   "first_seen": "2026-12-15T09:47+05:30"
-  },
-  {
-   "id": "7122a6f1d832",
-   "kind": "news",
-   "time": "2026-12-15T07:19+05:30",
-   "source": "Business Standard",
-   "headline": "Gold, copper, nickel: Why commodity prices dipped in 2026, and outlook 2027",
-   "summary": "The last 6 months have been more pronounced with lead prices dropping around 5 per cent (till December 14), nickel (down 14 per cent), aluminium (15 per cent), copper (11 per cent), tin (21 per cent).",
-   "link": "https://www.business-standard.com/markets/news/gold-copper-nickel-why-commodity-prices-dipped-in-2026-and-outlook-2027-126121500111_1.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "guidance"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T09:47+05:30"
-  },
-  {
-   "id": "b44012a5e0c4",
-   "kind": "news",
-   "time": "2026-12-15T07:02+05:30",
-   "source": "ET Markets",
-   "headline": "Stock Market Live Updates: Sensex gains over 150 pts, Nifty above 25,950; UltraTech Cement, HCL Tech rise up to 3%",
-   "summary": "",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-lt-mm-share-price-15-december-2026/liveblog/136744055.cms",
-   "symbols": [
-    "ULTRACEMCO",
-    "HCLTECH"
-   ],
-   "symbol_keys": [
-    "ULTRACEMCO",
-    "HCLTECH"
-   ],
-   "keywords": [
-    "round-up"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T09:47+05:30"
-  },
-  {
-   "id": "d1e8ba39e6c9",
-   "kind": "news",
-   "time": "2026-12-15T07:00+05:30",
-   "source": "NSE announcements",
-   "headline": "Edelweiss MF - Edelweiss BSE LargeMid (60:40) Stable Dividend 50 ETF: the Net Asset Value (per unit) of Edelweiss MF - Edelweiss BSE LargeMid (60:40) Stable Dividend 50 ETF as on December 14, 2026 is Rs. 38.2023.",
-   "summary": "ELMDIV : Edelweiss Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of Edelweiss MF - Edelweiss BSE LargeMid (60:40) Stable Dividend 50 ETF as on December 14, 2026 is Rs. 38.2023. |SUBJECT: Declaration ",
-   "link": "",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "dividend"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T09:47+05:30"
-  },
-  {
-   "id": "91c8980bc0b9",
-   "kind": "news",
-   "time": "2026-12-15T07:00+05:30",
-   "source": "NSE announcements",
-   "headline": "SBI Mutual Fund - SBI NIFTY 1D Rate Liquid ETF - Growth: the Net Asset Value (per unit) of SBI Mutual Fund - SBI NIFTY 1D Rate Liquid ETF - Growth as on December 14, 2026 is Rs. 1069.5778.",
-   "summary": "SBILIQETF : SBI Funds Management Limited has informed the Exchange that the Net Asset Value (per unit) of SBI Mutual Fund - SBI NIFTY 1D Rate Liquid ETF - Growth as on December 14, 2026 is Rs. 1069.5778. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [
-    "SBIN"
-   ],
-   "symbol_keys": [
-    "SBIN"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T09:47+05:30"
-  },
-  {
-   "id": "21c484c7405e",
-   "kind": "news",
-   "time": "2026-12-15T07:00+05:30",
-   "source": "NSE announcements",
-   "headline": "SBI Mutual Fund - SBI BSE PSU Bank ETF: the Net Asset Value (per unit) of SBI Mutual Fund - SBI BSE PSU Bank ETF as on December 14, 2026 is Rs. 55.8755.",
-   "summary": "SBIPSUBNK : SBI Funds Management Limited has informed the Exchange that the Net Asset Value (per unit) of SBI Mutual Fund - SBI BSE PSU Bank ETF as on December 14, 2026 is Rs. 55.8755. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [
-    "SBIN"
-   ],
-   "symbol_keys": [
-    "SBIN"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T09:47+05:30"
-  },
-  {
-   "id": "115169611874",
-   "kind": "news",
-   "time": "2026-12-15T07:00+05:30",
-   "source": "NSE announcements",
-   "headline": "SBI Mutual Fund - SBI Nifty Smallcap 250 ETF: the Net Asset Value (per unit) of SBI Mutual Fund - SBI Nifty Smallcap 250 ETF as on December 14, 2026 is Rs. 18.0802.",
-   "summary": "SBISMLETF : SBI Funds Management Limited has informed the Exchange that the Net Asset Value (per unit) of SBI Mutual Fund - SBI Nifty Smallcap 250 ETF as on December 14, 2026 is Rs. 18.0802. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [
-    "SBIN"
-   ],
-   "symbol_keys": [
-    "SBIN"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T09:47+05:30"
-  },
-  {
-   "id": "b1175d8ce9c5",
-   "kind": "news",
-   "time": "2026-12-15T07:00+05:30",
-   "source": "NSE announcements",
-   "headline": "SBI Mutual Fund - SBI BSE India Defence ETF: the Net Asset Value (per unit) of SBI Mutual Fund - SBI BSE India Defence ETF as on December 14, 2026 is Rs. 81.2002.",
-   "summary": "SBIDEFETF : SBI Funds Management Limited has informed the Exchange that the Net Asset Value (per unit) of SBI Mutual Fund - SBI BSE India Defence ETF as on December 14, 2026 is Rs. 81.2002. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [
-    "SBIN"
-   ],
-   "symbol_keys": [
-    "SBIN"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T09:47+05:30"
-  },
-  {
-   "id": "bfcf78bd9333",
-   "kind": "news",
-   "time": "2026-12-15T07:00+05:30",
-   "source": "NSE announcements",
-   "headline": "SBI Mutual Fund - SBI Nifty200 Value 30 ETF: the Net Asset Value (per unit) of SBI Mutual Fund - SBI Nifty200 Value 30 ETF SBI Nifty200 Value 30 ETF as on December 14, 2026 is Rs. 14.6664.",
-   "summary": "SBIVALETF : SBI Funds Management Limited has informed the Exchange that the Net Asset Value (per unit) of SBI Mutual Fund - SBI Nifty200 Value 30 ETF SBI Nifty200 Value 30 ETF as on December 14, 2026 is Rs. 14.6664. |SUBJECT: Declaration of",
-   "link": "",
-   "symbols": [
-    "SBIN"
-   ],
-   "symbol_keys": [
-    "SBIN"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T09:47+05:30"
-  },
-  {
-   "id": "794a8c9b67c2",
-   "kind": "news",
-   "time": "2026-12-15T07:00+05:30",
-   "source": "NSE announcements",
-   "headline": "SBI Mutual Fund - SBI SILVER ETF: the Net Asset Value (per unit) of SBI Mutual Fund - SBI SILVER ETF as on December 14, 2026 is Rs. 145.8471.",
-   "summary": "SBISILVER : SBI Funds Management Limited has informed the Exchange that the Net Asset Value (per unit) of SBI Mutual Fund - SBI SILVER ETF as on December 14, 2026 is Rs. 145.8471. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [
-    "SBIN"
-   ],
-   "symbol_keys": [
-    "SBIN"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T09:47+05:30"
-  },
-  {
-   "id": "f5aa517a042f",
-   "kind": "news",
-   "time": "2026-12-15T07:00+05:30",
-   "source": "NSE announcements",
-   "headline": "SBI Nifty Midcap150 Momentum 50 ETF: the Net Asset Value (per unit) of SBI Nifty Midcap150 Momentum 50 ETF as on December 14, 2026 is Rs. 64.3913.",
-   "summary": "SBIMIDMOM : SBI Funds Management Limited has informed the Exchange that the Net Asset Value (per unit) of SBI Nifty Midcap150 Momentum 50 ETF as on December 14, 2026 is Rs. 64.3913. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [
-    "SBIN"
-   ],
-   "symbol_keys": [
-    "SBIN"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T09:47+05:30"
   }
  ]
 }
