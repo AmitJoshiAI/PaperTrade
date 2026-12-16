@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T05:13+05:30",
+ "generated_at": "2026-12-16T05:44+05:30",
  "feeds": [
   {
    "id": "nse",
@@ -17,7 +17,7 @@
    "items": 3,
    "error": null,
    "optional": false,
-   "seconds": 0.6
+   "seconds": 0.5
   },
   {
    "id": "bse",
@@ -28,7 +28,7 @@
    "optional": false,
    "path": "cffi_api",
    "skipped": [],
-   "seconds": 1.8
+   "seconds": 1.9
   },
   {
    "id": "et_markets",
@@ -37,7 +37,7 @@
    "items": 50,
    "error": null,
    "optional": false,
-   "seconds": 0.2
+   "seconds": 0.4
   },
   {
    "id": "et_stocks",
@@ -46,7 +46,7 @@
    "items": 50,
    "error": null,
    "optional": false,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "id": "bs_markets",
@@ -55,7 +55,7 @@
    "items": 0,
    "error": "ParseError: not well-formed (invalid token): line 227, column 27",
    "optional": false,
-   "seconds": 0.3
+   "seconds": 0.7
   },
   {
    "id": "bl_markets",
@@ -77,7 +77,7 @@
    "skipped": [
     "curl_cffi RSS: ValueError: RSS stale (newest item 2024-04-23)"
    ],
-   "seconds": 1.0
+   "seconds": 1.5
   },
   {
    "id": "cnbc",
@@ -86,19 +86,59 @@
    "items": 30,
    "error": null,
    "optional": false,
-   "seconds": 0.2
+   "seconds": 0.9
   }
  ],
  "optional_unavailable": [],
  "quotes_checked": 54,
  "movers": 1,
  "quotes_error": null,
- "new_alerts": 44,
+ "new_alerts": 2,
  "high_score": 6,
- "seconds": 5.4,
+ "seconds": 9.4,
  "theses": [],
  "watchlist_size": 54,
  "alerts": [
+  {
+   "id": "7d4c89fc09da",
+   "kind": "news",
+   "time": null,
+   "source": "Moneycontrol",
+   "headline": "US stocks tumble on rate hike fears; Oracle up on earnings",
+   "summary": "The S&P 500 Index declined 1.3%, with all 11 sectors finishing the session in the red. The Nasdaq 100 was off 0.9%",
+   "link": "https://www.moneycontrol.com/news/business/markets/us-stocks-tumble-on-rate-hike-fears-oracle-up-on-earnings-14104819.html",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:44+05:30"
+  },
+  {
+   "id": "ca3522e09163",
+   "kind": "news",
+   "time": "2026-12-16T05:27+05:30",
+   "source": "BusinessLine",
+   "headline": "Ananya Birla-led Svatantra Microfin raises ₹631 crore from anchor investors ahead of IPO",
+   "summary": "The microfinance lender has priced its public issue at ₹104-110 per share, valuing the company at around ₹10,200 crore.",
+   "link": "https://www.thehindubusinessline.com/markets/ananya-birla-led-svatantra-microfin-raises-631-crore-from-anchor-investors-ahead-of-ipo/article71820049.ece",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "IPO"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T05:44+05:30"
+  },
   {
    "id": "576ddc5267c9",
    "kind": "news",
@@ -268,7 +308,7 @@
    "time": "2026-12-16T05:13+05:30",
    "source": "Yahoo quotes",
    "headline": "CRWV +4.3% vs previous close (close 41.24, bar 2026-12-15)",
-   "summary": "Headlines this run: CoreWeave CDS spread jumps 34 bps to 1,293 as AI debt concerns persist; Oracle, Broadcom spreads narrow",
+   "summary": "No matching headline in this run's feeds.",
    "link": "https://finance.yahoo.com/quote/CRWV",
    "symbols": [
     "CRWV"
@@ -3244,46 +3284,6 @@
    ],
    "moving": [],
    "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T11:46+05:30"
-  },
-  {
-   "id": "cff6c74e2fd8",
-   "kind": "news",
-   "time": "2026-12-15T10:18+05:30",
-   "source": "BSE announcements",
-   "headline": "Shayona Engineering Ltd: Results-Delay in Financial Results",
-   "summary": "Result. With reference to the Company''s delay in submission of financial results for the half-year ended September 30, 2026, and the communication received from BSE Limited dated December 11, ....",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/426cfb72-9120-471f-9f71-225fe58da4d7.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-15T11:46+05:30"
-  },
-  {
-   "id": "80a60c434177",
-   "kind": "news",
-   "time": "2026-12-15T10:16+05:30",
-   "source": "NSE announcements",
-   "headline": "Motilal Oswal Mutual Fund - Motilal Oswal BSE Select IPO ETF: the Net Asset Value (per unit) of Motilal Oswal Mutual Fund - Motilal Oswal BSE Select IPO ETF as on December 14, 2026 is Rs. 48.98.",
-   "summary": "MOIPO : Motilal Oswal Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Motilal Oswal Mutual Fund - Motilal Oswal BSE Select IPO ETF as on December 14, 2026 is Rs. 48.98. |SUBJECT: Declaration",
-   "link": "",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO"
-   ],
-   "moving": [],
-   "score": 3,
    "high": false,
    "theses": [],
    "second_order_candidates": [],
