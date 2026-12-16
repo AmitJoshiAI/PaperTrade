@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-16T13:46+05:30",
+ "generated_at": "2026-12-16T15:53+05:30",
  "feeds": [
   {
    "id": "nse",
    "name": "NSE announcements",
    "ok": true,
-   "items": 693,
+   "items": 815,
    "error": null,
    "optional": false,
-   "seconds": 0.6
+   "seconds": 0.5
   },
   {
    "id": "nse_results",
@@ -17,7 +17,7 @@
    "items": 3,
    "error": null,
    "optional": false,
-   "seconds": 0.5
+   "seconds": 0.4
   },
   {
    "id": "bse",
@@ -28,7 +28,7 @@
    "optional": false,
    "path": "cffi_api",
    "skipped": [],
-   "seconds": 1.9
+   "seconds": 2.0
   },
   {
    "id": "et_markets",
@@ -53,9 +53,9 @@
    "name": "Business Standard",
    "ok": false,
    "items": 0,
-   "error": "ParseError: not well-formed (invalid token): line 136, column 53",
+   "error": "ParseError: not well-formed (invalid token): line 218, column 53",
    "optional": false,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "id": "bl_markets",
@@ -64,7 +64,7 @@
    "items": 60,
    "error": null,
    "optional": false,
-   "seconds": 0.2
+   "seconds": 0.5
   },
   {
    "id": "moneycontrol",
@@ -77,7 +77,7 @@
    "skipped": [
     "curl_cffi RSS: ValueError: RSS stale (newest item 2024-04-23)"
    ],
-   "seconds": 1.5
+   "seconds": 1.9
   },
   {
    "id": "cnbc",
@@ -91,14 +91,1279 @@
  ],
  "optional_unavailable": [],
  "quotes_checked": 54,
- "movers": 1,
+ "movers": 3,
  "quotes_error": null,
- "new_alerts": 86,
+ "new_alerts": 61,
  "high_score": 6,
- "seconds": 4.6,
+ "seconds": 5.8,
  "theses": [],
  "watchlist_size": 54,
  "alerts": [
+  {
+   "id": "ecff4b375465",
+   "kind": "news",
+   "time": null,
+   "source": "Moneycontrol",
+   "headline": "Juniper Hotels shares rise 7% to two-month high on luxury hotel launch in Bengaluru",
+   "summary": "Juniper Hotels operates eight assets and aims to double its room inventory and EBITDA by 2030-31.",
+   "link": "https://www.moneycontrol.com/news/business/markets/juniper-hotels-shares-rise-7-to-two-month-high-on-luxury-hotel-launch-in-bengaluru-14105306.html",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "enters/launches business"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "7e8dcb7f2144",
+   "kind": "price",
+   "time": "2026-12-16T15:53+05:30",
+   "source": "Yahoo quotes",
+   "headline": "HCLTECH -4.4% vs previous close (close 1462.0, bar 2026-12-16)",
+   "summary": "Headlines this run: Nifty IT down 2.5% as HCL Tech, Infosys, LTM crash; Indian IT stocks fall amid rebound in global tech shares",
+   "link": "https://finance.yahoo.com/quote/HCLTECH.NS",
+   "symbols": [
+    "HCLTECH"
+   ],
+   "symbol_keys": [
+    "HCLTECH"
+   ],
+   "keywords": [
+    "price move"
+   ],
+   "moving": [
+    "HCLTECH"
+   ],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "change_pct": -4.37,
+   "volume_x": 1.03,
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "9a8f7695415d",
+   "kind": "price",
+   "time": "2026-12-16T15:53+05:30",
+   "source": "Yahoo quotes",
+   "headline": "SBIN -4.1% vs previous close (close 1074.0, bar 2026-12-16)",
+   "summary": "Headlines this run: SBI Mutual Fund - SBI NIFTY 1D Rate Liquid ETF - Growth: the Net Asset Value (per unit) of SBI Mutual Fund - SBI NIFTY 1D Rate Liquid ETF - Growth as on December 15, 2026 is Rs. 1069.741. | SBI Mutual Fund - SBI BSE PSU Bank ETF: the Net Asset Value (per unit) of SBI Mutual Fund - SBI BSE PSU Bank ETF as on December 15, 2026 is Rs. 55.9563. | SBI Mutual Fund - SBI Nifty Smallcap 250 ETF: the Net Asset Value (per unit) of SBI Mutual Fund - SBI Nifty Smallcap 250 ETF as on December 15, 2026 is Rs. 18.0388.",
+   "link": "https://finance.yahoo.com/quote/SBIN.NS",
+   "symbols": [
+    "SBIN"
+   ],
+   "symbol_keys": [
+    "SBIN"
+   ],
+   "keywords": [
+    "price move"
+   ],
+   "moving": [
+    "SBIN"
+   ],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "change_pct": -4.06,
+   "volume_x": 1.68,
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "c3773baa53d8",
+   "kind": "news",
+   "time": "2026-12-16T15:50+05:30",
+   "source": "NSE announcements",
+   "headline": "Coastal Corporation Limited: Credit Rating",
+   "summary": "Coastal Corporation Limited has informed the Exchange about Credit Rating |SUBJECT: Credit Rating",
+   "link": "https://nsearchives.nseindia.in/corporate/COASTCORP_16122026154844_creditrating161226.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "rating"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "157fab89afb4",
+   "kind": "news",
+   "time": "2026-12-16T15:50+05:30",
+   "source": "BSE announcements",
+   "headline": "Coastal Corporation Ltd: Announcement under Regulation 30 (LODR)-Credit Rating",
+   "summary": "Company Update. Intimation regarding Credit Rating of the Company",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a3992a24-3044-4a75-aeb0-de361d509d17.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "rating"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "54f81d8c14d3",
+   "kind": "news",
+   "time": "2026-12-16T15:50+05:30",
+   "source": "BusinessLine",
+   "headline": "Svatantra Microfin, Sillverton Industries IPO Day 1: Sillverton IPO receives 51% subscription by mid-day, Svatantra only 4%",
+   "summary": "Svatantra Microfin, Sillverton Industries IPO LIVE Updates: Check live subscription status and more",
+   "link": "https://www.thehindubusinessline.com/markets/svatantra-microfin-sillverton-industries-ipo-gmp-live-updates-dec-16/article71817597.ece",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "IPO"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "b7d3168f1204",
+   "kind": "news",
+   "time": "2026-12-16T15:47+05:30",
+   "source": "NSE announcements",
+   "headline": "Rudrabhishek Enterprises Limited: 'Machine Readable Form / Legible copy of Financial Results'.",
+   "summary": "Rudrabhishek Enterprises Limited has informed the Exchange regarding 'Machine Readable Form / Legible copy of Financial Results'. |SUBJECT: Updates",
+   "link": "https://nsearchives.nseindia.in/corporate/REPL_16122026154703_Outcome_of_Board_Meeting.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "0b589e1e7a8d",
+   "kind": "news",
+   "time": "2026-12-16T15:43+05:30",
+   "source": "NSE announcements",
+   "headline": "Sustainable Energy Infra Trust: Sustainable Energy Infra Trust has informed regarding re-affirmation of Credit Ratings",
+   "summary": "Sustainable Energy Infra Trust has informed regarding re-affirmation of Credit Ratings |SUBJECT: Disclosure of details of any credit rating obtained by the InvIT and any change in such rating",
+   "link": "https://nsearchives.nseindia.in/corporate/SEITINVIT_16122026154208_SEIT_CreditRating_CRISIL_vf_sd.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "rating"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "5afbfd012090",
+   "kind": "news",
+   "time": "2026-12-16T15:43+05:30",
+   "source": "NSE announcements",
+   "headline": "Prince Pipes And Fittings Limited: Credit Rating- Revision",
+   "summary": "Prince Pipes And Fittings Limited has informed the Exchange about Credit Rating- Revision |SUBJECT: Credit Rating- Revision",
+   "link": "https://nsearchives.nseindia.in/corporate/PRINCEPIPE_16122026154313_PPFL_Credit_Rating.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "rating"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "d686a9080a8a",
+   "kind": "news",
+   "time": "2026-12-16T15:42+05:30",
+   "source": "NSE announcements",
+   "headline": "Virtual Galaxy Infotech Limited: Successful Launch of New Product \"NEXIVAULT\"",
+   "summary": "Virtual Galaxy Infotech Limited has informed the Exchange about Successful Launch of New Product \"NEXIVAULT\" |SUBJECT: Product launch",
+   "link": "https://nsearchives.nseindia.in/corporate/VIRTUAL_16122026154214_Intimation__Post_Product_Launch.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "enters/launches business"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "2ec49b6b2db5",
+   "kind": "news",
+   "time": "2026-12-16T15:42+05:30",
+   "source": "NSE announcements",
+   "headline": "SIGMA ADVANCED SYSTEMS LIMITED: The Exchange had sought clarification from SIGMA ADVANCED SYSTEMS LIMITED for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was required to clarify the following: -1. Standalone Statement of Cash Flow not submitted The response of the Company is enclosed.",
+   "summary": "The Exchange had sought clarification from SIGMA ADVANCED SYSTEMS LIMITED for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the",
+   "link": "https://nsearchives.nseindia.in/corporate/MEGASOFT_08122026141407_Clarification_to_NSE.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "20898a635f9e",
+   "kind": "news",
+   "time": "2026-12-16T15:38+05:30",
+   "source": "BSE announcements",
+   "headline": "Kaira Can Company Ltd: Announcement under Regulation 30 (LODR)-Credit Rating",
+   "summary": "Company Update. Credit Rating with Credit Rationale issued by CRISIL Rating Limited.",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/244597f3-c226-45f7-afa4-1bd0c09a1e3b.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "rating"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "8a12ff58d577",
+   "kind": "news",
+   "time": "2026-12-16T15:37+05:30",
+   "source": "NSE announcements",
+   "headline": "Eicher Motors Limited: Copy of Newspaper Publication for special window for transfer of physical securities",
+   "summary": "Eicher Motors Limited has informed the Exchange about Copy of Newspaper Publication for special window for transfer of physical securities |SUBJECT: Copy of Newspaper Publication",
+   "link": "https://nsearchives.nseindia.in/corporate/EICHERMOT_16122026153654_Specialwindownoticense.pdf",
+   "symbols": [
+    "EICHERMOT"
+   ],
+   "symbol_keys": [
+    "EICHERMOT"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "5572e55c1895",
+   "kind": "news",
+   "time": "2026-12-16T15:35+05:30",
+   "source": "BSE announcements",
+   "headline": "Prince Pipes and Fittings Ltd: Announcement under Regulation 30 (LODR)-Credit Rating",
+   "summary": "Company Update. Intimation under Regulation 30_Credit Rating",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4147a4a9-680c-4b6b-8b46-cc5471f362a0.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "rating"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "50077bb79aa4",
+   "kind": "news",
+   "time": "2026-12-16T15:35+05:30",
+   "source": "BSE announcements",
+   "headline": "Hindalco Industries Ltd: Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "summary": "Company Update. Please find enclosed herewith Press Release titled ''Hindalco and Rio Tinto sign MoU to explore joint venture to expand smelting capacity in Madhya Pradesh, India''",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5783771a-3d87-425a-b2b2-c23e9eed54a0.pdf",
+   "symbols": [
+    "HINDALCO"
+   ],
+   "symbol_keys": [
+    "HINDALCO"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "500391dfb1bc",
+   "kind": "news",
+   "time": "2026-12-16T15:34+05:30",
+   "source": "NSE announcements",
+   "headline": "Hindalco Industries Limited: a press release dated December 16, 2026, titled \"Hindalco and Rio Tinto sign MoU to explore joint venture to expand smelting capacity in Madhya Pradesh, India\".",
+   "summary": "Hindalco Industries Limited has informed the Exchange regarding a press release dated December 16, 2026, titled \"Hindalco and Rio Tinto sign MoU to explore joint venture to expand smelting capacity in Madhya Pradesh, India\". |SUBJECT: Press",
+   "link": "https://nsearchives.nseindia.in/corporate/HINDALCOIND_16122026153352_press_release_161226_signed.pdf",
+   "symbols": [
+    "HINDALCO"
+   ],
+   "symbol_keys": [
+    "HINDALCO"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "5028c2ccedc8",
+   "kind": "news",
+   "time": "2026-12-16T15:32+05:30",
+   "source": "BSE announcements",
+   "headline": "Mangalore Refinery and Petrochemicals Ltd: Closure of Trading Window",
+   "summary": "Insider Trading / SAST. Notice of closure of Trading Window for the Un-audited Financial Results for the quarter ended December 31, 2026.",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/da8b9164-6243-4240-9c21-7dd70f9dafc4.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "2e49766be45e",
+   "kind": "news",
+   "time": "2026-12-16T15:28+05:30",
+   "source": "NSE announcements",
+   "headline": "Trent Limited: Notice of Shareholders Meeting for Postal Ballot",
+   "summary": "Trent Limited has informed the Exchange about Notice of Shareholders Meeting for Postal Ballot |SUBJECT: Notice Of Shareholders Meetings-XBRL",
+   "link": "https://nsearchives.nseindia.in/corporate/xbrl/NOTICE_OF_SHAREHOLDERS_MEETINGS_167_WebXMLFile_20261216_152836240.xml",
+   "symbols": [
+    "TRENT"
+   ],
+   "symbol_keys": [
+    "TRENT"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "70788cb445fc",
+   "kind": "news",
+   "time": "2026-12-16T15:22+05:30",
+   "source": "BSE announcements",
+   "headline": "Oricon Enterprises Ltd-$: Shareholder Meeting / Postal Ballot-Notice of Postal Ballot",
+   "summary": "AGM/EGM. Postal Ballot Notice to Shareholders for approving Promoter reclassification, Buyback and Alteration of Memorandum of Association of the Company.",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/395d38c3-99c6-4ddf-b3e2-750d48f2f5d3.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "buyback"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "d0c7af5d3474",
+   "kind": "news",
+   "time": "2026-12-16T15:22+05:30",
+   "source": "BSE announcements",
+   "headline": "Signatureglobal (India) Ltd: Intimation Pursuant To Regulation 30 Of SEBI Listing Regulations 2015",
+   "summary": "Company Update. Intimation pursuant to Regulation 30 of SEBI Listing Regulations 2015- ESG Rating for the Financial Year 2025-26",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fe67675b-6287-4339-bbc3-1db7d747924e.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "listing",
+    "SEBI",
+    "rating"
+   ],
+   "moving": [],
+   "score": 5,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "0827205b74c8",
+   "kind": "news",
+   "time": "2026-12-16T15:21+05:30",
+   "source": "NSE announcements",
+   "headline": "Signatureglobal (India) Limited: ESG Rating for the Financial Year 2025-26",
+   "summary": "Signatureglobal (India) Limited has informed the Exchange about ESG Rating for the Financial Year 2025-26 |SUBJECT: General Updates",
+   "link": "https://nsearchives.nseindia.in/corporate/SGLOBAL_16122026152019_reg30esgratingsigned.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "rating"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "3afe8986e742",
+   "kind": "news",
+   "time": "2026-12-16T15:20+05:30",
+   "source": "BSE announcements",
+   "headline": "Eicher Motors Ltd: Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "summary": "Company Update. Newspaper advertisement for special window for transfer of physical securities",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ff943d17-3097-43c2-842c-03074509465b.pdf",
+   "symbols": [
+    "EICHERMOT"
+   ],
+   "symbol_keys": [
+    "EICHERMOT"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "221d4bb2de2a",
+   "kind": "news",
+   "time": "2026-12-16T15:15+05:30",
+   "source": "NSE announcements",
+   "headline": "Medplus Health Services Limited: Post-Buyback public announcement regarding Buyback of Equity Shares",
+   "summary": "Post-Buyback public announcement regarding Buyback of Equity Shares |SUBJECT: Copy of Newspaper Publication",
+   "link": "https://nsearchives.nseindia.in/corporate/MEDPLUS_16122026151351_MedPlus_Post_Buyback_NP_Intimation.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "buyback"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "7e5b08fb3cd2",
+   "kind": "news",
+   "time": "2026-12-16T15:15+05:30",
+   "source": "BSE announcements",
+   "headline": "Medplus Health Services Ltd: Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "summary": "Company Update. Post-Buyback Public Announcement regarding Buyback of Equity Shares",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1951af11-32d8-4c81-abd1-b4034cba9d11.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "buyback"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "939e174f9fb1",
+   "kind": "news",
+   "time": "2026-12-16T15:11+05:30",
+   "source": "ET Markets",
+   "headline": "Carlsberg India IPO: Is this beer stock worth a toast?",
+   "summary": "",
+   "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlsberg-india-ipo-is-this-beer-stock-worth-a-toast/videoshow/136785118.cms",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "IPO"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "bbaad23d9692",
+   "kind": "news",
+   "time": "2026-12-16T15:08+05:30",
+   "source": "BSE announcements",
+   "headline": "Trent Ltd: Shareholder Meeting / Postal Ballot-Notice of Postal Ballot",
+   "summary": "AGM/EGM. Notice of Postal Ballot",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5e1e8527-d788-4f95-b008-5d957e3c5a74.pdf",
+   "symbols": [
+    "TRENT"
+   ],
+   "symbol_keys": [
+    "TRENT"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "5d68f4abce79",
+   "kind": "news",
+   "time": "2026-12-16T15:07+05:30",
+   "source": "NSE announcements",
+   "headline": "Trent Limited: Notice of Postal Ballot",
+   "summary": "Trent Limited has informed the Exchange regarding Notice of Postal Ballot |SUBJECT: Shareholders meeting",
+   "link": "https://nsearchives.nseindia.in/corporate/TRENT_16122026150718_PostalBallotNoticeAppointmentofDirectorsDec2026.pdf",
+   "symbols": [
+    "TRENT"
+   ],
+   "symbol_keys": [
+    "TRENT"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "77d1e3ca0d9d",
+   "kind": "news",
+   "time": "2026-12-16T15:06+05:30",
+   "source": "BSE announcements",
+   "headline": "Valencia Nutrition Ltd: Announcement under Regulation 30 (LODR)-Change in Management",
+   "summary": "Company Update. Pursuant to Reg. 30 of SEBI LODR Regulations, 2015, the Board of Directors of Valencia Nutrition Limited at its meeting held today, approved /noted: 1 Resignation of Mr. Ashish Kamdar ....",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8869dd3d-3fb2-4964-9479-302e903f0053.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "SEBI"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "0b6fe57ff03e",
+   "kind": "news",
+   "time": "2026-12-16T15:05+05:30",
+   "source": "NSE announcements",
+   "headline": "BF Utilities Limited: The Exchange had sought clarification from BF Utilities Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was required to clarify the following: -1. Consolidated Financial Results not submitted The response of the Company is enclosed.",
+   "summary": "The Exchange had sought clarification from BF Utilities Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company w",
+   "link": "https://nsearchives.nseindia.in/corporate/BFUTILITIE_09122026112409_NSE_Clarification_on_XBRL_result_30092026_09122026.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "371712d6e114",
+   "kind": "news",
+   "time": "2026-12-16T15:04+05:30",
+   "source": "BSE announcements",
+   "headline": "Agribio Spirits Ltd: Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "summary": "Company Update. Merger Update- Newspaper Publication",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/56b8c77f-e2b9-43c2-998e-8915b384ab26.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "M&A"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "8c5335b5d7fb",
+   "kind": "news",
+   "time": "2026-12-16T15:03+05:30",
+   "source": "NSE announcements",
+   "headline": "The Phoenix Mills Limited: Acquisition",
+   "summary": "The Phoenix Mills Limited has informed the Exchange about Acquisition |SUBJECT: Acquisition",
+   "link": "https://nsearchives.nseindia.in/corporate/PHOENIXLTD_16122026150343_PML_SGH_acquisitionIntimationl_final.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "M&A"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "136310da4a59",
+   "kind": "news",
+   "time": "2026-12-16T15:00+05:30",
+   "source": "NSE announcements",
+   "headline": "Hatsun Agro Product Limited: Credit Rating",
+   "summary": "Hatsun Agro Product Limited has informed the Exchange about Credit Rating |SUBJECT: Credit Rating",
+   "link": "https://nsearchives.nseindia.in/corporate/HATSUN_16122026145951_Credit_rating_intimationsd.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "rating"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "239fb0dc772c",
+   "kind": "news",
+   "time": "2026-12-16T14:59+05:30",
+   "source": "NSE announcements",
+   "headline": "Sun TV Network Limited: Intimation of ESG Rating by NSE Sustainability Ratings & Analytics Limited",
+   "summary": "Sun TV Network Limited has informed the Exchange about Intimation of ESG Rating by NSE Sustainability Ratings & Analytics Limited |SUBJECT: General Updates",
+   "link": "https://nsearchives.nseindia.in/corporate/SUNTV1_16122026145905_SunTVESGRating2026.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "rating"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "5df96b69947e",
+   "kind": "news",
+   "time": "2026-12-16T14:57+05:30",
+   "source": "NSE announcements",
+   "headline": "Hatsun Agro Product Limited: General Updates on ESG Rating assigned by NSE Sustainability Ratings and Analytics Limited",
+   "summary": "Hatsun Agro Product Limited has informed the Exchange about General Updates on ESG Rating assigned by NSE Sustainability Ratings and Analytics Limited |SUBJECT: General Updates",
+   "link": "https://nsearchives.nseindia.in/corporate/HATSUN_16122026145647_HAPLESGRatingssd.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "rating"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "82f823ef6d09",
+   "kind": "news",
+   "time": "2026-12-16T14:56+05:30",
+   "source": "NSE announcements",
+   "headline": "The Phoenix Mills Limited: Acquisition (including agreement to acquire)",
+   "summary": "THE PHOENIX MILLS LIMITED has informed the Exchange regarding Acquisition (including agreement to acquire) |SUBJECT: Acquisition (including agreement to acquire)-XBRL",
+   "link": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_2579_WebXMLFile_20261216_145658956.xml",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "M&A"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "a628cc534f32",
+   "kind": "news",
+   "time": "2026-12-16T14:55+05:30",
+   "source": "BSE announcements",
+   "headline": "GTT Data Solutions Ltd: Intimation Of Fine Imposed By BSE Limited For Non-Compliance With Regulation 23(9) Of The SEBI LODR Regulations.",
+   "summary": "Company Update. Intimation of fine imposed by BSE Limited for non-compliance with Regulation 23(9) of SEBI LODR Regulations",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ee852ff3-43fd-4605-aa5e-d2005473b859.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "SEBI"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "057283165ae3",
+   "kind": "news",
+   "time": "2026-12-16T14:55+05:30",
+   "source": "BSE announcements",
+   "headline": "Sun TV Network Ltd: Disclosure Under Regulation 30 Of SEBI LODR 2015",
+   "summary": "Company Update. Intimation of ESG rating by NSE Sustainability Ratings & Analytics Limited",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/929635f8-99ab-42d3-9ba4-907c27317999.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "SEBI",
+    "rating"
+   ],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "dec52adb38f5",
+   "kind": "news",
+   "time": "2026-12-16T14:54+05:30",
+   "source": "BSE announcements",
+   "headline": "The Phoenix Mills Ltd: Announcement under Regulation 30 (LODR)-Acquisition",
+   "summary": "Company Update. Please refer the attached letter",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0545676f-7752-44d3-a51d-3486ed88edf1.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "M&A"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "58330adff4b2",
+   "kind": "news",
+   "time": "2026-12-16T14:53+05:30",
+   "source": "BSE announcements",
+   "headline": "Valencia Nutrition Ltd: Board Meeting Outcome for Outcome Of Board Meeting Held On Wednesday, December 16, 2026 At 01:30 P.M. And Concluded At 01:45 P.M.",
+   "summary": "Others. Pursuant to Regulation 30 (2) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (\"SEBI LODR Regulations\"), we wish to inform your good office that the Board ....",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/29543f81-a339-4db3-97e4-8611e4aee5de.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "SEBI"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "cdafb7d527bd",
+   "kind": "news",
+   "time": "2026-12-16T14:49+05:30",
+   "source": "NSE announcements",
+   "headline": "GAIL (India) Limited: Outcome of Board Meeting held on 16-Dec-2026 for Dividend",
+   "summary": "GAIL (India) Limited has informed the Exchange regarding Outcome of Board Meeting held on 16-Dec-2026 for Dividend |SUBJECT: Outcome of Board Meeting-XBRL",
+   "link": "https://nsearchives.nseindia.in/corporate/xbrl/OUTCOME_1594_WebXMLFile_20261216_144946274.xml",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "dividend"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "ef29c449c156",
+   "kind": "news",
+   "time": "2026-12-16T14:49+05:30",
+   "source": "NSE announcements",
+   "headline": "Tata Motors Passenger Vehicles Limited: a press release dated December 16, 2026, titled \"Tata Motors Passenger Vehicles signs MoU with Government of Gujarat for a new vehicle manufacturing unit in Sanand\".",
+   "summary": "Tata Motors Passenger Vehicles Limited has informed the Exchange regarding a press release dated December 16, 2026, titled \"Tata Motors Passenger Vehicles signs MoU with Government of Gujarat for a new vehicle manufacturing unit in Sanand\".",
+   "link": "https://nsearchives.nseindia.in/corporate/TATAMOTORSSJS_16122026144902_NSEBSESanand.pdf",
+   "symbols": [
+    "TMPV"
+   ],
+   "symbol_keys": [
+    "TMPV"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "d83b19495947",
+   "kind": "news",
+   "time": "2026-12-16T14:46+05:30",
+   "source": "BSE announcements",
+   "headline": "Tata Motors Passenger Vehicles Ltd: Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "summary": "Company Update. Pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015, we are enclosing herewith a Press Release titled ''Tata Motors Passenger Vehicles signs MoU with Government of Gujarat for ....",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/06447213-97ca-4c1f-9d61-e865d81258e4.pdf",
+   "symbols": [
+    "TMPV"
+   ],
+   "symbol_keys": [
+    "TMPV"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "a84c2c8ebd71",
+   "kind": "news",
+   "time": "2026-12-16T14:43+05:30",
+   "source": "BSE announcements",
+   "headline": "Hatsun Agro Product Ltd: Announcement under Regulation 30 (LODR)-Credit Rating",
+   "summary": "Company Update. Credit Rating received from CRISIL",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/34208a58-9825-40f9-9ed3-959780a4381a.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "rating"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "7420698e02ba",
+   "kind": "news",
+   "time": "2026-12-16T14:43+05:30",
+   "source": "BSE announcements",
+   "headline": "Megastar Foods Ltd: Disclosures under Reg. 10(5) in respect of acquisition under Reg. 10(1)(a) of SEBI (SAST) Regulations, 2011",
+   "summary": "Insider Trading / SAST. The Exchange has received the disclosure under Regulation 10(5) in respect of acquisition under Regulation 10(1)(a) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, ....",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2BAEC037_C68C_478E_8525_31DFB9695B8F_144325.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "M&A"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "513e7317a8d3",
+   "kind": "news",
+   "time": "2026-12-16T14:43+05:30",
+   "source": "BSE announcements",
+   "headline": "Kanpur Plastipack Ltd: Announcement under Regulation 30 (LODR)-Credit Rating",
+   "summary": "Company Update. Credit Rating-Update",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f1e162d0-b8d4-40ba-ac85-1e0a90b2b54a.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "rating"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "267a6899d4e2",
+   "kind": "news",
+   "time": "2026-12-16T14:42+05:30",
+   "source": "BSE announcements",
+   "headline": "TeleCanor Global Ltd: QUARTER AND HALF YEAR ENDED 30 SEPTEMBER 2026",
+   "summary": "Result. QUARTER AND HALF YEAR ENDED 30 SEP 2026",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e28be500-f7f4-4158-8d13-889e80117ecd.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "82407e827b56",
+   "kind": "news",
+   "time": "2026-12-16T14:41+05:30",
+   "source": "NSE announcements",
+   "headline": "Kanpur Plastipack Limited: Credit Rating",
+   "summary": "Kanpur Plastipack Limited has informed the Exchange about Credit Rating |SUBJECT: Credit Rating",
+   "link": "https://nsearchives.nseindia.in/corporate/KANPRPLA_16122026144047_Intimation_Credit_Rating16-12-2026with_Rationale.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "rating"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "6ffc1d05ac18",
+   "kind": "news",
+   "time": "2026-12-16T14:40+05:30",
+   "source": "BSE announcements",
+   "headline": "Hatsun Agro Product Ltd: ESG Rating",
+   "summary": "Company Update. ESG Rating assigned by NSE Sustainability Ratings and Analytics Limited",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/557d46bb-fbc6-4bef-b15f-08845fad876d.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "rating"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "00531c559e88",
+   "kind": "news",
+   "time": "2026-12-16T14:38+05:30",
+   "source": "NSE announcements",
+   "headline": "Profectus Capital Private Limited: Credit rating",
+   "summary": "Credit rating |SUBJECT: Credit rating",
+   "link": "https://nsearchives.nseindia.in/content/debt/WDM/PROFECTUS2396_16122026143700_Intimation16122026.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "rating"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "bc17721a39c5",
+   "kind": "news",
+   "time": "2026-12-16T14:31+05:30",
+   "source": "NSE announcements",
+   "headline": "Kontor Space Limited: The Exchange had sought clarification from Kontor Space Limited for the quarter ended 30-Sep-2025 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was required to clarify the following: The response of the Company is enclosed.",
+   "summary": "The Exchange had sought clarification from Kontor Space Limited for the quarter ended 30-Sep-2025 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company w",
+   "link": "https://nsearchives.nseindia.in/corporate/KONTORSPACE_29102026143841_Financial_Results_Reply.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "301d6dc0ee1f",
+   "kind": "news",
+   "time": "2026-12-16T14:26+05:30",
+   "source": "NSE announcements",
+   "headline": "Alldigi Tech Limited: Copy of Newspaper Publication on Dispatch of Letter of Offer and Tender Forms for Buyback",
+   "summary": "Alldigi Tech Limited has informed the Exchange about Copy of Newspaper Publication on Dispatch of Letter of Offer and Tender Forms for Buyback |SUBJECT: Copy of Newspaper Publication",
+   "link": "https://nsearchives.nseindia.in/corporate/ALLSEC_16122026142629_Newspaper_Advt_16122026.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "buyback"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "b15f419073be",
+   "kind": "news",
+   "time": "2026-12-16T14:25+05:30",
+   "source": "NSE announcements",
+   "headline": "Transwarranty Finance Limited: The Exchange had sought clarification from Transwarranty Finance Limited for the quarter ended 31-Dec-2025 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was required to clarify the following: The response of the Company is enclosed.",
+   "summary": "The Exchange had sought clarification from Transwarranty Finance Limited for the quarter ended 31-Dec-2025 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the ",
+   "link": "https://nsearchives.nseindia.in/corporate/TFL_18112026210636_ClarificationLetterFinalsd.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "ef0ba087ccb6",
+   "kind": "news",
+   "time": "2026-12-16T14:25+05:30",
+   "source": "BSE announcements",
+   "headline": "Karur Vysya Bank Ltd: Environmental, Social and Governance (ESG) Rating Intimation",
+   "summary": "Company Update. Karur Vysya Bank Ltd has informed BSE regarding \"Environmental, Social and Governance (ESG) Rating Intimation\".<BR>",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8ACD4C03-1E7B-4646-AF56-3DCEB31A92AA-142547.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "rating"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "7a8ba64bbd1c",
+   "kind": "news",
+   "time": "2026-12-16T14:24+05:30",
+   "source": "BSE announcements",
+   "headline": "Alldigi Tech Ltd: Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "summary": "Company Update. Newspaper Advertisement on Dispatch of Letter of Offer and Tender Forms for Buyback",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6a1fbc6e-998f-446d-93ea-3c6de024d66a.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "buyback"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "febc288da846",
+   "kind": "news",
+   "time": "2026-12-16T14:24+05:30",
+   "source": "BusinessLine",
+   "headline": "SEBI to allow private stock lending deals to aid short selling, sources say",
+   "summary": "The proposed ‌change would remove what critics argue has been a long-standing obstacle to betting against ​Indian stocks",
+   "link": "https://www.thehindubusinessline.com/markets/sebi-to-allow-private-stock-lending-deals-to-aid-short-selling-sources-say/article71821743.ece",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "SEBI",
+    "report/sources"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "cc18f311a710",
+   "kind": "news",
+   "time": "2026-12-16T14:23+05:30",
+   "source": "NSE announcements",
+   "headline": "Bajaj Auto Limited: Action(s) taken or orders passed (sub-para 20)",
+   "summary": "BAJAJ AUTO LIMITED has informed the Exchange about Action(s) taken or orders passed (sub-para 20) |SUBJECT: Actions initiated/taken or orders passed-XBRL",
+   "link": "https://nsearchives.nseindia.in/corporate/xbrl/AIATOP_2750_WebXMLFile_20261216_142303366.xml",
+   "symbols": [
+    "BAJAJ-AUTO"
+   ],
+   "symbol_keys": [
+    "BAJAJ-AUTO"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "2254c6b1f7c0",
+   "kind": "news",
+   "time": "2026-12-16T14:16+05:30",
+   "source": "NSE announcements",
+   "headline": "HDFC Bank Limited: Confirmation of Redemption/Payment of Interest and Principal",
+   "summary": "Confirmation of Redemption/Payment of Interest and Principal |SUBJECT: Confirmation of Redemption/Payment of Interest and Principal",
+   "link": "https://nsearchives.nseindia.in/content/debt/WDM/HDFCBANK2_16122026141638_SE_Intimation_Reg_30_57_3_22-23_161226.pdf",
+   "symbols": [
+    "HDFCBANK"
+   ],
+   "symbol_keys": [
+    "HDFCBANK"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "a67918ed0425",
+   "kind": "news",
+   "time": "2026-12-16T14:00+05:30",
+   "source": "NSE announcements",
+   "headline": "Karur Vysya Bank Limited: ESG Rating",
+   "summary": "Karur Vysya Bank Limited has informed the Exchange about ESG Rating |SUBJECT: General Updates",
+   "link": "https://nsearchives.nseindia.in/corporate/KARURVYSYA_16122026140009_NSE_BSE_ESG_Rating_DSC.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "rating"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "b50dccdddf10",
+   "kind": "news",
+   "time": "2026-12-16T13:57+05:30",
+   "source": "NSE announcements",
+   "headline": "Gala Precision Engineering Limited: Credit Rating- Revision",
+   "summary": "Gala Precision Engineering Limited has informed the Exchange about Credit Rating- Revision |SUBJECT: Credit Rating- Revision",
+   "link": "https://nsearchives.nseindia.in/corporate/GALAPRE_16122026135726_Credit_ratingintimation.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "rating"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "8ded5634e26b",
+   "kind": "news",
+   "time": "2026-12-16T13:54+05:30",
+   "source": "NSE announcements",
+   "headline": "Ajax Engineering Limited: a press release dated December 16, 2026, titled \"AJAX ENGINEERING ENTERS THE GLOBAL CONSTRUCTION EQUIPMENT ATTACHMENTS MARKET WITH ACQUISITION OF VEERYA ATTACHMENTS PVT LTD\".",
+   "summary": "Ajax Engineering Limited has informed the Exchange regarding a press release dated December 16, 2026, titled \"AJAX ENGINEERING ENTERS THE GLOBAL CONSTRUCTION EQUIPMENT ATTACHMENTS MARKET WITH ACQUISITION OF VEERYA ATTACHMENTS PVT LTD\". |SUB",
+   "link": "https://nsearchives.nseindia.in/corporate/AJAX123_16122026135344_Press_release__2__sd.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "M&A",
+    "enters/launches business"
+   ],
+   "moving": [],
+   "score": 5,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
+  {
+   "id": "c484d137d7e3",
+   "kind": "news",
+   "time": "2026-12-16T13:48+05:30",
+   "source": "NSE announcements",
+   "headline": "Bajaj Auto Limited: Action(s) initiated or orders passed",
+   "summary": "Bajaj Auto Limited has informed the Exchange about Action(s) initiated or orders passed |SUBJECT: Action(s) initiated or orders passed",
+   "link": "https://nsearchives.nseindia.in/corporate/lkwalimbe_bajajauto_co_in_16122026134828_SE_Intimation_-_GST_Order_-_16_Dec_26.pdf",
+   "symbols": [
+    "BAJAJ-AUTO"
+   ],
+   "symbol_keys": [
+    "BAJAJ-AUTO"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-16T15:53+05:30"
+  },
   {
    "id": "9873be584677",
    "kind": "news",
@@ -410,7 +1675,12 @@
    "score": 6,
    "high": true,
    "theses": [],
-   "second_order_candidates": [],
+   "second_order_candidates": [
+    "Winner: UltraTech (ULTRACEMCO) gains a new subsidiary/logistics vehicle; the filename (\"Portlink_Incorporation\") suggests a port/logistics entity, which would cut its own bulk cement freight and handling cost. PDF not readable from this sandbox, so size and purpose are unconfirmed.",
+    "Losers: none clear; third-party coastal/bulk logistics providers lose volume only if the entity is large, which is not shown.",
+    "Catalyst: surprise - incorporation filing 2026-12-16 13:29 IST, no dated follow-up.",
+    "Thesis fit: none (no draft: purpose and size unknown, fails checklist)"
+   ],
    "first_seen": "2026-12-16T13:46+05:30"
   },
   {
@@ -455,7 +1725,12 @@
    "score": 6,
    "high": true,
    "theses": [],
-   "second_order_candidates": [],
+   "second_order_candidates": [
+    "Winner: see [2cfc160f6e29]; same filing as the NSE one.",
+    "Losers: none clear",
+    "Catalyst: surprise - same filing as [2cfc160f6e29]",
+    "Thesis fit: none"
+   ],
    "first_seen": "2026-12-16T13:46+05:30"
   },
   {
@@ -1833,7 +3108,12 @@
    "score": 6,
    "high": true,
    "theses": [],
-   "second_order_candidates": [],
+   "second_order_candidates": [
+    "Winner: see [bd8e3d319503]; NSE copy of the Power Grid acquisition filing (REG30 XML, 11:59 IST today). Likely a transmission SPV bought under tariff-based bidding, giving regulated incremental returns.",
+    "Losers: none clear; terms unread.",
+    "Catalyst: surprise - same filing as [bd8e3d319503]",
+    "Thesis fit: none (no draft: terms unknown, fails checklist)"
+   ],
    "first_seen": "2026-12-16T13:46+05:30"
   },
   {
@@ -1964,1288 +3244,6 @@
     "Thesis fit: none (sector rotation, a coin flip, no draft)"
    ],
    "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "161e8c018e73",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "Svatantra Microfin IPO: Can the resilient lender sustain its growth momentum?",
-   "summary": "While robust AUM expansion and operating leverage underpin growth, exposure to unsecured loans and rate headwinds warrant near-term caution",
-   "link": "https://www.moneycontrol.com/news/business/moneycontrol-research/svatantra-microfin-ipo-can-the-resilient-lender-sustain-its-growth-momentum-14104944.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "1e8fe4797972",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "Svatantra Microfin's Rs 2,115 crore IPO opens for subscription; should you apply? 10 key things to know",
-   "summary": "Ananya Birla has said the company plans to strengthen its microfinance positioning and support inorganic growth, housing as an asset class and technology investments.",
-   "link": "https://www.moneycontrol.com/news/business/ipo/svatantra-microfin-s-rs-2-115-crore-ipo-opens-today-for-subscription-should-you-apply-10-key-things-to-know-14104311.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "48c74ad6a3ff",
-   "kind": "news",
-   "time": "2026-12-16T11:41+05:30",
-   "source": "BSE announcements",
-   "headline": "AJC Jewel Manufacturers Ltd: Announcement under Regulation 30 (LODR)-Earnings Call Transcript",
-   "summary": "Company Update. H1 27",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/12410a75-91e9-421b-adc8-ea963c5469a8.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "9392e4688f2a",
-   "kind": "news",
-   "time": "2026-12-16T11:36+05:30",
-   "source": "NSE announcements",
-   "headline": "Bosch Limited: Board Meeting to be held on 03-Feb-2027 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Other business.",
-   "summary": "BOSCH LIMITED has informed the Exchange about Board Meeting to be held on 03-Feb-2027 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Other business. |SUBJECT: Board Me",
-   "link": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_249_WebXMLFile_20261216_113632700.xml",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "787610182f47",
-   "kind": "news",
-   "time": "2026-12-16T11:31+05:30",
-   "source": "BSE announcements",
-   "headline": "Tata Consultancy Services Ltd: Press Release - TCS Study Finds 86% Of Manufacturers Using AI In Production See Margin Gains",
-   "summary": "Company Update. Press Release - TCS study finds 86% of manufacturers using AI in production see margin gains",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1634d66f-abd3-4558-9218-cbca52171e3b.pdf",
-   "symbols": [
-    "TCS"
-   ],
-   "symbol_keys": [
-    "TCS"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "ea9d95779183",
-   "kind": "news",
-   "time": "2026-12-16T11:30+05:30",
-   "source": "NSE announcements",
-   "headline": "Tata Consultancy Services Limited: 'Press Release - TCS study finds 86% of manufacturers using AI in production see margin gains'.",
-   "summary": "Tata Consultancy Services Limited has informed the Exchange regarding 'Press Release - TCS study finds 86% of manufacturers using AI in production see margin gains'. |SUBJECT: Updates",
-   "link": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_16122026112447_PR_16Dec26_Signed.pdf",
-   "symbols": [
-    "TCS"
-   ],
-   "symbol_keys": [
-    "TCS"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "21f4614d5974",
-   "kind": "news",
-   "time": "2026-12-16T11:30+05:30",
-   "source": "BSE announcements",
-   "headline": "Bosch Ltd: Closure of Trading Window",
-   "summary": "Insider Trading / SAST. Intimation of closure of trading window for the purpose of declaration of unaudited financial results for the quarter ending December 31, 2026",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ff843084-4f59-4744-9462-72131a4bf07e.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "8fd916967883",
-   "kind": "news",
-   "time": "2026-12-16T11:29+05:30",
-   "source": "NSE announcements",
-   "headline": "Inventurus Knowledge Solutions Limited: Amalgamation/ Merger",
-   "summary": "Inventurus Knowledge Solutions Limited has informed the Exchange regarding Amalgamation/ Merger |SUBJECT: Amalgamation OR Merger-XBRL",
-   "link": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_24260_WebXMLFile_20261216_112919581.xml",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "M&A"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "e3413b957ac5",
-   "kind": "news",
-   "time": "2026-12-16T11:28+05:30",
-   "source": "BSE announcements",
-   "headline": "Kovai Medical Center & Hospital Ltd: Closure of Trading Window",
-   "summary": "Insider Trading / SAST. The trading window for trading in Company''s securities shall remain closed from 01st January,2027 till the end of 48hours after the declaration of Un-Audited Financial results for the ....",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7af7189a-b39c-48e1-9771-02a5502dde9a.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "e333f6beeb76",
-   "kind": "news",
-   "time": "2026-12-16T11:28+05:30",
-   "source": "BSE announcements",
-   "headline": "Inventurus Knowledge Solutions Ltd: Disclosure Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015. - (I) Merger Of Healthland Holding Inc. And Healthland, Inc., Wholly Owned Step-Down Subsidiaries With And Into Trubridge, Inc., A Wholly Owned Step-Down Subsidiary And (Ii) Merger Of Inetxperts, Corp., Wholly Owned Step-Down Subsidiary, With And Into Trubridge, Inc.",
-   "summary": "Company Update. Enclosed is intimation with respect to: 1. Merger of Healthland Holding Inc. and Healthland Inc. with Trubridge Inc. 2. Merger of iNetXperts, Corp. with Trubridge Inc.",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6c285146-0580-40bc-a8c3-886b9a4c4aec.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "M&A"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "6c65fa9cc9ec",
-   "kind": "news",
-   "time": "2026-12-16T11:27+05:30",
-   "source": "BSE announcements",
-   "headline": "Bosch Ltd: Board Meeting Intimation for Intimation Of Board Meeting Under Reg. 29 Of SEBI LODR And Trading Window Closure",
-   "summary": "Board Meeting. Bosch Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 03/02/2027 ,inter alia, to consider and approve Intimation of Board Meeting under Reg. ....",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/91b29ff8-4bf7-4035-8ad5-85250e537940.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "SEBI"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "2c5fef14d849",
-   "kind": "news",
-   "time": "2026-12-16T11:23+05:30",
-   "source": "BSE announcements",
-   "headline": "Kalyani Forge Ltd: Announcement Under Regulation 30 Of SEBI LODR Regulations, 2015",
-   "summary": "Company Update. Clarification sought from the company with respect to the price movement is enclosed.",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cb403d43-f347-4b06-8382-e8318c5aab9c.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "SEBI"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "253a3d34fb27",
-   "kind": "news",
-   "time": "2026-12-16T11:21+05:30",
-   "source": "NSE announcements",
-   "headline": "Waaree Energies Limited: Commencement or postponement (Sub-para 1-Para B)",
-   "summary": "WAAREE ENERGIES LIMITED has informed the Exchange about Commencement or postponement (Sub-para 1-Para B) |SUBJECT: Commencement or postponement (Sub-para 1-Para B)",
-   "link": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_20023_WebXMLFile_20261216_112157429.xml",
-   "symbols": [
-    "WAAREEENER"
-   ],
-   "symbol_keys": [
-    "WAAREEENER"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "d9a304b0b446",
-   "kind": "news",
-   "time": "2026-12-16T11:20+05:30",
-   "source": "NSE announcements",
-   "headline": "Inventurus Knowledge Solutions Limited: (i) Merger of Healthland Holding Inc. and Healthland, Inc., wholly owned step-down subsidiaries with and into TruBridge, Inc., a wholly owned step-down subsidiary and (ii) Merger of iNetXperts, Corp., wholly owned step-down subsidiary, with and into TruBridge, Inc.",
-   "summary": "Inventurus Knowledge Solutions Limited has informed the Exchange about (i) Merger of Healthland Holding Inc. and Healthland, Inc., wholly owned step-down subsidiaries with and into TruBridge, Inc., a wholly owned step-down subsidiary and (i",
-   "link": "https://nsearchives.nseindia.in/corporate/IKS2006_16122026112005_MergerSEDisclosure16Dec026SEUpload.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "M&A"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "3ac5e9bd840b",
-   "kind": "news",
-   "time": "2026-12-16T11:19+05:30",
-   "source": "NSE announcements",
-   "headline": "Sustainable Energy Infra Trust: Sustainable Energy Infra Trust has informed regarding the update on Credit rating",
-   "summary": "Sustainable Energy Infra Trust has informed regarding the update on Credit rating |SUBJECT: Disclosure of details of any credit rating obtained by the InvIT and any change in such rating",
-   "link": "https://nsearchives.nseindia.in/corporate/SEITINVIT_16122026111817_SEITcreditratingIndiaratingsd.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "rating"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "461080d4d23d",
-   "kind": "news",
-   "time": "2026-12-16T11:11+05:30",
-   "source": "NSE announcements",
-   "headline": "Jai Balaji Industries Limited: 'Disclosure of ESG Rating under Regulation 30 of SEBI (LODR) Regulations, 2015'.",
-   "summary": "Jai Balaji Industries Limited has informed the Exchange regarding 'Disclosure of ESG Rating under Regulation 30 of SEBI (LODR) Regulations, 2015'. |SUBJECT: Updates",
-   "link": "https://nsearchives.nseindia.in/corporate/JAIBALAJI_16122026111106_Intimation-signed.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "rating"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "ffe2a0db320c",
-   "kind": "news",
-   "time": "2026-12-16T11:10+05:30",
-   "source": "NSE announcements",
-   "headline": "Sunrest Lifescience Limited: The Exchange had sought clarification from Sunrest Lifescience Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was required to clarify the following: -1. Consolidated limited review report not submitted The response of the Company is enclosed.",
-   "summary": "The Exchange had sought clarification from Sunrest Lifescience Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Co",
-   "link": "https://nsearchives.nseindia.in/corporate/SUNRESTLIFESCIENCE_15122026165717_Sunrest.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "80030112fdaa",
-   "kind": "news",
-   "time": "2026-12-16T11:10+05:30",
-   "source": "BusinessLine",
-   "headline": "Prasaditya ARC files papers with SEBI for ₹500-cr IPO",
-   "summary": "The company may consider a pre-IPO placement of up to ₹100 crore with the lead managers; if done, the fresh issue size will be reduced accordingly",
-   "link": "https://www.thehindubusinessline.com/markets/prasaditya-arc-files-papers-with-sebi-for-500-cr-ipo/article71821094.ece",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO",
-    "SEBI"
-   ],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "74b70caef8fd",
-   "kind": "news",
-   "time": "2026-12-16T11:09+05:30",
-   "source": "NSE announcements",
-   "headline": "Shukra Medtech Limited: Board Meeting to be held on 23-Dec-2026 to consider and approve Bonus/Increase in authorised capital/Dividend.",
-   "summary": "Shukra Medtech Ltd has informed the Exchange about Board Meeting to be held on 23-Dec-2026 to consider and approve Bonus/Increase in authorised capital/Dividend. |SUBJECT: Board Meeting Intimation",
-   "link": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_28577_WebXMLFile_20261216_110926562.xml",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "dividend"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "5eb930472d01",
-   "kind": "news",
-   "time": "2026-12-16T11:09+05:30",
-   "source": "NSE announcements",
-   "headline": "Zydus Lifesciences Limited: The Exchange had sought clarification from Zydus Lifesciences Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was required to clarify the following: The response of the Company is enclosed.",
-   "summary": "The Exchange had sought clarification from Zydus Lifesciences Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Com",
-   "link": "https://nsearchives.nseindia.in/corporate/Cadilahc_15122026175047_Clarificationletter.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "f54992454285",
-   "kind": "news",
-   "time": "2026-12-16T11:09+05:30",
-   "source": "BSE announcements",
-   "headline": "Jai Balaji Industries Ltd: Disclosure Of ESG Rating Under Regulation 30 Of SEBI (LODR) Regulations, 2015",
-   "summary": "Company Update. Disclosure of ESG Rating under Regulation 30 of SEBI (LODR) Regulations, 2015",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/976436db-f04a-43e9-84ae-cdc147c2974e.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "rating"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "820e32ea7ae2",
-   "kind": "news",
-   "time": "2026-12-16T11:09+05:30",
-   "source": "ET Markets",
-   "headline": "Nvidia Stock Outlook 2027: Why Wall Street is turning cautious",
-   "summary": "Nvidia shares have fallen nearly 50% from their October peak, wiping out about $2.9 trillion in market value amid concerns over regulation, governance, export restrictions and the durability of AI spending.",
-   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-stock-outlook-2027-why-wall-street-is-turning-cautious/slideshow/136779829.cms",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "guidance"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T13:46+05:30"
-  },
-  {
-   "id": "fb1078d8612a",
-   "kind": "news",
-   "time": "2026-12-16T11:07+05:30",
-   "source": "BSE announcements",
-   "headline": "Kings Infra Ventures Ltd: Disclosures under Reg. 10(5) in respect of acquisition under Reg. 10(1)(a) of SEBI (SAST) Regulations, 2011",
-   "summary": "Insider Trading / SAST. The Exchange has received the disclosure under Regulation 10(5) in respect of acquisition under Regulation 10(1)(a) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, ....",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3D9230DB_3E50_4397_8DD4_FB2E4F02705F_110745.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "M&A"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "b4c36f024cf6",
-   "kind": "news",
-   "time": "2026-12-16T10:59+05:30",
-   "source": "NSE announcements",
-   "headline": "Mercury Ev-Tech Limited: The Exchange had sought clarification from Mercury Ev-Tech Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was required to clarify the following: The response of the Company is enclosed.",
-   "summary": "The Exchange had sought clarification from Mercury Ev-Tech Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Compan",
-   "link": "https://nsearchives.nseindia.in/corporate/MERCURYEV_15122026151300_Clarification.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "e91fa90f2f84",
-   "kind": "news",
-   "time": "2026-12-16T10:55+05:30",
-   "source": "BSE announcements",
-   "headline": "Nelco Ltd: Closure of Trading Window",
-   "summary": "Insider Trading / SAST. Closure of Trading Window in connection with unaudited financial results for the quarter and nine months period ended 31st December 2026",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fb0c80cc-71a6-43ce-a03e-2bc83be1bbbd.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "997426bb9e03",
-   "kind": "news",
-   "time": "2026-12-16T10:51+05:30",
-   "source": "NSE announcements",
-   "headline": "STEEL EXCHANGE INDIA LIMITED: The Exchange had sought clarification from STEEL EXCHANGE INDIA LIMITED for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was required to clarify the following: The response of the Company is enclosed.",
-   "summary": "The Exchange had sought clarification from STEEL EXCHANGE INDIA LIMITED for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the C",
-   "link": "https://nsearchives.nseindia.in/corporate/STEELXIND_14122026191058_NSE_Clarification_Letter_on_Financial_Results_09122026.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "d8c3b62cbc0f",
-   "kind": "news",
-   "time": "2026-12-16T10:50+05:30",
-   "source": "BSE announcements",
-   "headline": "Simplex Castings Ltd: Announcement under Regulation 30 (LODR)-Press Release / Media Release",
-   "summary": "Company Update. PLEASE FIND THE PRESS RELEASE ON SIMPLEX CASTINGS SECURES FRESH ORDER WORTH RS 7.95 CR FROM REPUTED CUSTOMERS INCLUDING L&T AND NMDC STEELS",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1e02c41f-ccf1-406f-83f3-70c660c8d27c.pdf",
-   "symbols": [
-    "LT"
-   ],
-   "symbol_keys": [
-    "LT"
-   ],
-   "keywords": [
-    "order win"
-   ],
-   "moving": [],
-   "score": 7,
-   "high": true,
-   "theses": [],
-   "second_order_candidates": [
-    "Winner: Simplex Castings (BSE) books an order; the scanner links it to Larsen & Toubro (LT), possibly as customer or counterparty. PDF not readable from this sandbox, so order size and counterparty are unverified.",
-    "Losers: none clear; without the order value and customer no competitor can be named with a reason.",
-    "Catalyst: surprise - Reg 30 filing 2026-12-16 10:50 IST; execution timeline unknown.",
-    "Thesis fit: none (no draft: terms unknown, fails checklist)"
-   ],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "bf60d376a6e0",
-   "kind": "news",
-   "time": "2026-12-16T10:47+05:30",
-   "source": "BSE announcements",
-   "headline": "Birlasoft Ltd: Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011",
-   "summary": "Insider Trading / SAST. The Exchange has received the disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for Kotak Mahindra Mutual Fund",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/BBB6313A_B5F3_41E3_9698_B6E523B5FE9C_104709.pdf",
-   "symbols": [
-    "KOTAKBANK"
-   ],
-   "symbol_keys": [
-    "KOTAKBANK"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "8bdefd30b253",
-   "kind": "news",
-   "time": "2026-12-16T10:45+05:30",
-   "source": "NSE announcements",
-   "headline": "Prudential Sugar Corporation Limited: The Exchange has sought clarification from Prudential Sugar Corporation Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.",
-   "summary": "The Exchange has sought clarification from Prudential Sugar Corporation Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of abo",
-   "link": "",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "777761f23b66",
-   "kind": "news",
-   "time": "2026-12-16T10:45+05:30",
-   "source": "NSE announcements",
-   "headline": "RITES Limited: ESG Rating assigned by NSE Sustainability Ratings and Analytics Limited",
-   "summary": "RITES Limited has informed the Exchange about ESG Rating assigned by NSE Sustainability Ratings and Analytics Limited |SUBJECT: General Updates",
-   "link": "https://nsearchives.nseindia.in/corporate/RITES_16122026104453_Intimation_161226.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "rating"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "16379039530d",
-   "kind": "news",
-   "time": "2026-12-16T10:44+05:30",
-   "source": "NSE announcements",
-   "headline": "Mos Utility Limited: The Exchange has sought clarification from Mos Utility Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.",
-   "summary": "The Exchange has sought clarification from Mos Utility Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is",
-   "link": "",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "6c5a95f68bae",
-   "kind": "news",
-   "time": "2026-12-16T10:44+05:30",
-   "source": "NSE announcements",
-   "headline": "Himalayan Solar Limited: The Exchange has sought clarification from Himalayan Solar Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.",
-   "summary": "The Exchange has sought clarification from Himalayan Solar Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Compan",
-   "link": "",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "aed9935e1dd9",
-   "kind": "news",
-   "time": "2026-12-16T10:43+05:30",
-   "source": "NSE announcements",
-   "headline": "Shivashrit Foods Limited: The Exchange has sought clarification from Shivashrit Foods Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.",
-   "summary": "The Exchange has sought clarification from Shivashrit Foods Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Compa",
-   "link": "",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "db995799ee72",
-   "kind": "news",
-   "time": "2026-12-16T10:42+05:30",
-   "source": "NSE announcements",
-   "headline": "Mayasheel Ventures Limited: The Exchange has sought clarification from Mayasheel Ventures Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.",
-   "summary": "The Exchange has sought clarification from Mayasheel Ventures Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Com",
-   "link": "",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "c6b8570509c5",
-   "kind": "news",
-   "time": "2026-12-16T10:40+05:30",
-   "source": "BSE announcements",
-   "headline": "RITES Ltd: Intimation Of ESG Rating Assigned By NSE Sustainability Ratings And Analytics Limited",
-   "summary": "Company Update. Intimation of ESG Rating assigned by NSE Sustainability Ratings and Analytics Limited",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1f46b65a-c022-4dde-92df-ad6c0ad65ad9.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "rating"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "40862383f210",
-   "kind": "news",
-   "time": "2026-12-16T10:35+05:30",
-   "source": "BSE announcements",
-   "headline": "Cubex Tubings Ltd: Board Meeting Intimation for A Proposal For Investment In The Equity Share Capital Of A Company With A View To Acquiring A Controlling Stake Therein, Thereby Making It A Subsidiary Of Cubex Tubings Limited, Subject To Such Approvals As May Be Required.",
-   "summary": "Board Meeting. Cubex Tubings Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 19/12/2026 ,inter alia, to consider and approve a proposal for investment in ....",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b49dda8a-7cc7-4487-b513-ba85067c4037.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "stake sale",
-    "M&A"
-   ],
-   "moving": [],
-   "score": 6,
-   "high": true,
-   "theses": [],
-   "second_order_candidates": [
-    "Winner: Cubex Tubings (BSE) gains a subsidiary and its business if the board approves; the sellers get an exit. Target, price and meeting date not read (PDF not readable from this sandbox).",
-    "Losers: none clear; target unknown.",
-    "Catalyst: scheduled - board meeting on the proposal (date in the PDF, not read), subject to approvals.",
-    "Thesis fit: none (no draft: target and terms unknown, small illiquid stock, fails tradability answer)"
-   ],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "3fe9c3b5e716",
-   "kind": "news",
-   "time": "2026-12-16T10:30+05:30",
-   "source": "ET Markets",
-   "headline": "HDFC Bank, Maruti among 10 stocks with fresh ‘buy’ calls offering up to 36% upside",
-   "summary": "Domestic brokerages have issued buy recommendations on ten stocks, forecasting upside of as much as 36%. The picks cover banking, healthcare, automobiles and technology, and include HDFC Bank, Axis Bank, Glenmark Pharma, Alembic Pharma, LG ",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-maruti-among-10-stocks-with-fresh-buy-calls-offering-up-to-36-upside/slideshow/136778249.cms",
-   "symbols": [
-    "HDFCBANK",
-    "MARUTI"
-   ],
-   "symbol_keys": [
-    "HDFCBANK",
-    "MARUTI"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 6,
-   "high": true,
-   "theses": [],
-   "second_order_candidates": [
-    "False match: round-up of broker target-price calls, no company-specific event or mechanism."
-   ],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "196eab05b522",
-   "kind": "news",
-   "time": "2026-12-16T10:29+05:30",
-   "source": "NSE announcements",
-   "headline": "Shriram Finance Limited: Asset/Liability management Statement",
-   "summary": "Asset/Liability management Statement |SUBJECT: Asset/Liability management Statement",
-   "link": "https://nsearchives.nseindia.in/content/debt/WDM/Mathew_16122026102831_NSE_IntimationALM_Nov2026s.pdf",
-   "symbols": [
-    "SHRIRAMFIN"
-   ],
-   "symbol_keys": [
-    "SHRIRAMFIN"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "6cc87cd29a0d",
-   "kind": "news",
-   "time": "2026-12-16T10:09+05:30",
-   "source": "NSE announcements",
-   "headline": "Ajax Engineering Limited: Acquisition",
-   "summary": "Ajax Engineering Limited has informed the Exchange about Acquisition |SUBJECT: General Updates",
-   "link": "https://nsearchives.nseindia.in/corporate/AJAX123_16122026100915_Board_Meeting_outcome_-16122026_sd.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "M&A"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "241026c987a8",
-   "kind": "news",
-   "time": "2026-12-16T10:07+05:30",
-   "source": "BSE announcements",
-   "headline": "AJAX Engineering Ltd: Announcement under Regulation 30 (LODR)-Acquisition",
-   "summary": "Company Update. Intimation under Regulation 30 of SEBI (LODR) Regulation, 2015 - Acquisition",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/32a7037b-b053-490b-945b-14e4ce0bc57d.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "M&A"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "30e23060a91a",
-   "kind": "news",
-   "time": "2026-12-16T10:04+05:30",
-   "source": "ET Markets",
-   "headline": "​Jefferies trims weight in Reliance, exits 5 stocks and adds 3 in latest model portfolio rejig. See full list of changes",
-   "summary": "Jefferies reshaped its India model portfolio by trimming technology exposure and favoring large banks. The brokerage exited five stocks and added LG Electronics, Mahindra and Mahindra, and Emmvee. It cited retail concerns, currency risks, f",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/jefferies-trims-weight-in-reliance-exits-5-stocks-and-adds-3-in-latest-model-portfolio-rejig-see-full-list-of-changes/slideshow/136777897.cms",
-   "symbols": [
-    "RELIANCE"
-   ],
-   "symbol_keys": [
-    "RELIANCE"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "486190c75b83",
-   "kind": "news",
-   "time": "2026-12-16T09:59+05:30",
-   "source": "NSE announcements",
-   "headline": "Generic Engineering Construction and Projects Limited: The Exchange has sought clarification from Generic Engineering Construction and Projects Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.",
-   "summary": "The Exchange has sought clarification from Generic Engineering Construction and Projects Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
-   "link": "",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "0c03fb2dc47a",
-   "kind": "news",
-   "time": "2026-12-16T09:58+05:30",
-   "source": "BSE announcements",
-   "headline": "Kalyani Investment Company Ltd: Announcement under Regulation 30 (LODR)-Newspaper Publication",
-   "summary": "Company Update. Announcement U/R 30 of SEBI LODR-Newspaper Publication-Reminder V-Opening of Special Window for physical transfer",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/48a8a022-6726-4ce9-a0a1-cacf9f1b149f.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "SEBI"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "c53356a6b519",
-   "kind": "news",
-   "time": "2026-12-16T09:51+05:30",
-   "source": "NSE announcements",
-   "headline": "Kalyani Steels Limited: Announcement U/R 30 of SEBI LODR-Newspaper Publication-Reminder V-Opening of Special Window for Physical Transfer",
-   "summary": "Announcement U/R 30 of SEBI LODR-Newspaper Publication-Reminder V-Opening of Special Window for Physical Transfer |SUBJECT: Copy of Newspaper Publication",
-   "link": "https://nsearchives.nseindia.in/corporate/KSL_16122026095040_Reminder-V-NP_Publ_Spl_Trading_Window_Phy_Trf-16122026-KSL_.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "SEBI"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "3fbd9e566315",
-   "kind": "news",
-   "time": "2026-12-16T09:47+05:30",
-   "source": "NSE announcements",
-   "headline": "Bajaj Finserv Mutual Fund - Bajaj Finserv Nifty 50 ETF: the Net Asset Value (per unit) of Bajaj Finserv Mutual Fund - Bajaj Finserv Nifty 50 ETF as on December 15, 2026 is Rs. 267.0377.",
-   "summary": "NIFTYBETF : BAJAJ ASSET MANAGEMENT LIMITED has informed the Exchange that the Net Asset Value (per unit) of Bajaj Finserv Mutual Fund - Bajaj Finserv Nifty 50 ETF as on December 15, 2026 is Rs. 267.0377. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [
-    "BAJAJFINSV"
-   ],
-   "symbol_keys": [
-    "BAJAJFINSV"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "7eef535a85ee",
-   "kind": "news",
-   "time": "2026-12-16T09:47+05:30",
-   "source": "NSE announcements",
-   "headline": "Bajaj Finserv Mutual Fund - Bajaj Finserv Nifty Bank ETF: the Net Asset Value (per unit) of Bajaj Finserv Mutual Fund - Bajaj Finserv Nifty Bank ETF as on December 15, 2026 is Rs. 65.2265.",
-   "summary": "BANKBETF : BAJAJ ASSET MANAGEMENT LIMITED has informed the Exchange that the Net Asset Value (per unit) of Bajaj Finserv Mutual Fund - Bajaj Finserv Nifty Bank ETF as on December 15, 2026 is Rs. 65.2265. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [
-    "BAJAJFINSV"
-   ],
-   "symbol_keys": [
-    "BAJAJFINSV"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "ec7e05177a4d",
-   "kind": "news",
-   "time": "2026-12-16T09:47+05:30",
-   "source": "NSE announcements",
-   "headline": "BAJAJ FINSERV MUTUAL FUND - Bajaj Finserv BSE Top 10 Banks ETF: the Net Asset Value (per unit) of BAJAJ FINSERV MUTUAL FUND - Bajaj Finserv BSE Top 10 Banks ETF as on December 15, 2026 is Rs. 23.9646.",
-   "summary": "BAJAJ ASSET MANAGEMENT LIMITED has informed the Exchange that the Net Asset Value (per unit) of BAJAJ FINSERV MUTUAL FUND - Bajaj Finserv BSE Top 10 Banks ETF as on December 15, 2026 is Rs. 23.9646. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [
-    "BAJAJFINSV"
-   ],
-   "symbol_keys": [
-    "BAJAJFINSV"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "2e385fa0b04c",
-   "kind": "news",
-   "time": "2026-12-16T09:47+05:30",
-   "source": "NSE announcements",
-   "headline": "Bajaj Finserv Nifty 1D Rate Liquid ETF-Growth: the Net Asset Value (per unit) of Bajaj Finserv Mutual Fund - Bajaj Finserv Nifty 1D Rate Liquid ETF as on December 15, 2026 is Rs. 1112.777.",
-   "summary": "BAJAJ ASSET MANAGEMENT LIMITED has informed the Exchange that the Net Asset Value (per unit) of Bajaj Finserv Mutual Fund - Bajaj Finserv Nifty 1D Rate Liquid ETF as on December 15, 2026 is Rs. 1112.777. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [
-    "BAJAJFINSV"
-   ],
-   "symbol_keys": [
-    "BAJAJFINSV"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "3d396c60a0e0",
-   "kind": "news",
-   "time": "2026-12-16T09:47+05:30",
-   "source": "NSE announcements",
-   "headline": "Motilal Oswal Mutual Fund - Motilal Oswal BSE Select IPO ETF: the Net Asset Value (per unit) of Motilal Oswal Mutual Fund - Motilal Oswal BSE Select IPO ETF as on December 15, 2026 is Rs. 49.13.",
-   "summary": "MOIPO : Motilal Oswal Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Motilal Oswal Mutual Fund - Motilal Oswal BSE Select IPO ETF as on December 15, 2026 is Rs. 49.13. |SUBJECT: Declaration",
-   "link": "",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T11:47+05:30"
-  },
-  {
-   "id": "88932bc86779",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "Chandan Steel files UDRHP for IPO, plans to raise Rs 530 crore through fresh issue",
-   "summary": "Chandan Steel IPO | The initial public offering comprises a fresh issue of shares worth Rs 530 crore, and an offer-for-sale of 1.21 crore equity shares by promoters.",
-   "link": "https://www.moneycontrol.com/news/business/ipo/chandan-steel-files-udrhp-for-ipo-plans-to-raise-rs-530-crore-through-fresh-issue-14104959.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T09:46+05:30"
-  },
-  {
-   "id": "f467bb2dd6c8",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "Sansera Engineering shares crash 4% after Rs 1,660-crore block deal; stock price triples in 2026",
-   "summary": "Sansera Engineering shares tumbled 4 percent after 30.7 lakh shares, representing 4.92 percent equity, changed hands in a Rs 1,660-crore block deal. The stock has surged over 205 percent in 2026.",
-   "link": "https://www.moneycontrol.com/news/business/markets/sansera-engineering-shares-slip-after-rs-1-660-crore-block-deal-stock-price-triples-in-2026-14104924.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "block deal"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T09:46+05:30"
-  },
-  {
-   "id": "2f27eeed8a96",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "Eternal stock up 1%; target price raised on easing quick commerce competition, profitability focus for Blinkit",
-   "summary": "Bernstein raised its target price on Eternal by nearly 43 percent to Rs 500, citing expectations of easing quick commerce competition in 2027, greater focus on monetisation and limited competitive pressure on Blinkit in smaller towns.",
-   "link": "https://www.moneycontrol.com/news/business/markets/eternal-stock-rating-target-price-raised-on-easing-quick-commerce-competition-profitability-focus-for-blinkit-14104869.html",
-   "symbols": [
-    "ETERNAL"
-   ],
-   "symbol_keys": [
-    "ETERNAL"
-   ],
-   "keywords": [
-    "rating"
-   ],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T09:46+05:30"
-  },
-  {
-   "id": "84872d1077d5",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel International, Tech Mahindra, and others on December 16?",
-   "summary": "The market is expected to consolidate further, likely with a negative bias. However, significant selling pressure appears unlikely, given the strong broader market structure. Here are some short-term trading ideas to consider.",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-asian-paints-hdfc-life-larsen-and-toubro-coromandel-international-tech-mahindra-and-others-on-december-16-14104870.html",
-   "symbols": [
-    "LT",
-    "TECHM",
-    "ASIANPAINT",
-    "HDFCLIFE"
-   ],
-   "symbol_keys": [
-    "LT",
-    "TECHM",
-    "ASIANPAINT",
-    "HDFCLIFE"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 6,
-   "high": true,
-   "theses": [],
-   "second_order_candidates": [
-    "False match: a daily round-up of technical trade ideas, no single event or mechanism to analyse."
-   ],
-   "first_seen": "2026-12-16T09:46+05:30"
-  },
-  {
-   "id": "3e4fc0adc5e3",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "Svatantra Microfin's Rs 2,115 crore IPO opens today for subscription; should you apply? 10 key things to know",
-   "summary": "Ananya Birla has said the company plans to strengthen its microfinance positioning and support inorganic growth, housing as an asset class and technology investments.",
-   "link": "https://www.moneycontrol.com/news/business/ipo/svatantra-microfin-s-rs-2-115-crore-ipo-opens-today-for-subscription-should-you-apply-10-key-things-to-know-14104311.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T09:46+05:30"
-  },
-  {
-   "id": "fc4208261e10",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "Stocks to Watch Today: HDFC Bank, Sansera Engg, Maruti Suzuki, HG Infra, Nykaa, Saatvik Green Energy, Craftsman Automation, InCred Holdings in focus on 16 December",
-   "summary": "Stocks to Watch, 16 Dec: Stocks like HDFC Bank, Sansera Engineering, HG Infra Engineering, Nykaa, Saatvik Green Energy, Craftsman Automation, InCred Holdings, Veritas Finance, Maruti Suzuki India, Firstsource Solutions, and Juniper Hotels w",
-   "link": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-hdfc-bank-sansera-engg-maruti-suzuki-hg-infra-nykaa-saatvik-green-energy-craftsman-automation-incred-holdings-in-focus-on-16-december-14104808.html",
-   "symbols": [
-    "MARUTI",
-    "HDFCBANK"
-   ],
-   "symbol_keys": [
-    "MARUTI",
-    "HDFCBANK"
-   ],
-   "keywords": [
-    "round-up"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T09:46+05:30"
-  },
-  {
-   "id": "55a559f698bf",
-   "kind": "news",
-   "time": "2026-12-16T09:45+05:30",
-   "source": "BSE announcements",
-   "headline": "Kalyani Steels Ltd: Announcement under Regulation 30 (LODR)-Newspaper Publication",
-   "summary": "Company Update. Announcement U/R 30 of SEBI LODR-Newspaper Publication-Reminder V-Opening of Special Window for physical transfer",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/962094f5-3274-44a1-9148-bbff249b4fb7.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "SEBI"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T09:46+05:30"
-  },
-  {
-   "id": "63e38e7513b9",
-   "kind": "news",
-   "time": "2026-12-16T09:32+05:30",
-   "source": "NSE announcements",
-   "headline": "Mirae Asset Mutual Fund - Mirae Asset BSE 500 Dividend Leaders 50 ETF: the Net Asset Value (per unit) of Mirae Asset Mutual Fund - Mirae Asset BSE 500 Dividend Leaders 50 ETF as on December 15, 2026 is Rs. 35.3589.",
-   "summary": "DIVIDEND : Mirae Asset Investment Managers (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Mirae Asset Mutual Fund - Mirae Asset BSE 500 Dividend Leaders 50 ETF as on December 15, 2026 is Rs. 35.3589",
-   "link": "",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "dividend"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T09:46+05:30"
-  },
-  {
-   "id": "9ab55f2c5894",
-   "kind": "news",
-   "time": "2026-12-16T09:32+05:30",
-   "source": "NSE announcements",
-   "headline": "Mirae Asset Mutual Fund - Mirae Asset BSE Select IPO ETF: the Net Asset Value (per unit) of Mirae Asset Mutual Fund - Mirae Asset BSE Select IPO ETF as on December 15, 2026 is Rs. 49.0971.",
-   "summary": "SELECTIPO : Mirae Asset Investment Managers (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Mirae Asset Mutual Fund - Mirae Asset BSE Select IPO ETF as on December 15, 2026 is Rs. 49.0971. |SUBJECT: ",
-   "link": "",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T09:46+05:30"
-  },
-  {
-   "id": "6388cefa8e97",
-   "kind": "news",
-   "time": "2026-12-16T09:32+05:30",
-   "source": "NSE announcements",
-   "headline": "Mirae Asset BSE LargeMid (60:40) Stable Dividend 50 ETF: the Net Asset Value (per unit) of Mirae Asset BSE LargeMid (60:40) Stable Dividend 50 ETF as on December 15, 2026 is Rs. 38.2629.",
-   "summary": "Mirae Asset Investment Managers (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Mirae Asset BSE LargeMid (60:40) Stable Dividend 50 ETF as on December 15, 2026 is Rs. 38.2629. |SUBJECT: Declaration o",
-   "link": "",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "dividend"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T09:46+05:30"
-  },
-  {
-   "id": "438a79cf08fa",
-   "kind": "news",
-   "time": "2026-12-16T09:16+05:30",
-   "source": "BusinessLine",
-   "headline": "Svatantra Microfin, Sillverton Industries IPO LIVE: IPOs open for public subscription",
-   "summary": "Svatantra Microfin, Sillverton Industries IPO LIVE Updates: Check live subscription status and more",
-   "link": "https://www.thehindubusinessline.com/markets/svatantra-microfin-sillverton-industries-ipo-gmp-live-updates-dec-16/article71817597.ece",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T09:46+05:30"
-  },
-  {
-   "id": "ed55f31b5cfe",
-   "kind": "news",
-   "time": "2026-12-16T09:02+05:30",
-   "source": "NSE announcements",
-   "headline": "Nippon India ETF Nifty Dividend Opportunities 50: the Net Asset Value (per unit) of NIPPON INDIA ETF DIVIDEND OPPORTUNITIES as on December 15, 2026 is Rs. 78.8561.",
-   "summary": "Nippon Life India Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of NIPPON INDIA ETF DIVIDEND OPPORTUNITIES as on December 15, 2026 is Rs. 78.8561. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "dividend"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-16T09:46+05:30"
   }
  ]
 }

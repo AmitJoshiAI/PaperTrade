@@ -1,7 +1,7 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-12-16 13:46 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news. Failed: Business Standard (ParseError: not well-formed (invalid token): line 136, column 53).
-Quotes: 54 symbols checked, 1 moving.
+Generated 2026-12-16 15:53 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news. Failed: Business Standard (ParseError: not well-formed (invalid token): line 218, column 53).
+Quotes: 54 symbols checked, 3 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
 
@@ -51,7 +51,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 2cfc160f6e29
-- Second-order candidates: 
+- Second-order candidates: Winner: UltraTech (ULTRACEMCO) gains a new subsidiary/logistics vehicle; the filename ("Portlink_Incorporation") suggests a port/logistics entity, which would cut its own bulk cement freight and handling cost. PDF not readable from this sandbox, so size and purpose are unconfirmed. / Losers: none clear; third-party coastal/bulk logistics providers lose volume only if the entity is large, which is not shown. / Catalyst: surprise - incorporation filing 2026-12-16 13:29 IST, no dated follow-up. / Thesis fit: none (no draft: purpose and size unknown, fails checklist)
 
 ## 5. [6 HIGH] UltraTech Cement Ltd: Announcement under Regulation 30 (LODR)-Acquisition
 
@@ -63,7 +63,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 24446271bca1
-- Second-order candidates: 
+- Second-order candidates: Winner: see [2cfc160f6e29]; same filing as the NSE one. / Losers: none clear / Catalyst: surprise - same filing as [2cfc160f6e29] / Thesis fit: none
 
 ## 6. [6 HIGH] Power Grid Corporation of India Limited: Acquisition (including agreement to acquire)
 
@@ -75,7 +75,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 12bfe4d21fd9
-- Second-order candidates: 
+- Second-order candidates: Winner: see [bd8e3d319503]; NSE copy of the Power Grid acquisition filing (REG30 XML, 11:59 IST today). Likely a transmission SPV bought under tariff-based bidding, giving regulated incremental returns. / Losers: none clear; terms unread. / Catalyst: surprise - same filing as [bd8e3d319503] / Thesis fit: none (no draft: terms unknown, fails checklist)
 
 ## 7. [6 HIGH] Nifty IT down 2.5% as HCL Tech, Infosys, LTM crash; Indian IT stocks fall amid rebound in global tech shares
 
