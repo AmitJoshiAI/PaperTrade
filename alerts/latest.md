@@ -1,6 +1,6 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-12-16 20:16 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via Google News RSS), CNBC top news. Failed: Business Standard (ParseError: not well-formed (invalid token): line 256, column 53).
+Generated 2026-12-16 20:48 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news. Failed: Business Standard (ParseError: not well-formed (invalid token): line 256, column 53).
 Quotes: 54 symbols checked, 3 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
@@ -41,19 +41,31 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: b39381f6a842
 - Second-order candidates: Winner: L&T (LT) if the disinvestment is a non-core stake sale that releases capital for core EPC order execution; buyer of the asset gains the business. Details not visible (PDF not readable from this sandbox). / Losers: none clear; without the asset, price and buyer no peer can be named with a reason. / Catalyst: surprise - filing 2026-12-15 21:35 IST; completion and approval dates unknown until the PDF is read. / Thesis fit: none (no draft: asset, price and legs unknown, fails checklist)
 
-## 4. [7 HIGH] Intelligent Supply Chain Infrastructure Trust: Notice of Offer for Sale of Units & Floor Price
+## 4. [6 HIGH] Krishna Buildspace to launch IPO on December 22 with fresh issue, OFS component
 
-- Time: 2026-12-15 20:43 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/0A9B2653-CED1-43D5-9E7E-E8E41DF7BCE9-205224.pdf
-- Matched symbols: RELIANCE
-- Keywords: stake sale
+- Time: 2026-12-16 20:48 IST
+- Source: Moneycontrol
+- Link: https://www.moneycontrol.com/news/business/ipo/krishna-buildspace-to-launch-ipo-on-december-22-with-fresh-issue-ofs-component-14105492.html
+- Matched symbols: none
+- Keywords: IPO, stake sale, enters/launches business
 - Thesis match: none
-- Score: 7
-- Alert id: 3277b7f016fd
-- Second-order candidates: Winner: not Reliance; the InvIT's sponsor/sellers raise cash and a wider unit float improves liquidity. The RELIANCE match is by sponsor name only (PDF not readable here). / Losers: none clear; an OFS floor price is a supply event, a discounted floor can pressure the units short term, but no listed peer is named by it. / Catalyst: scheduled - OFS window dates and floor price are in the notice; not read from the sandbox. / Thesis fit: none (no draft: InvIT units not in our tradable universe, terms unread)
+- Score: 6
+- Alert id: 591d7b36d010
+- Second-order candidates: 
 
-## 5. [6 HIGH] JSW Steel Ltd: Intimation Of Record Date Under Regulation 42 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 ('SEBI LODR').
+## 5. [6 HIGH] CRWV +9.1% vs previous close (close 45.0, bar 2026-12-16)
+
+- Time: 2026-12-16 20:16 IST
+- Source: Yahoo quotes
+- Link: https://finance.yahoo.com/quote/CRWV
+- Matched symbols: CRWV (moving today: CRWV)
+- Keywords: price move
+- Thesis match: none
+- Score: 6
+- Alert id: 37dcaebc25ba
+- Second-order candidates: 
+
+## 6. [6 HIGH] JSW Steel Ltd: Intimation Of Record Date Under Regulation 42 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 ('SEBI LODR').
 
 - Time: 2026-12-16 20:07 IST
 - Source: BSE announcements
@@ -65,7 +77,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: f98b5d1e6475
 - Second-order candidates: 
 
-## 6. [6 HIGH] Grasim Industries Limited: Acquisition (including agreement to acquire)
+## 7. [6 HIGH] Grasim Industries Limited: Acquisition (including agreement to acquire)
 
 - Time: 2026-12-16 20:03 IST
 - Source: NSE announcements
@@ -77,7 +89,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 7a2d75d95a7d
 - Second-order candidates: 
 
-## 7. [6 HIGH] SBI Cards and Payment Services Limited: Schedule of Analysts or Institutional Investors Meet
+## 8. [6 HIGH] SBI Cards and Payment Services Limited: Schedule of Analysts or Institutional Investors Meet
 
 - Time: 2026-12-16 20:03 IST
 - Source: NSE announcements
@@ -89,7 +101,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 6fb6eb435d5a
 - Second-order candidates: 
 
-## 8. [6 HIGH] Aesthetik Engineers Limited: Record date for the purpose of Merger/HiveOff is 29-Dec-2026.
+## 9. [6 HIGH] Aesthetik Engineers Limited: Record date for the purpose of Merger/HiveOff is 29-Dec-2026.
 
 - Time: 2026-12-16 20:02 IST
 - Source: NSE announcements
@@ -101,7 +113,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 8ecf29f1c9c8
 - Second-order candidates: 
 
-## 9. [6 HIGH] Grasim Industries Limited: Allotment of Equity Shares by Aditya Birla Renewables Limited, a subsidiary of the Company
+## 10. [6 HIGH] Grasim Industries Limited: Allotment of Equity Shares by Aditya Birla Renewables Limited, a subsidiary of the Company
 
 - Time: 2026-12-16 19:59 IST
 - Source: NSE announcements
@@ -113,7 +125,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 52f22cea3d54
 - Second-order candidates: 
 
-## 10. [6 HIGH] Grasim Industries Ltd: Announcement under Regulation 30 (LODR)-Acquisition
+## 11. [6 HIGH] Grasim Industries Ltd: Announcement under Regulation 30 (LODR)-Acquisition
 
 - Time: 2026-12-16 19:59 IST
 - Source: BSE announcements
@@ -125,7 +137,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: de8b74c1365e
 - Second-order candidates: 
 
-## 11. [6 HIGH] SBI Cards and Payment Services Ltd: Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome
+## 12. [6 HIGH] SBI Cards and Payment Services Ltd: Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome
 
 - Time: 2026-12-16 19:57 IST
 - Source: BSE announcements
@@ -137,7 +149,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 7f8aeebc3436
 - Second-order candidates: 
 
-## 12. [6 HIGH] SBI Cards and Payment Services Limited: Schedule of meet
+## 13. [6 HIGH] SBI Cards and Payment Services Limited: Schedule of meet
 
 - Time: 2026-12-16 19:55 IST
 - Source: NSE announcements
@@ -149,7 +161,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: b310f2d68dae
 - Second-order candidates: 
 
-## 13. [6 HIGH] UltraTech Cement Limited: Acquisition (including agreement to acquire)
+## 14. [6 HIGH] UltraTech Cement Limited: Acquisition (including agreement to acquire)
 
 - Time: 2026-12-16 19:17 IST
 - Source: NSE announcements
@@ -161,7 +173,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: afb8c61da7bd
 - Second-order candidates: 
 
-## 14. [6 HIGH] Bernstein sees strong 2027 for Indian banks; HDFC Bank, ICICI Bank top preferred picks – Check target...
+## 15. [6 HIGH] Bernstein sees strong 2027 for Indian banks; HDFC Bank, ICICI Bank top preferred picks – Check target...
 
 - Time: 2026-12-16 13:49 IST
 - Source: Moneycontrol
@@ -172,15 +184,3 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Score: 6
 - Alert id: 463da1955a9f
 - Second-order candidates: 
-
-## 15. [6 HIGH] UltraTech Cement Limited: Acquisition
-
-- Time: 2026-12-16 13:29 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/ULTRACEMCO1_16122026132922_UTCL_Portlink_Incorporation.pdf
-- Matched symbols: ULTRACEMCO
-- Keywords: M&A
-- Thesis match: none
-- Score: 6
-- Alert id: 2cfc160f6e29
-- Second-order candidates: Winner: UltraTech (ULTRACEMCO) gains a new subsidiary/logistics vehicle; the filename ("Portlink_Incorporation") suggests a port/logistics entity, which would cut its own bulk cement freight and handling cost. PDF not readable from this sandbox, so size and purpose are unconfirmed. / Losers: none clear; third-party coastal/bulk logistics providers lose volume only if the entity is large, which is not shown. / Catalyst: surprise - incorporation filing 2026-12-16 13:29 IST, no dated follow-up. / Thesis fit: none (no draft: purpose and size unknown, fails checklist)
