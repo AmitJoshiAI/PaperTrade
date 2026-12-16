@@ -1,11 +1,23 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-12-16 15:53 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news. Failed: Business Standard (ParseError: not well-formed (invalid token): line 218, column 53).
+Generated 2026-12-16 20:16 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via Google News RSS), CNBC top news. Failed: Business Standard (ParseError: not well-formed (invalid token): line 256, column 53).
 Quotes: 54 symbols checked, 3 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
 
-## 1. [7 HIGH] Simplex Castings Ltd: Announcement under Regulation 30 (LODR)-Press Release / Media Release
+## 1. [8 HIGH] Nifty Outlook 2027: Jefferies sees benchmark at 29,500 by December; HDFC Bank, Airtel, Adani Energy among...
+
+- Time: 2026-12-16 11:16 IST
+- Source: Moneycontrol
+- Link: https://news.google.com/rss/articles/CBMipgJBVV95cUxQZUJkU1daNjZVczBnNXNPcEZMekxpd2ttRS1KN2c2Tm1tZUpYMHpGQjFhTXh3bjdXMWRmakg4dlVmMGFNaUx6ZHdrSHhYTHpYV3Z0cEgwZVdxSkFJQS1rVzdNbDNuMFZaTnRNbVp3TFMxZkJ3NXpfVlliUkF1cXRMbVN4ZjA2amtaRzBUampzZUJLOWU3Yzljek45blRzOU04ZFRJbndNSDE5UElqVW5Fd0lRXzNnVy1yaUNHRW8yRjBEOGRsT3p3WnozS0huZ044Z3JPVDNCZ3JuU2xqTEQtME5WQ0R3X0xiYWJURmh1dVNLc0FNZEZvZkxZUFJ3U1Z4dzY1UTB3cG53MUdfOVRVVWI4WlBldDVrRndUOF9GSHN5X3N2eFHSAasCQVVfeXFMUFQySXRYUm1BaEh0Y2w0SWw5Wk9ZM1BTb3FWZF96OEZ2Q0dfMHR1dUowbDUzSGFLZ040NHFPc2lCNlMxbXNqWlBnUGRiS0t6MXhVYzV1bmZWRENWWW40ZTZPSjI2c19Ed0dyZGVSMFFma1VoWFpwejdTMkl2UHhsLWxOeUR4RUVxRjl4dThyV3NnTHZ5WkpwNFkyeExYQ0Y3Qi1ZeUJhWVRrbzhJeGsyUjNKWXE2S2hHQmlJNWVRM3lCTHc1YVRrdFRiaFlxRFRySGdmX0hqem1Ic3JMdmROVUM4R1dYSEJOQkxCS0pFWVluQ2syeHUtNVJNV2xTM3FtVHd4eHlzNFJ1dWREZExqWHRzU3dKOExsd05BZzRzdGM3Vll2VEllNjlURFU?oc=5
+- Matched symbols: HDFCBANK, BHARTIARTL
+- Keywords: guidance
+- Thesis match: none
+- Score: 8
+- Alert id: ca592954ce86
+- Second-order candidates: 
+
+## 2. [7 HIGH] Simplex Castings Ltd: Announcement under Regulation 30 (LODR)-Press Release / Media Release
 
 - Time: 2026-12-16 10:50 IST
 - Source: BSE announcements
@@ -17,7 +29,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: d8c3b62cbc0f
 - Second-order candidates: Winner: Simplex Castings (BSE) books an order; the scanner links it to Larsen & Toubro (LT), possibly as customer or counterparty. PDF not readable from this sandbox, so order size and counterparty are unverified. / Losers: none clear; without the order value and customer no competitor can be named with a reason. / Catalyst: surprise - Reg 30 filing 2026-12-16 10:50 IST; execution timeline unknown. / Thesis fit: none (no draft: terms unknown, fails checklist)
 
-## 2. [7 HIGH] Larsen & Toubro Ltd: Announcement under Regulation 30 (LODR)-Diversification / Disinvestment
+## 3. [7 HIGH] Larsen & Toubro Ltd: Announcement under Regulation 30 (LODR)-Diversification / Disinvestment
 
 - Time: 2026-12-15 21:35 IST
 - Source: BSE announcements
@@ -29,7 +41,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: b39381f6a842
 - Second-order candidates: Winner: L&T (LT) if the disinvestment is a non-core stake sale that releases capital for core EPC order execution; buyer of the asset gains the business. Details not visible (PDF not readable from this sandbox). / Losers: none clear; without the asset, price and buyer no peer can be named with a reason. / Catalyst: surprise - filing 2026-12-15 21:35 IST; completion and approval dates unknown until the PDF is read. / Thesis fit: none (no draft: asset, price and legs unknown, fails checklist)
 
-## 3. [7 HIGH] Intelligent Supply Chain Infrastructure Trust: Notice of Offer for Sale of Units & Floor Price
+## 4. [7 HIGH] Intelligent Supply Chain Infrastructure Trust: Notice of Offer for Sale of Units & Floor Price
 
 - Time: 2026-12-15 20:43 IST
 - Source: BSE announcements
@@ -41,7 +53,127 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 3277b7f016fd
 - Second-order candidates: Winner: not Reliance; the InvIT's sponsor/sellers raise cash and a wider unit float improves liquidity. The RELIANCE match is by sponsor name only (PDF not readable here). / Losers: none clear; an OFS floor price is a supply event, a discounted floor can pressure the units short term, but no listed peer is named by it. / Catalyst: scheduled - OFS window dates and floor price are in the notice; not read from the sandbox. / Thesis fit: none (no draft: InvIT units not in our tradable universe, terms unread)
 
-## 4. [6 HIGH] UltraTech Cement Limited: Acquisition
+## 5. [6 HIGH] JSW Steel Ltd: Intimation Of Record Date Under Regulation 42 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 ('SEBI LODR').
+
+- Time: 2026-12-16 20:07 IST
+- Source: BSE announcements
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/057fe862-deae-440b-b83f-4ca7ebe6185a.pdf
+- Matched symbols: JSWSTEEL
+- Keywords: SEBI
+- Thesis match: none
+- Score: 6
+- Alert id: f98b5d1e6475
+- Second-order candidates: 
+
+## 6. [6 HIGH] Grasim Industries Limited: Acquisition (including agreement to acquire)
+
+- Time: 2026-12-16 20:03 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_1234_WebXMLFile_20261216_200331139.xml
+- Matched symbols: GRASIM
+- Keywords: M&A
+- Thesis match: none
+- Score: 6
+- Alert id: 7a2d75d95a7d
+- Second-order candidates: 
+
+## 7. [6 HIGH] SBI Cards and Payment Services Limited: Schedule of Analysts or Institutional Investors Meet
+
+- Time: 2026-12-16 20:03 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/corporate/xbrl/SAIIM_17645_WebXMLFile_20261216_200258316.xml
+- Matched symbols: SBIN (moving today: SBIN)
+- Keywords: none
+- Thesis match: none
+- Score: 6
+- Alert id: 6fb6eb435d5a
+- Second-order candidates: 
+
+## 8. [6 HIGH] Aesthetik Engineers Limited: Record date for the purpose of Merger/HiveOff is 29-Dec-2026.
+
+- Time: 2026-12-16 20:02 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/corporate/AESTHETIK_16122026195740_nse_intimation_record_date_signed.pdf
+- Matched symbols: none
+- Keywords: demerger, M&A
+- Thesis match: none
+- Score: 6
+- Alert id: 8ecf29f1c9c8
+- Second-order candidates: 
+
+## 9. [6 HIGH] Grasim Industries Limited: Allotment of Equity Shares by Aditya Birla Renewables Limited, a subsidiary of the Company
+
+- Time: 2026-12-16 19:59 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/corporate/GRASIM_16122026195559_SEIntimation.pdf
+- Matched symbols: GRASIM
+- Keywords: M&A
+- Thesis match: none
+- Score: 6
+- Alert id: 52f22cea3d54
+- Second-order candidates: 
+
+## 10. [6 HIGH] Grasim Industries Ltd: Announcement under Regulation 30 (LODR)-Acquisition
+
+- Time: 2026-12-16 19:59 IST
+- Source: BSE announcements
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/cf56a339-4718-4f62-be1c-b2acdebb4aa3.pdf
+- Matched symbols: GRASIM
+- Keywords: M&A
+- Thesis match: none
+- Score: 6
+- Alert id: de8b74c1365e
+- Second-order candidates: 
+
+## 11. [6 HIGH] SBI Cards and Payment Services Ltd: Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome
+
+- Time: 2026-12-16 19:57 IST
+- Source: BSE announcements
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/a773542d-48e3-488c-90c9-49c38690ee33.pdf
+- Matched symbols: SBIN (moving today: SBIN)
+- Keywords: none
+- Thesis match: none
+- Score: 6
+- Alert id: 7f8aeebc3436
+- Second-order candidates: 
+
+## 12. [6 HIGH] SBI Cards and Payment Services Limited: Schedule of meet
+
+- Time: 2026-12-16 19:55 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/corporate/SBICARDS_16122026195451_SEFilingAvendus.pdf
+- Matched symbols: SBIN (moving today: SBIN)
+- Keywords: none
+- Thesis match: none
+- Score: 6
+- Alert id: b310f2d68dae
+- Second-order candidates: 
+
+## 13. [6 HIGH] UltraTech Cement Limited: Acquisition (including agreement to acquire)
+
+- Time: 2026-12-16 19:17 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_2210_WebXMLFile_20261216_191758931.xml
+- Matched symbols: ULTRACEMCO
+- Keywords: M&A
+- Thesis match: none
+- Score: 6
+- Alert id: afb8c61da7bd
+- Second-order candidates: 
+
+## 14. [6 HIGH] Bernstein sees strong 2027 for Indian banks; HDFC Bank, ICICI Bank top preferred picks – Check target...
+
+- Time: 2026-12-16 13:49 IST
+- Source: Moneycontrol
+- Link: https://news.google.com/rss/articles/CBMi_gFBVV95cUxQWVVwZDVRQ3kza0Y1VHJzRVppeVJBeXQwUEhRbl9Ua0xQRGxlOEh1SzhSM1UtaWNNMzBUbUNrcnNMNTlVRkNLaDE0a1lZbzVRS0hMOHkwREpHODJsZTFYZjJuQU9ZWE56NzV0d3Z2WTNqa2d3QS14bDB0dXdRZ0NJN3M4QVFIaVhGMHpSNkdjZEV6ejM0ZG9idGgybWh6X1hmZVpWa3Y3Z0tnS3IwVkRUd2Myb25JV0VhYnNHeW50VzgxR2N1VkE3TDEzSVdVcTdyS1RxeXBZQnNZTklQQjZ4YkFZUFI5MTBkNjVWWk01b1YtLVA5SjlBVmwyRTZCd9IBgwJBVV95cUxQOFR5T3QzOXNCdVE1TXRleDItRTh1N2pmbEVKR25aNE0wYkJhajE4T3RWZXEzemhjUlluLWVuNmI0c3BFMDJpNnNMcFdqUkp3aTR2bUJVOTB2OGFaRnB1SGlYa3NVeEZQUUROdEw2N3N1cjBiUEU3S2hDMmRQT09RR1pwbnJQTDBFYkVlU2xNcm5OVm1mVi1ncjZyWEZHdWJDbGtMWTYxeW4tNGlYbkNhclp3S0txZG9zUWhuUFVrRFNTdXo4QjBaSkFNeXh5SEpuT045a1RTWFlnYjNlQ21JVlppcm90QWZ4T1dIYlhMbERaWDBEd2VVanlaNEFqUmc5U1Iw?oc=5
+- Matched symbols: ICICIBANK, HDFCBANK
+- Keywords: none
+- Thesis match: none
+- Score: 6
+- Alert id: 463da1955a9f
+- Second-order candidates: 
+
+## 15. [6 HIGH] UltraTech Cement Limited: Acquisition
 
 - Time: 2026-12-16 13:29 IST
 - Source: NSE announcements
@@ -52,135 +184,3 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Score: 6
 - Alert id: 2cfc160f6e29
 - Second-order candidates: Winner: UltraTech (ULTRACEMCO) gains a new subsidiary/logistics vehicle; the filename ("Portlink_Incorporation") suggests a port/logistics entity, which would cut its own bulk cement freight and handling cost. PDF not readable from this sandbox, so size and purpose are unconfirmed. / Losers: none clear; third-party coastal/bulk logistics providers lose volume only if the entity is large, which is not shown. / Catalyst: surprise - incorporation filing 2026-12-16 13:29 IST, no dated follow-up. / Thesis fit: none (no draft: purpose and size unknown, fails checklist)
-
-## 5. [6 HIGH] UltraTech Cement Ltd: Announcement under Regulation 30 (LODR)-Acquisition
-
-- Time: 2026-12-16 13:25 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/500a392f-e539-4fad-95ea-5325f3693e69.pdf
-- Matched symbols: ULTRACEMCO
-- Keywords: M&A
-- Thesis match: none
-- Score: 6
-- Alert id: 24446271bca1
-- Second-order candidates: Winner: see [2cfc160f6e29]; same filing as the NSE one. / Losers: none clear / Catalyst: surprise - same filing as [2cfc160f6e29] / Thesis fit: none
-
-## 6. [6 HIGH] Power Grid Corporation of India Limited: Acquisition (including agreement to acquire)
-
-- Time: 2026-12-16 11:59 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_2660_WebXMLFile_20261216_115954387.xml
-- Matched symbols: POWERGRID
-- Keywords: M&A
-- Thesis match: none
-- Score: 6
-- Alert id: 12bfe4d21fd9
-- Second-order candidates: Winner: see [bd8e3d319503]; NSE copy of the Power Grid acquisition filing (REG30 XML, 11:59 IST today). Likely a transmission SPV bought under tariff-based bidding, giving regulated incremental returns. / Losers: none clear; terms unread. / Catalyst: surprise - same filing as [bd8e3d319503] / Thesis fit: none (no draft: terms unknown, fails checklist)
-
-## 7. [6 HIGH] Nifty IT down 2.5% as HCL Tech, Infosys, LTM crash; Indian IT stocks fall amid rebound in global tech shares
-
-- Time: 2026-12-16 11:47 IST
-- Source: Moneycontrol
-- Link: https://www.moneycontrol.com/news/business/markets/nifty-it-down-2-5-as-hcl-tech-infosys-ltm-crash-indian-it-stocks-fall-amid-rebound-in-global-tech-shares-14104993.html
-- Matched symbols: HCLTECH, INFY
-- Keywords: none
-- Thesis match: none
-- Score: 6
-- Alert id: 9e9300f54cc6
-- Second-order candidates: Winner: global/US-linked tech and growth names; money rotating out of defensive Indian IT services back into them as global tech rebounds. / Losers: HCLTECH, INFY, LTM and other large-cap IT services holders, because the IT sector acted as a defensive hedge and unwinds when risk appetite returns; mid-cap IT with the same ownership (e.g. PERSISTENT, COFORGE) can follow. / Catalyst: surprise - intraday sector move 2026-12-16 11:47 IST; no company-specific trigger, next scheduled hook is US tech tape and the Q3 results season in January. / Thesis fit: none (sector rotation, a coin flip, no draft)
-
-## 8. [6 HIGH] Cubex Tubings Ltd: Board Meeting Intimation for A Proposal For Investment In The Equity Share Capital Of A Company With A View To Acquiring A Controlling Stake Therein, Thereby Making It A Subsidiary Of Cubex Tubings Limited, Subject To Such Approvals As May Be Required.
-
-- Time: 2026-12-16 10:35 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/b49dda8a-7cc7-4487-b513-ba85067c4037.pdf
-- Matched symbols: none
-- Keywords: stake sale, M&A
-- Thesis match: none
-- Score: 6
-- Alert id: 40862383f210
-- Second-order candidates: Winner: Cubex Tubings (BSE) gains a subsidiary and its business if the board approves; the sellers get an exit. Target, price and meeting date not read (PDF not readable from this sandbox). / Losers: none clear; target unknown. / Catalyst: scheduled - board meeting on the proposal (date in the PDF, not read), subject to approvals. / Thesis fit: none (no draft: target and terms unknown, small illiquid stock, fails tradability answer)
-
-## 9. [6 HIGH] HDFC Bank, Maruti among 10 stocks with fresh ‘buy’ calls offering up to 36% upside
-
-- Time: 2026-12-16 10:30 IST
-- Source: ET Markets
-- Link: https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-maruti-among-10-stocks-with-fresh-buy-calls-offering-up-to-36-upside/slideshow/136778249.cms
-- Matched symbols: HDFCBANK, MARUTI
-- Keywords: none
-- Thesis match: none
-- Score: 6
-- Alert id: 3fe9c3b5e716
-- Second-order candidates: False match: round-up of broker target-price calls, no company-specific event or mechanism.
-
-## 10. [6 HIGH] Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel International, Tech Mahindra, and others on December 16?
-
-- Time: 2026-12-16 09:46 IST
-- Source: Moneycontrol
-- Link: https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-asian-paints-hdfc-life-larsen-and-toubro-coromandel-international-tech-mahindra-and-others-on-december-16-14104870.html
-- Matched symbols: LT, TECHM, ASIANPAINT, HDFCLIFE
-- Keywords: none
-- Thesis match: none
-- Score: 6
-- Alert id: 84872d1077d5
-- Second-order candidates: False match: a daily round-up of technical trade ideas, no single event or mechanism to analyse.
-
-## 11. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO as on December 15, 2026 is Rs. 13.7662.
-
-- Time: 2026-12-16 07:00 IST
-- Source: NSE announcements
-- Link: 
-- Matched symbols: RELIANCE
-- Keywords: results
-- Thesis match: none
-- Score: 6
-- Alert id: e30a6a4cb34b
-- Second-order candidates: False match: a mutual fund NAV disclosure matched to RELIANCE only by name; nothing to do with Reliance Industries.
-
-## 12. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO as on December 15, 2026 is Rs. 39.7258.
-
-- Time: 2026-12-16 07:00 IST
-- Source: NSE announcements
-- Link: 
-- Matched symbols: RELIANCE
-- Keywords: results
-- Thesis match: none
-- Score: 6
-- Alert id: 6816ca4d8d21
-- Second-order candidates: False match: a mutual fund NAV disclosure matched to RELIANCE only by name; sibling of e30a6a4cb34b.
-
-## 13. [6 HIGH] Bulk Deals: Vijay Kedia buys 2.9% stake in Bajaj Healthcare; Alpha Alternatives acquires 1.72% in Yatra Online
-
-- Time: 2026-12-16 05:13 IST
-- Source: Moneycontrol
-- Link: https://www.moneycontrol.com/news/business/markets/bulk-deals-vijay-kedia-buys-2-9-stake-in-bajaj-healthcare-alpha-alternatives-acquires-1-72-in-yatra-online-14104730.html
-- Matched symbols: none
-- Keywords: block deal, stake sale, M&A
-- Thesis match: none
-- Score: 6
-- Alert id: 04172d712686
-- Second-order candidates: Winner: Bajaj Healthcare and Yatra Online (YATRA) gain only a sentiment lift from a known investor's entry; no operating change. / Losers: none clear; bulk-deal buying is a signal, not a mechanism. Yatra is also the target of the ixigo control deal (see 6dba613fd0f8 in the 2026-12-15 notes), so the Alpha stake looks like an event-driven position. / Catalyst: surprise - bulk deal disclosure, no dated follow-up. / Thesis fit: none
-
-## 14. [6 HIGH] SBI Life Insurance Company Ltd: Intimation Under Regulation 30 Read With Para A Of Part A Of Schedule III Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015
-
-- Time: 2026-12-15 22:52 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/1a55b53d-1f69-480b-be09-5516a265fdf5.pdf
-- Matched symbols: SBILIFE
-- Keywords: SEBI
-- Thesis match: none
-- Score: 6
-- Alert id: 27dc51a0ce8d
-- Second-order candidates: Winner: unclear; the filing text was not readable from this sandbox. SBI Life (SBILIFE) was noted up about 2% in the close highlights, so it may be a priced-in disclosure. / Losers: none clear. / Catalyst: unknown - filing subject not seen. / Thesis fit: none
-
-## 15. [6 HIGH] Power Grid Corporation of India Ltd: Announcement under Regulation 30 (LODR)-Acquisition
-
-- Time: 2026-12-15 21:24 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/c4de6456-9cf6-4a42-be2d-b9df9dcd4b51.pdf
-- Matched symbols: POWERGRID
-- Keywords: M&A
-- Thesis match: none
-- Score: 6
-- Alert id: bd8e3d319503
-- Second-order candidates: Winner: Power Grid (POWERGRID) adds transmission assets, typically an SPV bought under tariff-based bidding, so returns are regulated and incremental; PDF unread. / Losers: none clear; the seller of the SPV exits, and rival bidders lost the award, but none are named in the headline. / Catalyst: surprise - filing today; closing date unknown until the PDF is read. / Thesis fit: none (no draft: terms unknown, fails checklist)
