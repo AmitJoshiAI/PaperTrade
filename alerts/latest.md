@@ -1,7 +1,7 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-12-16 20:48 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news. Failed: Business Standard (ParseError: not well-formed (invalid token): line 256, column 53).
-Quotes: 54 symbols checked, 3 moving.
+Generated 2026-12-17 09:47 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news. Failed: Business Standard (ParseError: not well-formed (invalid token): line 427, column 53).
+Quotes: 54 symbols checked, 2 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
 
@@ -17,7 +17,55 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: ca592954ce86
 - Second-order candidates: 
 
-## 2. [7 HIGH] Simplex Castings Ltd: Announcement under Regulation 30 (LODR)-Press Release / Media Release
+## 2. [7 HIGH] Reliance Industries Ltd: Media Release
+
+- Time: 2026-12-17 08:22 IST
+- Source: BSE announcements
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/d0a81007-1fa1-4de0-a5ef-205d5e79194f.pdf
+- Matched symbols: RELIANCE, ONGC
+- Keywords: none
+- Thesis match: none
+- Score: 7
+- Alert id: 4600aa7c0f0d
+- Second-order candidates: 
+
+## 3. [7 HIGH] Reliance Industries Limited: Please find attached a media release by the Company, titled Reliance in partnership with ONGC Videsh and Repsol signs agreement with PDVSA for Carabobo 1 Centro Norte project .
+
+- Time: 2026-12-17 08:20 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/corporate/kavinavora_17122026081958_17122026.pdf
+- Matched symbols: RELIANCE, ONGC
+- Keywords: none
+- Thesis match: none
+- Score: 7
+- Alert id: 401febfbcf9d
+- Second-order candidates: 
+
+## 4. [7 HIGH] Oil & Natural Gas Corporation Limited: a press release dated December 17, 2026, titled "ONGC Videsh, Reliance and Repsol signed Productive ParticipationContract for Hydrocarbons to jointly develop and operate theCarabobo 1 Centro Norte block in Venezuela".
+
+- Time: 2026-12-17 08:18 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/corporate/ONGC_17122026081419_PR17122026.pdf
+- Matched symbols: RELIANCE, ONGC
+- Keywords: none
+- Thesis match: none
+- Score: 7
+- Alert id: 928fd0eed3a5
+- Second-order candidates: 
+
+## 5. [7 HIGH] Oil and Natural Gas Corporation Ltd: Announcement under Regulation 30 (LODR)-Press Release / Media Release
+
+- Time: 2026-12-17 08:02 IST
+- Source: BSE announcements
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/8efc7346-ae05-4bff-8fee-84c40e449d63.pdf
+- Matched symbols: ONGC, RELIANCE
+- Keywords: none
+- Thesis match: none
+- Score: 7
+- Alert id: 076dee2d84d9
+- Second-order candidates: 
+
+## 6. [7 HIGH] Simplex Castings Ltd: Announcement under Regulation 30 (LODR)-Press Release / Media Release
 
 - Time: 2026-12-16 10:50 IST
 - Source: BSE announcements
@@ -29,19 +77,43 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: d8c3b62cbc0f
 - Second-order candidates: Winner: Simplex Castings (BSE) books an order; the scanner links it to Larsen & Toubro (LT), possibly as customer or counterparty. PDF not readable from this sandbox, so order size and counterparty are unverified. / Losers: none clear; without the order value and customer no competitor can be named with a reason. / Catalyst: surprise - Reg 30 filing 2026-12-16 10:50 IST; execution timeline unknown. / Thesis fit: none (no draft: terms unknown, fails checklist)
 
-## 3. [7 HIGH] Larsen & Toubro Ltd: Announcement under Regulation 30 (LODR)-Diversification / Disinvestment
+## 7. [6 HIGH] NBIS +9.2% vs previous close (close 93.4, bar 2026-12-16)
 
-- Time: 2026-12-15 21:35 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/5c03ca32-5a45-4470-ac15-eab1b68b8dff.pdf
-- Matched symbols: LT
-- Keywords: stake sale
+- Time: 2026-12-17 09:47 IST
+- Source: Yahoo quotes
+- Link: https://finance.yahoo.com/quote/NBIS
+- Matched symbols: NBIS (moving today: NBIS)
+- Keywords: price move
 - Thesis match: none
-- Score: 7
-- Alert id: b39381f6a842
-- Second-order candidates: Winner: L&T (LT) if the disinvestment is a non-core stake sale that releases capital for core EPC order execution; buyer of the asset gains the business. Details not visible (PDF not readable from this sandbox). / Losers: none clear; without the asset, price and buyer no peer can be named with a reason. / Catalyst: surprise - filing 2026-12-15 21:35 IST; completion and approval dates unknown until the PDF is read. / Thesis fit: none (no draft: asset, price and legs unknown, fails checklist)
+- Score: 6
+- Alert id: 04a32a1054ca
+- Second-order candidates: 
 
-## 4. [6 HIGH] Krishna Buildspace to launch IPO on December 22 with fresh issue, OFS component
+## 8. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO as on December 16, 2026 is Rs. 39.734.
+
+- Time: 2026-12-17 07:00 IST
+- Source: NSE announcements
+- Link: 
+- Matched symbols: RELIANCE
+- Keywords: results
+- Thesis match: none
+- Score: 6
+- Alert id: 003ed0e05ecb
+- Second-order candidates: 
+
+## 9. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO as on December 16, 2026 is Rs. 13.769.
+
+- Time: 2026-12-17 07:00 IST
+- Source: NSE announcements
+- Link: 
+- Matched symbols: RELIANCE
+- Keywords: results
+- Thesis match: none
+- Score: 6
+- Alert id: c805645f6354
+- Second-order candidates: 
+
+## 10. [6 HIGH] Krishna Buildspace to launch IPO on December 22 with fresh issue, OFS component
 
 - Time: 2026-12-16 20:48 IST
 - Source: Moneycontrol
@@ -53,7 +125,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 591d7b36d010
 - Second-order candidates: 
 
-## 5. [6 HIGH] CRWV +9.1% vs previous close (close 45.0, bar 2026-12-16)
+## 11. [6 HIGH] CRWV +9.1% vs previous close (close 45.0, bar 2026-12-16)
 
 - Time: 2026-12-16 20:16 IST
 - Source: Yahoo quotes
@@ -65,7 +137,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 37dcaebc25ba
 - Second-order candidates: 
 
-## 6. [6 HIGH] JSW Steel Ltd: Intimation Of Record Date Under Regulation 42 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 ('SEBI LODR').
+## 12. [6 HIGH] JSW Steel Ltd: Intimation Of Record Date Under Regulation 42 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 ('SEBI LODR').
 
 - Time: 2026-12-16 20:07 IST
 - Source: BSE announcements
@@ -77,7 +149,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: f98b5d1e6475
 - Second-order candidates: 
 
-## 7. [6 HIGH] Grasim Industries Limited: Acquisition (including agreement to acquire)
+## 13. [6 HIGH] Grasim Industries Limited: Acquisition (including agreement to acquire)
 
 - Time: 2026-12-16 20:03 IST
 - Source: NSE announcements
@@ -89,7 +161,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 7a2d75d95a7d
 - Second-order candidates: 
 
-## 8. [6 HIGH] SBI Cards and Payment Services Limited: Schedule of Analysts or Institutional Investors Meet
+## 14. [6 HIGH] SBI Cards and Payment Services Limited: Schedule of Analysts or Institutional Investors Meet
 
 - Time: 2026-12-16 20:03 IST
 - Source: NSE announcements
@@ -101,7 +173,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 6fb6eb435d5a
 - Second-order candidates: 
 
-## 9. [6 HIGH] Aesthetik Engineers Limited: Record date for the purpose of Merger/HiveOff is 29-Dec-2026.
+## 15. [6 HIGH] Aesthetik Engineers Limited: Record date for the purpose of Merger/HiveOff is 29-Dec-2026.
 
 - Time: 2026-12-16 20:02 IST
 - Source: NSE announcements
@@ -111,76 +183,4 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 8ecf29f1c9c8
-- Second-order candidates: 
-
-## 10. [6 HIGH] Grasim Industries Limited: Allotment of Equity Shares by Aditya Birla Renewables Limited, a subsidiary of the Company
-
-- Time: 2026-12-16 19:59 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/GRASIM_16122026195559_SEIntimation.pdf
-- Matched symbols: GRASIM
-- Keywords: M&A
-- Thesis match: none
-- Score: 6
-- Alert id: 52f22cea3d54
-- Second-order candidates: 
-
-## 11. [6 HIGH] Grasim Industries Ltd: Announcement under Regulation 30 (LODR)-Acquisition
-
-- Time: 2026-12-16 19:59 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/cf56a339-4718-4f62-be1c-b2acdebb4aa3.pdf
-- Matched symbols: GRASIM
-- Keywords: M&A
-- Thesis match: none
-- Score: 6
-- Alert id: de8b74c1365e
-- Second-order candidates: 
-
-## 12. [6 HIGH] SBI Cards and Payment Services Ltd: Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome
-
-- Time: 2026-12-16 19:57 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/a773542d-48e3-488c-90c9-49c38690ee33.pdf
-- Matched symbols: SBIN (moving today: SBIN)
-- Keywords: none
-- Thesis match: none
-- Score: 6
-- Alert id: 7f8aeebc3436
-- Second-order candidates: 
-
-## 13. [6 HIGH] SBI Cards and Payment Services Limited: Schedule of meet
-
-- Time: 2026-12-16 19:55 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/SBICARDS_16122026195451_SEFilingAvendus.pdf
-- Matched symbols: SBIN (moving today: SBIN)
-- Keywords: none
-- Thesis match: none
-- Score: 6
-- Alert id: b310f2d68dae
-- Second-order candidates: 
-
-## 14. [6 HIGH] UltraTech Cement Limited: Acquisition (including agreement to acquire)
-
-- Time: 2026-12-16 19:17 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_2210_WebXMLFile_20261216_191758931.xml
-- Matched symbols: ULTRACEMCO
-- Keywords: M&A
-- Thesis match: none
-- Score: 6
-- Alert id: afb8c61da7bd
-- Second-order candidates: 
-
-## 15. [6 HIGH] Bernstein sees strong 2027 for Indian banks; HDFC Bank, ICICI Bank top preferred picks – Check target...
-
-- Time: 2026-12-16 13:49 IST
-- Source: Moneycontrol
-- Link: https://news.google.com/rss/articles/CBMi_gFBVV95cUxQWVVwZDVRQ3kza0Y1VHJzRVppeVJBeXQwUEhRbl9Ua0xQRGxlOEh1SzhSM1UtaWNNMzBUbUNrcnNMNTlVRkNLaDE0a1lZbzVRS0hMOHkwREpHODJsZTFYZjJuQU9ZWE56NzV0d3Z2WTNqa2d3QS14bDB0dXdRZ0NJN3M4QVFIaVhGMHpSNkdjZEV6ejM0ZG9idGgybWh6X1hmZVpWa3Y3Z0tnS3IwVkRUd2Myb25JV0VhYnNHeW50VzgxR2N1VkE3TDEzSVdVcTdyS1RxeXBZQnNZTklQQjZ4YkFZUFI5MTBkNjVWWk01b1YtLVA5SjlBVmwyRTZCd9IBgwJBVV95cUxQOFR5T3QzOXNCdVE1TXRleDItRTh1N2pmbEVKR25aNE0wYkJhajE4T3RWZXEzemhjUlluLWVuNmI0c3BFMDJpNnNMcFdqUkp3aTR2bUJVOTB2OGFaRnB1SGlYa3NVeEZQUUROdEw2N3N1cjBiUEU3S2hDMmRQT09RR1pwbnJQTDBFYkVlU2xNcm5OVm1mVi1ncjZyWEZHdWJDbGtMWTYxeW4tNGlYbkNhclp3S0txZG9zUWhuUFVrRFNTdXo4QjBaSkFNeXh5SEpuT045a1RTWFlnYjNlQ21JVlppcm90QWZ4T1dIYlhMbERaWDBEd2VVanlaNEFqUmc5U1Iw?oc=5
-- Matched symbols: ICICIBANK, HDFCBANK
-- Keywords: none
-- Thesis match: none
-- Score: 6
-- Alert id: 463da1955a9f
 - Second-order candidates: 
