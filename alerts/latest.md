@@ -1,7 +1,7 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-12-18 15:29 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
-Quotes: 54 symbols checked, 5 moving.
+Generated 2026-12-18 15:59 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
+Quotes: 54 symbols checked, 7 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
 
@@ -15,7 +15,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 10
 - Alert id: 918eec3bcdda
-- Second-order candidates: 
+- Second-order candidates: Winner: Indian pharma with US generics/specialty exposure (SUNPHARMA, CIPLA, likely also DRREDDY, LUPIN, ZYDUSLIFE): a trade deal lowers the risk of US tariffs on Indian drug exports, which protects US-sourced margins. Price alerts cebf16db43b1 and b86dbb871a77 on SUNPHARMA are the same move (article not readable from this sandbox, so deal terms are unverified). / Losers: none clear; no listed company is displaced by this. Pharma with little US revenue (domestic-focused) just gains less. / Catalyst: surprise - trade-deal headline; details (whether pharma is explicitly exempt or covered) are not confirmed. The move is already 4-5% by the 15:29 print, so much of it is priced in. / Thesis fit: none (no draft: terms unverified and the move is already largely in the price)
 
 ## 2. [8 HIGH] Sun Pharma surges 5%, hits new high; market cap crosses ₹5 trn, beats HUL
 
@@ -53,7 +53,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: e882ed578e7b
 - Second-order candidates: Winner: none clear until the reply; if true, Adani Enterprises (airports) gets a vertically integrated aviation play and Gangwal a funded vehicle. Adani denied a separate airline report in July 2026, so a denial is a live possibility. / Losers: InterGlobe Aviation (INDIGO): a well-funded new entrant led by its own co-founder threatens fares and slots, and IndiGo's promoters publicly called an airport-owner airline a conflict of interest in July 2026. SpiceJet / Air India (not listed separately) would also face fare competition. Reason is competition, not the price move. / Catalyst: scheduled - the company's reply to the exchange is due (usually within a day or two); the outcome is a confirm or a denial - exchange clarification request, not yet answered. / Thesis fit: none (outcome binary and unknown; coin flip, no draft)
 
-## 5. [8 HIGH] WAAREEENER -8.7% vs previous close, volume 13.1x 20-day average (close 2109.0, bar 2026-12-18)
+## 5. [8 HIGH] WAAREEENER -8.3% vs previous close, volume 13.3x 20-day average (close 2119.0, bar 2026-12-18)
 
 - Time: 2026-12-18 09:58 IST
 - Source: Yahoo quotes
@@ -77,43 +77,19 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 81011ab84fe2
 - Second-order candidates: Winner: Oil India (OIL) gains a minority upstream position in Venezuelan heavy crude alongside IOC and ONGC Videsh; same event as [4600aa7c0f0d] and [3a848ecbb6a2]. / Losers: none clear; stakes, terms and US sanctions-licence conditions are not in the headline (PDF not read). / Catalyst: surprise - agreement signed 2026-12-17; first production and licence dates unknown. / Thesis fit: none (no draft: terms and sanctions position unverified; see [4600aa7c0f0d])
 
-## 7. [7 HIGH] Oil India Limited: a press release dated December 17, 2026, titled "Oil India, Indian Oil and ONGC Videsh Join Repsol and Reliance in Landmark Agreement for Venezuela s Petrocarabobo-1 Project".
+## 7. [6 HIGH] Vishal Mega Mart Ltd: Shareholder Meeting / Postal Ballot-Scrutinizer"s Report
 
-- Time: 2026-12-17 15:55 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/OIL_17122026155536_CoveringPR_signed.pdf
-- Matched symbols: RELIANCE, ONGC
-- Keywords: none
-- Thesis match: none
-- Score: 7
-- Alert id: 0bae7d4fccd8
-- Second-order candidates: Winner: same consortium event as [81011ab84fe2]; duplicate filing on NSE (BSE copy above). / Losers: none clear; no terms in the headline. / Catalyst: surprise - signed 2026-12-17; licence and production dates unknown. / Thesis fit: none (see [4600aa7c0f0d])
-
-## 8. [7 HIGH] ICICI Bank Limited: disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (SEBI Listing Regulations).
-
-- Time: 2026-12-17 15:41 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/ICICI2022_17122026153757_NSEBSE_17122026.pdf
-- Matched symbols: ICICIBANK
-- Keywords: listing, SEBI
-- Thesis match: none
-- Score: 7
-- Alert id: 699e27bf7aed
-- Second-order candidates: Winner: unclear; headline gives no subject, and the PDF could not be read from this sandbox. / Losers: none clear / Catalyst: unknown - no news found / Thesis fit: none (open-style thesis icici-bank-recovery exists but is not open/proposed; nothing here weakens or supports it)
-
-## 9. [7 HIGH] ICICI Bank Ltd: Disclosure Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 (SEBI Listing Regulations)
-
-- Time: 2026-12-17 15:33 IST
+- Time: 2026-12-18 15:31 IST
 - Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/d0fa24be-248f-4fad-ac9f-3ee484ed2f48.pdf
-- Matched symbols: ICICIBANK
-- Keywords: listing, SEBI
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/a5c8a8bc-33b8-44ee-9466-82cb3c9cc4fb.pdf
+- Matched symbols: none
+- Keywords: results, listing, SEBI
 - Thesis match: none
-- Score: 7
-- Alert id: 8bd7824a5ce1
-- Second-order candidates: Winner: same filing as [699e27bf7aed] (BSE copy); no subject in the headline. / Losers: none clear / Catalyst: unknown - no news found / Thesis fit: none
+- Score: 6
+- Alert id: ef4051d2b07e
+- Second-order candidates: 
 
-## 10. [6 HIGH] Vishal Mega Mart Ltd: Shareholder Meeting / Postal Ballot-Outcome of Postal Ballot
+## 8. [6 HIGH] Vishal Mega Mart Ltd: Shareholder Meeting / Postal Ballot-Outcome of Postal Ballot
 
 - Time: 2026-12-18 15:27 IST
 - Source: BSE announcements
@@ -123,9 +99,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: ed92186a3bb1
-- Second-order candidates: 
+- Second-order candidates: Winner: none clear; postal-ballot outcomes are normally approvals of routine resolutions (the matched keywords are only "results, listing, SEBI"), and the PDF is not readable here. / Losers: none clear. / Catalyst: unknown - nothing in the headline points to a price-relevant event. / Thesis fit: none
 
-## 11. [6 HIGH] Apollo Hospitals Enterprise Limited: The Exchange had sought clarification from Apollo Hospitals Enterprise Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was required to clarify the following: The response of the Company is enclosed.
+## 9. [6 HIGH] Apollo Hospitals Enterprise Limited: The Exchange had sought clarification from Apollo Hospitals Enterprise Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was required to clarify the following: The response of the Company is enclosed.
 
 - Time: 2026-12-18 15:14 IST
 - Source: NSE announcements
@@ -135,9 +111,21 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 5457c142087a
+- Second-order candidates: Winner: none clear; this is a routine compliance query on filed Q2 results, and the PDF is not readable from this sandbox, so the content of the clarification is unknown. / Losers: none clear; nothing indicates a restatement or a number that changes peers' earnings. / Catalyst: unknown - no scheduled event; the filing date in the PDF name (10-Dec) suggests this is the response to an older query. / Thesis fit: none
+
+## 10. [6 HIGH] CIPLA +4.5% vs previous close, volume 4.7x 20-day average (close 1589.5, bar 2026-12-18)
+
+- Time: 2026-12-18 13:47 IST
+- Source: Yahoo quotes
+- Link: https://finance.yahoo.com/quote/CIPLA.NS
+- Matched symbols: CIPLA (moving today: CIPLA)
+- Keywords: price move
+- Thesis match: none
+- Score: 6
+- Alert id: 60ec33cbeeff
 - Second-order candidates: 
 
-## 12. [6 HIGH] SUNPHARMA +4.3% vs previous close, volume 3.0x 20-day average (close 2163.9, bar 2026-12-18)
+## 11. [6 HIGH] SUNPHARMA +4.6% vs previous close, volume 3.8x 20-day average (close 2170.8, bar 2026-12-18)
 
 - Time: 2026-12-18 13:47 IST
 - Source: Yahoo quotes
@@ -147,9 +135,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: cebf16db43b1
-- Second-order candidates: 
+- Second-order candidates: Winner: Sun Pharma; the cause is the India-US trade-deal pharma rally, see [918eec3bcdda] (price move merged into that note). / Losers: none clear. / Catalyst: surprise - same trade-deal headline as [918eec3bcdda]. / Thesis fit: none
 
-## 13. [6 HIGH] CRWV +9.4% vs previous close (close 51.61, bar 2026-12-17)
+## 12. [6 HIGH] CRWV +9.4% vs previous close (close 51.61, bar 2026-12-17)
 
 - Time: 2026-12-18 09:58 IST
 - Source: Yahoo quotes
@@ -161,7 +149,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 93db990d98f4
 - Second-order candidates: Winner: unclear; second consecutive strong session (+9.1% on 12-16, see [37dcaebc25ba]) and it moves with NBIS (+9.5%), which points to a neocloud/AI-capacity sector move rather than a company event. / Losers: none clear / Catalyst: unknown - no news found / Thesis fit: none (US sleeve is not touched by this routine)
 
-## 14. [6 HIGH] NBIS +9.6% vs previous close (close 102.34, bar 2026-12-17)
+## 13. [6 HIGH] NBIS +9.6% vs previous close (close 102.34, bar 2026-12-17)
 
 - Time: 2026-12-18 09:58 IST
 - Source: Yahoo quotes
@@ -173,7 +161,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: b2ff5a8b360e
 - Second-order candidates: Winner: same sector move as CRWV; see [93db990d98f4] and [04a32a1054ca]. / Losers: none clear / Catalyst: unknown - no news found / Thesis fit: none
 
-## 15. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO as on December 17, 2026 is Rs. 39.7429.
+## 14. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO as on December 17, 2026 is Rs. 39.7429.
 
 - Time: 2026-12-18 07:00 IST
 - Source: NSE announcements
@@ -183,4 +171,16 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 538e8c4cc1cd
+- Second-order candidates: False match: a mutual fund's daily NAV notice matched on the word "Reliance"; it is not Reliance Industries (RELIANCE).
+
+## 15. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO as on December 17, 2026 is Rs. 13.7721.
+
+- Time: 2026-12-18 07:00 IST
+- Source: NSE announcements
+- Link: 
+- Matched symbols: RELIANCE
+- Keywords: results
+- Thesis match: none
+- Score: 6
+- Alert id: b086cfdc608f
 - Second-order candidates: False match: a mutual fund's daily NAV notice matched on the word "Reliance"; it is not Reliance Industries (RELIANCE).

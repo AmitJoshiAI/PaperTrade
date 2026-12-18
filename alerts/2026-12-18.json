@@ -1928,7 +1928,7 @@
    "kind": "price",
    "time": "2026-12-18T09:58+05:30",
    "source": "Yahoo quotes",
-   "headline": "WAAREEENER -8.7% vs previous close, volume 13.1x 20-day average (close 2109.0, bar 2026-12-18)",
+   "headline": "WAAREEENER -8.3% vs previous close, volume 13.3x 20-day average (close 2119.0, bar 2026-12-18)",
    "summary": "Headlines this run: Premier, Waaree Energies, Emmvee Photovoltaic tank up to 12%; here's why | Premier, Waaree Energies shares fall up to 11% as JM Financial flags decline in solar module prices",
    "link": "https://finance.yahoo.com/quote/WAAREEENER.NS",
    "symbols": [
@@ -1952,8 +1952,8 @@
     "Catalyst: unknown - no news found (one search; the results were older Waaree falls from US tariff and CBP rulings, nothing dated today).",
     "Thesis fit: none (theses/waaree-q2-results.md is closed)"
    ],
-   "change_pct": -8.71,
-   "volume_x": 13.11,
+   "change_pct": -8.28,
+   "volume_x": 13.3,
    "first_seen": "2026-12-18T09:58+05:30"
   },
   {
@@ -4793,7 +4793,7 @@
    "kind": "price",
    "time": "2026-12-18T13:47+05:30",
    "source": "Yahoo quotes",
-   "headline": "CIPLA +4.2% vs previous close (close 1584.0, bar 2026-12-18)",
+   "headline": "CIPLA +4.5% vs previous close, volume 4.7x 20-day average (close 1589.5, bar 2026-12-18)",
    "summary": "Headlines this run: Sun Pharma, Cipla shares jump over 4% as pharma stocks rally; India-US trade deal eases tariff concerns",
    "link": "https://finance.yahoo.com/quote/CIPLA.NS",
    "symbols": [
@@ -4808,12 +4808,12 @@
    "moving": [
     "CIPLA"
    ],
-   "score": 4,
-   "high": false,
+   "score": 6,
+   "high": true,
    "theses": [],
    "second_order_candidates": [],
-   "change_pct": 4.18,
-   "volume_x": 2.25,
+   "change_pct": 4.54,
+   "volume_x": 4.69,
    "first_seen": "2026-12-18T13:47+05:30"
   },
   {
@@ -4821,8 +4821,8 @@
    "kind": "price",
    "time": "2026-12-18T13:47+05:30",
    "source": "Yahoo quotes",
-   "headline": "SUNPHARMA +4.3% vs previous close, volume 3.0x 20-day average (close 2163.9, bar 2026-12-18)",
-   "summary": "Headlines this run: Sun Pharma surges 5%, hits new high; market cap crosses ₹5 trn, beats HUL | Bulls in charge! Sun Pharma, Honasa, Urban Company, Ather hit record highs | Tech picks: Indiabulls favours DLF, Sun Pharma, Data Patterns; here's why",
+   "headline": "SUNPHARMA +4.6% vs previous close, volume 3.8x 20-day average (close 2170.8, bar 2026-12-18)",
+   "summary": "Headlines this run: Stock Market Live Updates | Closing Bell: Sensex ends 370 pts higher, Nifty above 25,800; Sun Pharma jumps 4%, SBI 2% | Sun Pharma surges 5%, hits new high; market cap crosses ₹5 trn, beats HUL | Bulls in charge! Sun Pharma, Honasa, Urban Company, Ather hit record highs",
    "link": "https://finance.yahoo.com/quote/SUNPHARMA.NS",
    "symbols": [
     "SUNPHARMA"
@@ -4839,9 +4839,14 @@
    "score": 6,
    "high": true,
    "theses": [],
-   "second_order_candidates": [],
-   "change_pct": 4.28,
-   "volume_x": 3.04,
+   "second_order_candidates": [
+    "Winner: Sun Pharma; the cause is the India-US trade-deal pharma rally, see [918eec3bcdda] (price move merged into that note).",
+    "Losers: none clear.",
+    "Catalyst: surprise - same trade-deal headline as [918eec3bcdda].",
+    "Thesis fit: none"
+   ],
+   "change_pct": 4.62,
+   "volume_x": 3.84,
    "first_seen": "2026-12-18T13:47+05:30"
   },
   {
@@ -4885,7 +4890,12 @@
    "score": 6,
    "high": true,
    "theses": [],
-   "second_order_candidates": [],
+   "second_order_candidates": [
+    "Winner: none clear; this is a routine compliance query on filed Q2 results, and the PDF is not readable from this sandbox, so the content of the clarification is unknown.",
+    "Losers: none clear; nothing indicates a restatement or a number that changes peers' earnings.",
+    "Catalyst: unknown - no scheduled event; the filing date in the PDF name (10-Dec) suggests this is the response to an older query.",
+    "Thesis fit: none"
+   ],
    "first_seen": "2026-12-18T15:29+05:30"
   },
   {
@@ -5212,7 +5222,12 @@
    "score": 6,
    "high": true,
    "theses": [],
-   "second_order_candidates": [],
+   "second_order_candidates": [
+    "Winner: none clear; postal-ballot outcomes are normally approvals of routine resolutions (the matched keywords are only \"results, listing, SEBI\"), and the PDF is not readable here.",
+    "Losers: none clear.",
+    "Catalyst: unknown - nothing in the headline points to a price-relevant event.",
+    "Thesis fit: none"
+   ],
    "first_seen": "2026-12-18T15:29+05:30"
   },
   {
@@ -5587,7 +5602,12 @@
    "score": 10,
    "high": true,
    "theses": [],
-   "second_order_candidates": [],
+   "second_order_candidates": [
+    "Winner: Indian pharma with US generics/specialty exposure (SUNPHARMA, CIPLA, likely also DRREDDY, LUPIN, ZYDUSLIFE): a trade deal lowers the risk of US tariffs on Indian drug exports, which protects US-sourced margins. Price alerts cebf16db43b1 and b86dbb871a77 on SUNPHARMA are the same move (article not readable from this sandbox, so deal terms are unverified).",
+    "Losers: none clear; no listed company is displaced by this. Pharma with little US revenue (domestic-focused) just gains less.",
+    "Catalyst: surprise - trade-deal headline; details (whether pharma is explicitly exempt or covered) are not confirmed. The move is already 4-5% by the 15:29 print, so much of it is priced in.",
+    "Thesis fit: none (no draft: terms unverified and the move is already largely in the price)"
+   ],
    "first_seen": "2026-12-18T15:29+05:30"
   },
   {
@@ -5609,7 +5629,470 @@
    "theses": [],
    "second_order_candidates": [],
    "first_seen": "2026-12-18T15:29+05:30"
+  },
+  {
+   "id": "77ea49be888c",
+   "kind": "news",
+   "time": "2026-12-18T15:57+05:30",
+   "source": "NSE announcements",
+   "headline": "Matangi Rubber Limited: Board Meeting to be held on 24-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended September 2026 .",
+   "summary": "MATANGI RUBBER LIMITED has informed the Exchange about Board Meeting to be held on 24-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended September 2026 . |SUBJECT: Board Meetin",
+   "link": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_28631_WebXMLFile_20261218_155722431.xml",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-18T15:59+05:30"
+  },
+  {
+   "id": "28210890e820",
+   "kind": "news",
+   "time": "2026-12-18T15:55+05:30",
+   "source": "NSE announcements",
+   "headline": "ITC Hotels Limited: Allotment of Securities",
+   "summary": "ITC HOTELS LIMITED has informed the Exchange regarding Allotment of Securities |SUBJECT: Alteration Of Capital and Fund Raising-XBRL",
+   "link": "https://nsearchives.nseindia.in/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_24844_WebXMLFile_20261218_155538735.xml",
+   "symbols": [
+    "ITC"
+   ],
+   "symbol_keys": [
+    "ITC"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-18T15:59+05:30"
+  },
+  {
+   "id": "417f1ee381fb",
+   "kind": "news",
+   "time": "2026-12-18T15:54+05:30",
+   "source": "NSE announcements",
+   "headline": "SBI Funds Management Limited: Allotment of Securities",
+   "summary": "SBI FUNDS MANAGEMENT LIMITED has informed the Exchange regarding Allotment of Securities |SUBJECT: Alteration Of Capital and Fund Raising-XBRL",
+   "link": "https://nsearchives.nseindia.in/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_28189_WebXMLFile_20261218_155448234.xml",
+   "symbols": [
+    "SBIN"
+   ],
+   "symbol_keys": [
+    "SBIN"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-18T15:59+05:30"
+  },
+  {
+   "id": "98121f194506",
+   "kind": "news",
+   "time": "2026-12-18T15:53+05:30",
+   "source": "NSE announcements",
+   "headline": "SBI Funds Management Limited: Allotment of 3005965 Shares.",
+   "summary": "SBI Funds Management Limited has informed the Exchange regarding Allotment of 3005965 Shares. |SUBJECT: ESOP/ESOS/ESPS",
+   "link": "https://nsearchives.nseindia.in/corporate/SBIMF2026_18122026155050_SE_ESOP_Allotment.pdf",
+   "symbols": [
+    "SBIN"
+   ],
+   "symbol_keys": [
+    "SBIN"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-18T15:59+05:30"
+  },
+  {
+   "id": "8e4383633fc7",
+   "kind": "news",
+   "time": "2026-12-18T15:52+05:30",
+   "source": "NSE announcements",
+   "headline": "MV Electrosystems Limited: voting results.",
+   "summary": "MV Electrosystems Limited has submitted the Exchange a copy Srutinizers report of Postal Ballot. Further, the company has informed the Exchange regarding voting results. |SUBJECT: Shareholders meeting",
+   "link": "https://nsearchives.nseindia.in/corporate/MVELECTROSYSTEMS_18122026155115_Covering_with_reports.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-18T15:59+05:30"
+  },
+  {
+   "id": "af934ffb837b",
+   "kind": "news",
+   "time": "2026-12-18T15:49+05:30",
+   "source": "NSE announcements",
+   "headline": "IL&FS Engineering and Construction Company Limited: The Exchange had sought clarification from IL&FS Engineering and Construction Company Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was required to clarify the following: The response of the Company is enclosed.",
+   "summary": "The Exchange had sought clarification from IL&FS Engineering and Construction Company Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. O",
+   "link": "https://nsearchives.nseindia.in/corporate/IL_FSENGG_18122026151357_4Clarificationletter.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-18T15:59+05:30"
+  },
+  {
+   "id": "bf537e6a8865",
+   "kind": "news",
+   "time": "2026-12-18T15:47+05:30",
+   "source": "NSE announcements",
+   "headline": "ITC Hotels Limited: Allotment of 21540 Shares.",
+   "summary": "ITC Hotels Limited has informed the Exchange regarding Allotment of 21540 Shares. |SUBJECT: ESOP/ESOS/ESPS",
+   "link": "https://nsearchives.nseindia.in/corporate/ITCHOTELS12_18122026154605_Intimation_to_stock_exchange.pdf",
+   "symbols": [
+    "ITC"
+   ],
+   "symbol_keys": [
+    "ITC"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-18T15:59+05:30"
+  },
+  {
+   "id": "662695bc0a73",
+   "kind": "news",
+   "time": "2026-12-18T15:40+05:30",
+   "source": "NSE announcements",
+   "headline": "Wonder Electricals Limited: the allotment of 1,30,837 CCPS by Shalimar Paints Limited to the Company.",
+   "summary": "Wonder Electricals Limited has informed the Exchange about the allotment of 1,30,837 CCPS by Shalimar Paints Limited to the Company. |SUBJECT: Acquisition",
+   "link": "https://nsearchives.nseindia.in/corporate/WFL_18122026153954_Hella_CCPS_Allotment_SE_Intimation_18122026.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "M&A"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-18T15:59+05:30"
+  },
+  {
+   "id": "1b7eb5cb6ba8",
+   "kind": "news",
+   "time": "2026-12-18T15:29+05:30",
+   "source": "NSE announcements",
+   "headline": "Ashok Leyland Limited: incorporation of a Wholly-owned subsidiary in Indonesia",
+   "summary": "Ashok Leyland Limited has informed the Exchange about incorporation of a Wholly-owned subsidiary in Indonesia |SUBJECT: Acquisition",
+   "link": "https://nsearchives.nseindia.in/corporate/ASHOKLEYLAND_18122026152903_55ALIndonesia_subsidiaryPDF.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "M&A"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-18T15:59+05:30"
+  },
+  {
+   "id": "8863a491e217",
+   "kind": "news",
+   "time": "2026-12-18T15:53+05:30",
+   "source": "BSE announcements",
+   "headline": "SBI Funds Management Ltd: Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
+   "summary": "Company Update. Allotment of Equity Shares pursuant to Employees Stock Option Plan",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8e065c2f-b9f0-4176-90d1-b1e3905d7a17.pdf",
+   "symbols": [
+    "SBIN"
+   ],
+   "symbol_keys": [
+    "SBIN"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-18T15:59+05:30"
+  },
+  {
+   "id": "c49ce6545123",
+   "kind": "news",
+   "time": "2026-12-18T15:49+05:30",
+   "source": "BSE announcements",
+   "headline": "ITC Hotels Ltd: Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
+   "summary": "Company Update. Allotment of Shares under ITC Hotels - Special Purpose Employee Stock Option Scheme.",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/767bebf4-4a86-46c6-bf01-e0094e4df526.pdf",
+   "symbols": [
+    "ITC"
+   ],
+   "symbol_keys": [
+    "ITC"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-18T15:59+05:30"
+  },
+  {
+   "id": "d85714728db8",
+   "kind": "news",
+   "time": "2026-12-18T15:47+05:30",
+   "source": "BSE announcements",
+   "headline": "Kesoram Industries Ltd: Disclosure Under Regulation 37(6) Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+   "summary": "Company Update. Scheme of Merger of Cygnet Industries Limited (Wholly Owned Subsidiary) with Kesoram Industries Limited - For Disclosure Purposes Only, in terms of the Exemption under Paragraph 4 of SEBI ....",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/494103f2-ba96-45db-a144-a5b26ea9828d.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "SEBI",
+    "M&A"
+   ],
+   "moving": [],
+   "score": 5,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-18T15:59+05:30"
+  },
+  {
+   "id": "9d0e3a61ea95",
+   "kind": "news",
+   "time": "2026-12-18T15:45+05:30",
+   "source": "BSE announcements",
+   "headline": "PCBL Chemical Ltd: Disclosure Under Regulation 30 And 51 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 (\"SEBI Listing Regulations\")- ESG Rating",
+   "summary": "Company Update. The Company has received an Environmental, Social and Governance (ESG) score (adjusted) of 68.3 from SES ESG Research Private Limited (''SES'')",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8ebf6da8-6f15-45a0-94e2-0a69d46375f4.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "listing",
+    "SEBI",
+    "rating"
+   ],
+   "moving": [],
+   "score": 5,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-18T15:59+05:30"
+  },
+  {
+   "id": "0141f0befe5d",
+   "kind": "news",
+   "time": "2026-12-18T15:45+05:30",
+   "source": "BSE announcements",
+   "headline": "Wonder Electricals Ltd: Announcement under Regulation 30 (LODR)-Acquisition",
+   "summary": "Company Update. Wonder Electricals Limited has informed the Exchange about the allotment of 1,30,837 CCPS by Shalimar Paints Limited to the Company.",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/44bff672-e200-4ce9-a3d4-0d5a9674a0ff.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "M&A"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-18T15:59+05:30"
+  },
+  {
+   "id": "e5feb7f99263",
+   "kind": "news",
+   "time": "2026-12-18T15:44+05:30",
+   "source": "BSE announcements",
+   "headline": "MV Electrosystems Ltd: Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
+   "summary": "AGM/EGM. Scrutinizer''s Report and Evoting Results",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d1ff2a85-5c97-4aae-8b3d-e0d5a47a7b7d.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-18T15:59+05:30"
+  },
+  {
+   "id": "7be5729ae46d",
+   "kind": "news",
+   "time": "2026-12-18T15:42+05:30",
+   "source": "BSE announcements",
+   "headline": "Jay Bharat Maruti Ltd: Announcement Under Regulation 30 (LODR)-Updates",
+   "summary": "Company Update. Ms. Radhika Khurana has assumed charge as the Company Secretary and Compliance Officer (Key Managerial Personnel) w.e.f December 18, 2026.",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/34ec6557-b367-48e0-ba4e-c71e4e201586.pdf",
+   "symbols": [
+    "MARUTI"
+   ],
+   "symbol_keys": [
+    "MARUTI"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-18T15:59+05:30"
+  },
+  {
+   "id": "ef4051d2b07e",
+   "kind": "news",
+   "time": "2026-12-18T15:31+05:30",
+   "source": "BSE announcements",
+   "headline": "Vishal Mega Mart Ltd: Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
+   "summary": "AGM/EGM. Intimation under Regulation 44 of SEBI Listing Regulations - Scrutinizer''s Report and Voting Results of Postal Ballot Notice",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a5c8a8bc-33b8-44ee-9466-82cb3c9cc4fb.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results",
+    "listing",
+    "SEBI"
+   ],
+   "moving": [],
+   "score": 6,
+   "high": true,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-18T15:59+05:30"
+  },
+  {
+   "id": "8f4b3037b977",
+   "kind": "news",
+   "time": "2026-12-18T07:00+05:30",
+   "source": "ET Stocks",
+   "headline": "Stock Market Live Updates | Closing Bell: Sensex ends 370 pts higher, Nifty above 25,800; Sun Pharma jumps 4%, SBI 2%",
+   "summary": "",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-pv-adani-enterprises-share-price-18-december-2026/liveblog/136837045.cms",
+   "symbols": [
+    "SUNPHARMA",
+    "SBIN"
+   ],
+   "symbol_keys": [
+    "SUNPHARMA",
+    "SBIN"
+   ],
+   "keywords": [
+    "round-up"
+   ],
+   "moving": [
+    "SUNPHARMA"
+   ],
+   "score": 5,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-18T15:59+05:30"
+  },
+  {
+   "id": "9ad26d7299f4",
+   "kind": "news",
+   "time": null,
+   "source": "Moneycontrol",
+   "headline": "E2E Networks shares hit 5% upper circuit as firm launches cloud service BlazeBox",
+   "summary": "",
+   "link": "https://www.moneycontrol.com/news/business/markets/e2e-networks-shares-hits-5-upper-circuit-as-firm-launches-cloud-service-blazebox-14107091.html",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "enters/launches business"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-18T15:59+05:30"
+  },
+  {
+   "id": "63e9888a7033",
+   "kind": "price",
+   "time": "2026-12-18T15:59+05:30",
+   "source": "Yahoo quotes",
+   "headline": "SHRIRAMFIN volume 8.5x 20-day average (close 889.0, bar 2026-12-18)",
+   "summary": "No matching headline in this run's feeds.",
+   "link": "https://finance.yahoo.com/quote/SHRIRAMFIN.NS",
+   "symbols": [
+    "SHRIRAMFIN"
+   ],
+   "symbol_keys": [
+    "SHRIRAMFIN"
+   ],
+   "keywords": [
+    "volume spike"
+   ],
+   "moving": [
+    "SHRIRAMFIN"
+   ],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "change_pct": 2.0,
+   "volume_x": 8.47,
+   "first_seen": "2026-12-18T15:59+05:30"
+  },
+  {
+   "id": "cb91a15bdb07",
+   "kind": "price",
+   "time": "2026-12-18T15:59+05:30",
+   "source": "Yahoo quotes",
+   "headline": "TRENT volume 22.0x 20-day average (close 3195.9, bar 2026-12-18)",
+   "summary": "Headlines this run: Stock Market Highlights: Sensex ends 49 pts higher post CAS, Nifty near 25,650; Trent rises 2%, BSE drops 2% | Stock Market Highlights: Sensex ends 49 pts higher post CAS, Nifty near 25,650; Trent rises 2%, BSE drops 2%",
+   "link": "https://finance.yahoo.com/quote/TRENT.NS",
+   "symbols": [
+    "TRENT"
+   ],
+   "symbol_keys": [
+    "TRENT"
+   ],
+   "keywords": [
+    "volume spike"
+   ],
+   "moving": [
+    "TRENT"
+   ],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "change_pct": -0.78,
+   "volume_x": 21.96,
+   "first_seen": "2026-12-18T15:59+05:30"
   }
  ],
- "updated_at": "2026-12-18T15:29+05:30"
+ "updated_at": "2026-12-18T15:59+05:30"
 }
