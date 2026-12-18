@@ -1,7 +1,7 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-12-17 16:24 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
-Quotes: 54 symbols checked, 2 moving.
+Generated 2026-12-18 09:58 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
+Quotes: 54 symbols checked, 3 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
 
@@ -89,53 +89,53 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: c259b266f43a
 - Second-order candidates: False match: small-cap Maruti Global Industries matched on the word "Maruti"; it is not Maruti Suzuki (MARUTI).
 
-## 8. [7 HIGH] Reliance Industries Ltd: Media Release
+## 8. [6 HIGH] CRWV +9.4% vs previous close (close 51.61, bar 2026-12-17)
 
-- Time: 2026-12-17 08:22 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/d0a81007-1fa1-4de0-a5ef-205d5e79194f.pdf
-- Matched symbols: RELIANCE, ONGC
-- Keywords: none
+- Time: 2026-12-18 09:58 IST
+- Source: Yahoo quotes
+- Link: https://finance.yahoo.com/quote/CRWV
+- Matched symbols: CRWV (moving today: CRWV)
+- Keywords: price move
 - Thesis match: none
-- Score: 7
-- Alert id: 4600aa7c0f0d
-- Second-order candidates: Winner: ONGC Videsh (ONGC) and Reliance (RELIANCE) gain upstream reserves and a long-dated oil production position through a Productive Participation Contract with PDVSA; Repsol is the third partner. / Losers: none clear; PDVSA contract terms, volumes and any US sanctions licence conditions are not in the headline, so no competitor can be named with a reason. Sanctions risk is a possible loser to the link itself. / Catalyst: surprise - contract signed 2026-12-17 (press releases 08:02-08:22 IST); first production and sanction-licence dates unknown. / Thesis fit: none (no draft: terms and sanctions position unverified, fails checklist; crude-ongc-vs-hpcl is closed)
+- Score: 6
+- Alert id: 93db990d98f4
+- Second-order candidates: 
 
-## 9. [7 HIGH] Reliance Industries Limited: Please find attached a media release by the Company, titled Reliance in partnership with ONGC Videsh and Repsol signs agreement with PDVSA for Carabobo 1 Centro Norte project .
+## 9. [6 HIGH] NBIS +9.5% vs previous close (close 102.3, bar 2026-12-17)
 
-- Time: 2026-12-17 08:20 IST
+- Time: 2026-12-18 09:58 IST
+- Source: Yahoo quotes
+- Link: https://finance.yahoo.com/quote/NBIS
+- Matched symbols: NBIS (moving today: NBIS)
+- Keywords: price move
+- Thesis match: none
+- Score: 6
+- Alert id: b2ff5a8b360e
+- Second-order candidates: 
+
+## 10. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO as on December 17, 2026 is Rs. 39.7429.
+
+- Time: 2026-12-18 07:00 IST
 - Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/kavinavora_17122026081958_17122026.pdf
-- Matched symbols: RELIANCE, ONGC
-- Keywords: none
+- Link: 
+- Matched symbols: RELIANCE
+- Keywords: results
 - Thesis match: none
-- Score: 7
-- Alert id: 401febfbcf9d
-- Second-order candidates: Same event as 4600aa7c0f0d; see that note.
+- Score: 6
+- Alert id: 538e8c4cc1cd
+- Second-order candidates: 
 
-## 10. [7 HIGH] Oil & Natural Gas Corporation Limited: a press release dated December 17, 2026, titled "ONGC Videsh, Reliance and Repsol signed Productive ParticipationContract for Hydrocarbons to jointly develop and operate theCarabobo 1 Centro Norte block in Venezuela".
+## 11. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO as on December 17, 2026 is Rs. 13.7721.
 
-- Time: 2026-12-17 08:18 IST
+- Time: 2026-12-18 07:00 IST
 - Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/ONGC_17122026081419_PR17122026.pdf
-- Matched symbols: RELIANCE, ONGC
-- Keywords: none
+- Link: 
+- Matched symbols: RELIANCE
+- Keywords: results
 - Thesis match: none
-- Score: 7
-- Alert id: 928fd0eed3a5
-- Second-order candidates: Same event as 4600aa7c0f0d; see that note. ONGC is the larger relative beneficiary on reserves per share, but no value is disclosed.
-
-## 11. [7 HIGH] Oil and Natural Gas Corporation Ltd: Announcement under Regulation 30 (LODR)-Press Release / Media Release
-
-- Time: 2026-12-17 08:02 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/8efc7346-ae05-4bff-8fee-84c40e449d63.pdf
-- Matched symbols: ONGC, RELIANCE
-- Keywords: none
-- Thesis match: none
-- Score: 7
-- Alert id: 076dee2d84d9
-- Second-order candidates: Same event as 4600aa7c0f0d; see that note.
+- Score: 6
+- Alert id: b086cfdc608f
+- Second-order candidates: 
 
 ## 12. [6 HIGH] Cipla Limited: voting results.
 
