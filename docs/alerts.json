@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-21T16:36+05:30",
+ "generated_at": "2026-12-21T17:12+05:30",
  "feeds": [
   {
    "id": "nse",
    "name": "NSE announcements",
    "ok": true,
-   "items": 730,
+   "items": 809,
    "error": null,
    "optional": false,
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "id": "nse_results",
@@ -17,7 +17,7 @@
    "items": 3,
    "error": null,
    "optional": false,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "id": "bse",
@@ -28,7 +28,7 @@
    "optional": false,
    "path": "cffi_api",
    "skipped": [],
-   "seconds": 1.9
+   "seconds": 1.3
   },
   {
    "id": "et_markets",
@@ -46,7 +46,7 @@
    "items": 50,
    "error": null,
    "optional": false,
-   "seconds": 0.2
+   "seconds": 0.4
   },
   {
    "id": "bs_markets",
@@ -77,7 +77,7 @@
    "skipped": [
     "curl_cffi RSS: ValueError: RSS stale (newest item 2024-04-23)"
    ],
-   "seconds": 2.2
+   "seconds": 0.9
   },
   {
    "id": "cnbc",
@@ -86,19 +86,405 @@
    "items": 30,
    "error": null,
    "optional": false,
-   "seconds": 0.4
+   "seconds": 0.2
   }
  ],
  "optional_unavailable": [],
- "quotes_checked": 53,
+ "quotes_checked": 54,
  "movers": 5,
  "quotes_error": null,
- "new_alerts": 67,
+ "new_alerts": 21,
  "high_score": 6,
- "seconds": 3.9,
+ "seconds": 4.6,
  "theses": [],
  "watchlist_size": 54,
  "alerts": [
+  {
+   "id": "a8caee0d5a1d",
+   "kind": "news",
+   "time": "2026-12-21T17:10+05:30",
+   "source": "BSE announcements",
+   "headline": "DCM Shriram Ltd: Announcement under Regulation 30 (LODR)-Credit Rating",
+   "summary": "Company Update. ESG Rating intimation is attached.",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e1233b77-6594-4ace-b335-eb5e6870bed0.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "rating"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-21T17:12+05:30"
+  },
+  {
+   "id": "d9167d5982d1",
+   "kind": "news",
+   "time": "2026-12-21T17:09+05:30",
+   "source": "BSE announcements",
+   "headline": "Rail Vikas Nigam Ltd: Board Meeting Intimation for Declaration Of Interim Dividend For FY 2026-27",
+   "summary": "Board Meeting. Rail Vikas Nigam Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 24/12/2026 ,inter alia, to consider and approve Interim Dividend, if any, ....",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/50104fa8-37d2-4b9d-a4d8-3b38cda67385.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "dividend"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-21T17:12+05:30"
+  },
+  {
+   "id": "8e39014f7c5d",
+   "kind": "news",
+   "time": "2026-12-21T17:07+05:30",
+   "source": "NSE announcements",
+   "headline": "HDFC Bank Limited: Board Meeting to be held on 16-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+   "summary": "HDFC BANK LIMITED has informed the Exchange about Board Meeting to be held on 16-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 . |SUBJECT: Board Meeting Inti",
+   "link": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_797_WebXMLFile_20261221_170750763.xml",
+   "symbols": [
+    "HDFCBANK"
+   ],
+   "symbol_keys": [
+    "HDFCBANK"
+   ],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 6,
+   "high": true,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-21T17:12+05:30"
+  },
+  {
+   "id": "f1e3873baf19",
+   "kind": "news",
+   "time": "2026-12-21T17:07+05:30",
+   "source": "NSE announcements",
+   "headline": "Mcnally Bharat Engineering Company Limited: Proceedings of Postal Ballot. Further, the company has submitted the Exchange a copy of Srutinizers report along with voting results.",
+   "summary": "Mcnally Bharat Engineering Company Limited has informed the Exchange regarding Proceedings of Postal Ballot. Further, the company has submitted the Exchange a copy of Srutinizers report along with voting results. |SUBJECT: Shareholders meet",
+   "link": "https://nsearchives.nseindia.in/corporate/MBECL_SEC_21122026170710_VotingResultsAndSCR211226.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-21T17:12+05:30"
+  },
+  {
+   "id": "ba09473ffe45",
+   "kind": "news",
+   "time": "2026-12-21T17:06+05:30",
+   "source": "NSE announcements",
+   "headline": "Marushika Technology Limited: The Exchange had sought clarification from Marushika Technology Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was required to clarify the following: The response of the Company is enclosed.",
+   "summary": "The Exchange had sought clarification from Marushika Technology Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the C",
+   "link": "https://nsearchives.nseindia.in/corporate/MARUSHIKA_19112026111331_NSE_query_reply_revised_final_Signed.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-21T17:12+05:30"
+  },
+  {
+   "id": "38fc756abc06",
+   "kind": "news",
+   "time": "2026-12-21T17:03+05:30",
+   "source": "NSE announcements",
+   "headline": "Share India Securities Limited: The Exchange had sought clarification from Share India Securities Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was required to clarify the following: The response of the Company is enclosed.",
+   "summary": "The Exchange had sought clarification from Share India Securities Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the",
+   "link": "https://nsearchives.nseindia.in/corporate/SISL_10122026163632_NSE_Financialresult10122026signed.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-21T17:12+05:30"
+  },
+  {
+   "id": "36a3cbdd320c",
+   "kind": "news",
+   "time": "2026-12-21T17:03+05:30",
+   "source": "BSE announcements",
+   "headline": "McNally Bharat Engineering Company Ltd: Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
+   "summary": "AGM/EGM. Scrutiniser''s Report and Voting Results of Postal Ballot",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5d64a127-413a-4e2b-a6c5-37c34ae6ad10.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-21T17:12+05:30"
+  },
+  {
+   "id": "2a2604075a2c",
+   "kind": "news",
+   "time": "2026-12-21T16:56+05:30",
+   "source": "NSE announcements",
+   "headline": "Digjam Limited: Receipt of Order of the Hon'ble National Company Law Tribunal, Chennai Bench, sanctioning the Scheme of Amalgamation",
+   "summary": "Receipt of Order of the Hon'ble National Company Law Tribunal, Chennai Bench, sanctioning the Scheme of Amalgamation |SUBJECT: Amalgamation/Merger",
+   "link": "https://nsearchives.nseindia.in/corporate/DIGJAMLMTD_21122026165542_Final_Submission.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "M&A"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-21T17:12+05:30"
+  },
+  {
+   "id": "ccaa11e3d09d",
+   "kind": "news",
+   "time": "2026-12-21T16:55+05:30",
+   "source": "BusinessLine",
+   "headline": "CBI books suspended SEBI official in alleged multi-crore bribery case",
+   "summary": "The FIR details alleged cash payments, an off-market share transfer and threats linked to an attempt to influence a regulatory investigation",
+   "link": "https://www.thehindubusinessline.com/markets/cbi-books-suspended-sebi-official-in-alleged-multi-crore-bribery-case/article71840822.ece",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "SEBI"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-21T17:12+05:30"
+  },
+  {
+   "id": "e62027052ada",
+   "kind": "news",
+   "time": "2026-12-21T16:53+05:30",
+   "source": "NSE announcements",
+   "headline": "Bank of Baroda: Proceedings and Voting Results of EGM held on 21.12.2026",
+   "summary": "Bank Of Baroda has informed the Exchange about Proceedings and Voting Results of EGM held on 21.12.2026 |SUBJECT: General Updates",
+   "link": "https://nsearchives.nseindia.in/corporate/BANKBARODA_21122026165307_SEEGMVOTING.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-21T17:12+05:30"
+  },
+  {
+   "id": "d115825a4e79",
+   "kind": "news",
+   "time": "2026-12-21T16:53+05:30",
+   "source": "BSE announcements",
+   "headline": "Macfos Ltd: Board Meeting Outcome for Outcome Of The Meeting Of The Board Of Directors Of Macfos Limited ('Company') Held On 21St December 2026.",
+   "summary": "Board Meeting. In pursuance of our letter dated 14th December, 2026 and in accordance with the provisions of Regulation 30 read with Schedule III and all other relevant Regulations of the SEBI LODR Regulations, ....",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/278b0d48-3013-4a56-a41f-b1fd24de0b1b.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "SEBI"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-21T17:12+05:30"
+  },
+  {
+   "id": "5a7c65cd7e81",
+   "kind": "news",
+   "time": "2026-12-21T16:52+05:30",
+   "source": "NSE announcements",
+   "headline": "Lotus Eye Hospital and Institute Limited: Lotus Eye Hospital and Institute Limited has submitted the Exchange a copy Scrutinizers Report & Voting Results of the Postal Ballot.",
+   "summary": "Lotus Eye Hospital and Institute Limited has submitted the Exchange a copy Scrutinizers Report & Voting Results of the Postal Ballot. |SUBJECT: Shareholders meeting",
+   "link": "https://nsearchives.nseindia.in/corporate/LOTUSEYE_21122026164708_Voting_Results_and_Scrutinizer_Report.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-21T17:12+05:30"
+  },
+  {
+   "id": "24133c8bccc2",
+   "kind": "news",
+   "time": "2026-12-21T16:51+05:30",
+   "source": "BSE announcements",
+   "headline": "HDFC Bank Ltd: Board Meeting Intimation for Intimation Under Regulations 29 And 50 Of The SEBI (Listing Obligation & Disclosure Requirements) Regulations, 2015 And SEBI (Prohibition Of Insider Trading) Regulation, 2015",
+   "summary": "Board Meeting. HDFC Bank Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 16/01/2027 ,inter alia, to consider and approve unaudited standalone and consolidated ....",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e0fab3ce-f364-4637-b120-8ce9ba682486.pdf",
+   "symbols": [
+    "HDFCBANK"
+   ],
+   "symbol_keys": [
+    "HDFCBANK"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-21T17:12+05:30"
+  },
+  {
+   "id": "0e8cfcf4f8c0",
+   "kind": "news",
+   "time": "2026-12-21T16:49+05:30",
+   "source": "BusinessLine",
+   "headline": "SEBI cautions investors against unregulated fractional real estate investment platforms",
+   "summary": "The regulator said such platforms fall outside its regulatory framework, leaving investors without access to its grievance redressal mechanisms",
+   "link": "https://www.thehindubusinessline.com/news/real-estate/sebi-cautions-investors-against-unregulated-fractional-real-estate-investment-platforms/article71840843.ece",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "SEBI"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-21T17:12+05:30"
+  },
+  {
+   "id": "b4deefe380b6",
+   "kind": "news",
+   "time": "2026-12-21T16:48+05:30",
+   "source": "NSE announcements",
+   "headline": "DSP NIFTY 1D Rate Liquid ETF: the Net Asset Value (per unit) of DSP BlackRock Mutual Fund - DSP BlackRock Liquid ETF - Daily Dividend as on December 20, 2026 is Rs. 1000.",
+   "summary": "LIQUIDETF : DSP Asset Managers Private Limited has informed the Exchange that the Net Asset Value (per unit) of DSP BlackRock Mutual Fund - DSP BlackRock Liquid ETF - Daily Dividend as on December 20, 2026 is Rs. 1000. |SUBJECT: Declaration",
+   "link": "",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "dividend"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-21T17:12+05:30"
+  },
+  {
+   "id": "b50e6375b0e7",
+   "kind": "news",
+   "time": "2026-12-21T16:47+05:30",
+   "source": "BSE announcements",
+   "headline": "Narayana Hrudayalaya Ltd: Rumour verification - Regulation 30(11)",
+   "summary": "Others. Clarification on news reports in mainstream media- Regulation 30(11) of the SEBI LODR Regulations, 2015",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d7046629-5e19-43c6-8409-628349abdd21.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "SEBI"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-21T17:12+05:30"
+  },
+  {
+   "id": "12ccdb236ec0",
+   "kind": "news",
+   "time": "2026-12-21T16:41+05:30",
+   "source": "BSE announcements",
+   "headline": "Torrent Power Ltd: Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+   "summary": "Company Update. Intimation of Schedule of Analyst / Investor Meeting under Regulation 30 of SEBI LODR",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e4fce42f-4d0b-4c2d-82ce-87d9b3139591.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "SEBI"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-21T17:12+05:30"
+  },
+  {
+   "id": "599d9362a4be",
+   "kind": "news",
+   "time": "2026-12-21T16:37+05:30",
+   "source": "NSE announcements",
+   "headline": "Narayana Hrudayalaya Ltd.: Clarification on news reports in mainstream media Regulation 30(11) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations )",
+   "summary": "Narayana Hrudayalaya Ltd. has informed the Exchange regarding Clarification on news reports in mainstream media Regulation 30(11) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2",
+   "link": "https://nsearchives.nseindia.in/corporate/Narayana_21122026163634_NHL_SE_Regualtion_30_market_rumour.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "listing"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-21T17:12+05:30"
+  },
+  {
+   "id": "ef83e258125e",
+   "kind": "news",
+   "time": "2026-12-21T16:37+05:30",
+   "source": "BusinessLine",
+   "headline": "Carlsberg IPO Day 3 Updates: IPO crosses 65x subscription",
+   "summary": "Carlsberg IPO Day 3 live updates: Stay tuned to businessline for more updates",
+   "link": "https://www.thehindubusinessline.com/markets/carlsberg-ipo-day-3-subscription-status-live-news-updates/article71837805.ece",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "IPO"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-21T17:12+05:30"
+  },
   {
    "id": "81179b551112",
    "kind": "news",
@@ -230,6 +616,28 @@
    "first_seen": "2026-12-21T16:36+05:30"
   },
   {
+   "id": "fd77aa3fb66a",
+   "kind": "news",
+   "time": "2026-12-21T16:35+05:30",
+   "source": "BSE announcements",
+   "headline": "HCL Technologies Ltd: Release - 'One Of World'S Largest Commercial Vehicle Manufacturers Based In Sweden Selects Hcltech For Application Managed Services And AI-Led SRE Transformation'",
+   "summary": "Company Update. Enclosed please find a release on the captioned subject being issued by the Company today.",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/06c9c310-b4d8-43b6-9c01-8c110c106f73.pdf",
+   "symbols": [
+    "HCLTECH"
+   ],
+   "symbol_keys": [
+    "HCLTECH"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-21T17:12+05:30"
+  },
+  {
    "id": "494aade4b553",
    "kind": "news",
    "time": "2026-12-21T16:34+05:30",
@@ -270,6 +678,26 @@
    "theses": [],
    "second_order_candidates": [],
    "first_seen": "2026-12-21T16:36+05:30"
+  },
+  {
+   "id": "6144fd54fb50",
+   "kind": "news",
+   "time": "2026-12-21T16:33+05:30",
+   "source": "Business Standard",
+   "headline": "Sebi warns investors against unregulated fractional real estate platforms",
+   "summary": "The markets regulator advised investors to exercise caution and consider investing through registered REITs and SM-REITs, highlighting safeguards under its regulatory framework",
+   "link": "https://www.business-standard.com/markets/news/sebi-warns-investors-against-unregulated-fractional-real-estate-platforms-126122100727_1.html",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "SEBI"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-21T17:12+05:30"
   },
   {
    "id": "b57958ddd44c",
@@ -2830,467 +3258,6 @@
    ],
    "moving": [],
    "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-21T11:46+05:30"
-  },
-  {
-   "id": "e7a3e94e3213",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "IndiGo shares fall 1.4% as proposed airport slot allocation norms raise competition concerns",
-   "summary": "IndiGo shares fell 1.4 percent amid concerns over a government proposal to reserve up to 5 percent of slots at capacity-constrained airports for new airlines. Jefferies flagged potential competitive pressures, while Nomura retained its bull",
-   "link": "https://www.moneycontrol.com/news/business/markets/indigo-shares-fall-1-4-as-proposed-airport-slot-allocation-norms-raise-competition-concerns-14108205.html",
-   "symbols": [
-    "INDIGO"
-   ],
-   "symbol_keys": [
-    "INDIGO"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-21T11:46+05:30"
-  },
-  {
-   "id": "5e8503593305",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "Anjali Labtech IPO booked nearly 5x so far on Day 2; retail portion subscribed over 4 times",
-   "summary": "The initial public offering (IPO) of Surat-based Anjali Labtech remained in strong demand on he second day of bidding, with the issue receiving 4.83 times subscription by 10:20 am on December 21, as per NSE data.",
-   "link": "https://www.moneycontrol.com/news/business/ipo/anjali-labtech-ipo-subscription-status-day-2-december-21-should-you-apply-or-avoid-14108194.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-21T11:46+05:30"
-  },
-  {
-   "id": "03132ec27bfc",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "Sillverton Industries IPO allotment likely today on BSE, NSE and registrar",
-   "summary": "The allotment status of Sillverton Industries' initial public offering (IPO) is expected to be finalised on Monday, December 21. The Rs 425-crore public issue, which closed on December 18, was subscribed 7.47 times.",
-   "link": "https://www.moneycontrol.com/news/business/ipo/sillverton-industries-ipo-allotment-status-today-december-21-on-bse-nse-and-registrar-14108168.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-21T11:46+05:30"
-  },
-  {
-   "id": "c963be76a64c",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "Svatantra Microfin IPO allotment today; check status on BSE, NSE and registrar",
-   "summary": "The allotment status of Ananya Birla-led Svatantra Microfin's initial public offering (IPO) is expected to be finalised on Monday, December 21. The Rs 2,115-crore public issue, which closed on Friday, December 18, was subscribed 2.31 times.",
-   "link": "https://www.moneycontrol.com/news/business/ipo/svatantra-microfin-ipo-allotment-status-today-on-december-21-on-bse-nse-and-registrar-14108154.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-21T11:46+05:30"
-  },
-  {
-   "id": "01e8ba9fd042",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "Adani Enterprises shares fall 4.5% after about Rs 11,000-crore block deals; 3.5% equity changes hands",
-   "summary": "Adani Enterprises shares plunged 4.5 percent to emerge as the top Nifty loser after 3.5 percent of the company's equity changed hands through block deals worth around Rs 11,000 crore at a 5.7 percent discount.",
-   "link": "https://www.moneycontrol.com/news/business/markets/adani-enterprises-shares-fall-4-5-after-about-rs-11-000-crore-block-deals-3-5-equity-changes-hands-14108135.html",
-   "symbols": [
-    "ADANIENT"
-   ],
-   "symbol_keys": [
-    "ADANIENT"
-   ],
-   "keywords": [
-    "block deal"
-   ],
-   "moving": [
-    "ADANIENT"
-   ],
-   "score": 8,
-   "high": true,
-   "theses": [],
-   "second_order_candidates": [
-    "Winner: block-deal buyers (institutions absorbing 3.5% at a discount) and, if the stake was sold by a promoter-group entity, the group's deleveraging; the Yahoo price/volume alert c18c6f6ec525 (-4.8%, 40x volume) is the same event and now has a cause.",
-    "Losers: ADANIENT holders short term, since a 3.5% overhang sold at a discount resets the near-term price; group peers (ADANIPORTS, ADANIPOWER) are sympathy movers only if the seller turns out to be a group entity; the headline does not name the seller, so no further loser is confirmed.",
-    "Catalyst: surprise - a large block placement is a one-off supply event; the seller's identity (not in the headline) decides whether it is a sell-down or a rotation.",
-    "Thesis fit: none"
-   ],
-   "first_seen": "2026-12-21T11:46+05:30"
-  },
-  {
-   "id": "d44a3bc7fe3c",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "Welspun Living: Is there more upside beyond tariff relief?",
-   "summary": "Capacity expansion and backward integration could power next growth phase",
-   "link": "https://www.moneycontrol.com/news/business/moneycontrol-research/welspun-living-is-there-more-upside-beyond-tariff-relief-14108126.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "tariff"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-21T11:46+05:30"
-  },
-  {
-   "id": "7ebc360e7969",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "Patanjali Foods shares fall over 2% as company puts Rs 965-crore buyback on hold, to revisit terms",
-   "summary": "Patanjali Foods shares extended losses after the company put its Rs 965-crore buyback on hold, citing a sharp decline in its share price and regulatory requirements. The revised buyback terms will require fresh board approval.",
-   "link": "https://www.moneycontrol.com/news/business/markets/patanjali-foods-shares-fall-over-2-as-company-puts-rs-965-crore-buyback-on-hold-to-revisit-terms-14108128.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "buyback"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-21T11:46+05:30"
-  },
-  {
-   "id": "d86d0c665608",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "HAL stock outlook: Brokerages raise target prices as Tejas Mk1A induction nears, eye strong order pipeline",
-   "summary": "Brokerages see up to 22 percent upside in HAL shares as the impending Tejas Mk1A deliveries are expected to ease execution concerns, improve earnings visibility and trigger a stock re-rating.",
-   "link": "https://www.moneycontrol.com/news/business/markets/hal-stock-outlook-brokerages-raise-target-prices-as-tejas-mk1a-induction-nears-eye-strong-order-pipeline-14108063.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "guidance",
-    "rating"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-21T11:46+05:30"
-  },
-  {
-   "id": "8c2a7f9057b1",
-   "kind": "price",
-   "time": "2026-12-21T11:46+05:30",
-   "source": "Yahoo quotes",
-   "headline": "DRREDDY -4.2% vs previous close, volume 3.4x 20-day average (close 1327.0, bar 2026-12-21)",
-   "summary": "Headlines this run: Stocks to watch today: HAL, Alembic Pharma, Dr Reddy's, Lenskart, Lupin | Stocks to watch, Dec 21: Bank of Maharashtra, Kotak Bank, IndusInd Bank, Aurobindo Phama, Dr Reddy’s Lab, Tech Mahindra, Bondada, Zen Tech, Zetwerk, Refex Ind, Diamond Power, Lupin",
-   "link": "https://finance.yahoo.com/quote/DRREDDY.NS",
-   "symbols": [
-    "DRREDDY"
-   ],
-   "symbol_keys": [
-    "DRREDDY"
-   ],
-   "keywords": [
-    "price move"
-   ],
-   "moving": [
-    "DRREDDY"
-   ],
-   "score": 6,
-   "high": true,
-   "theses": [],
-   "second_order_candidates": [],
-   "change_pct": -4.24,
-   "volume_x": 3.35,
-   "first_seen": "2026-12-21T11:46+05:30"
-  },
-  {
-   "id": "08411d7ccb49",
-   "kind": "price",
-   "time": "2026-12-21T11:46+05:30",
-   "source": "Yahoo quotes",
-   "headline": "WAAREEENER -5.6% vs previous close, volume 5.0x 20-day average (close 2000.0, bar 2026-12-21)",
-   "summary": "No matching headline in this run's feeds.",
-   "link": "https://finance.yahoo.com/quote/WAAREEENER.NS",
-   "symbols": [
-    "WAAREEENER"
-   ],
-   "symbol_keys": [
-    "WAAREEENER"
-   ],
-   "keywords": [
-    "price move"
-   ],
-   "moving": [
-    "WAAREEENER"
-   ],
-   "score": 6,
-   "high": true,
-   "theses": [],
-   "second_order_candidates": [
-    "Winner: none clear; no cause found for today's fall.",
-    "Losers: none clear; other listed solar makers (Premier Energies) often move with it on US duty news, but nothing dated today confirms that.",
-    "Catalyst: unknown - no news found (one search; results were older Waaree falls from US duty and CBP rulings and results, nothing dated today).",
-    "Thesis fit: none"
-   ],
-   "change_pct": -5.62,
-   "volume_x": 5.04,
-   "first_seen": "2026-12-21T11:46+05:30"
-  },
-  {
-   "id": "3da865d7775a",
-   "kind": "news",
-   "time": "2026-12-21T11:45+05:30",
-   "source": "BSE announcements",
-   "headline": "Desco Infratech Ltd: Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)",
-   "summary": "Others. The Company has received Work Order from Suroj Buildcon Pvt Ltd amounting to Rs. 44.21 Million",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e0910416-31e2-4081-9174-ee6a1e55e038.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "order win"
-   ],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-21T11:46+05:30"
-  },
-  {
-   "id": "4189320df8b8",
-   "kind": "news",
-   "time": "2026-12-21T11:42+05:30",
-   "source": "BSE announcements",
-   "headline": "Kalind Ltd: Shareholder Meeting / Postal Ballot-Outcome of Postal Ballot",
-   "summary": "AGM/EGM. Proceedings of Postal Ballot dated 20.12.2026 results of which are declared on 21.12.2026.",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e4947e80-dd1f-4702-95e3-607452b64a2c.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-21T11:46+05:30"
-  },
-  {
-   "id": "3522a4d8befa",
-   "kind": "news",
-   "time": "2026-12-21T11:40+05:30",
-   "source": "Business Standard",
-   "headline": "Belrise zooms 14% as Aercal's acquisition could boost aerospace ambition",
-   "summary": "Belrise Industries' share price soared 13.9 per cent to a new peak of ₹275.90 following the acquisition of AE Group (Aercal).",
-   "link": "https://www.business-standard.com/markets/news/belrise-share-price-zooms-14-as-aercal-s-acquisition-could-boost-aerospace-ambition-126122100241_1.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "M&A"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-21T13:46+05:30"
-  },
-  {
-   "id": "3b64877f26f1",
-   "kind": "news",
-   "time": "2026-12-21T11:39+05:30",
-   "source": "NSE announcements",
-   "headline": "Aaron Industries Limited: a press release dated December 21, 2026, titled \"Aaron Industries Limited Enters the Interior Business; Secures Its First Order for Stainless Steel Interior Work at GIFT City, Gandhinagar\".",
-   "summary": "Aaron Industries Limited has informed the Exchange regarding a press release dated December 21, 2026, titled \"Aaron Industries Limited Enters the Interior Business; Secures Its First Order for Stainless Steel Interior Work at GIFT City, Gan",
-   "link": "https://nsearchives.nseindia.in/corporate/AARON_21122026113916_PR_SSInteriorBusiness.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "enters/launches business"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-21T11:46+05:30"
-  },
-  {
-   "id": "59765b3340de",
-   "kind": "news",
-   "time": "2026-12-21T11:38+05:30",
-   "source": "NSE announcements",
-   "headline": "HFCL Limited: 'Disclosures under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 received from MNV Alliances Private Limited, a promoter group entity, in respect of its acquisition of 25,00,000 equity shares of the Company'.",
-   "summary": "HFCL Limited has informed the Exchange regarding 'Disclosures under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 received from MNV Alliances Private Limited, a promoter group entity, in respec",
-   "link": "https://nsearchives.nseindia.in/corporate/AHMED_21122026113749_HFCL_STX_29_2_MNVAPL_Discl_21122026.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "M&A"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-21T11:46+05:30"
-  },
-  {
-   "id": "33b8237db9bb",
-   "kind": "news",
-   "time": "2026-12-21T11:36+05:30",
-   "source": "BSE announcements",
-   "headline": "Alexander Stamps And Coin Ltd: Closure of Trading Window",
-   "summary": "Insider Trading / SAST. Pursuant to provisions of the SEBI (Prohibition of Insider Trading) Regulations, 2015, as amended, read with BSE Circular No. LIST/COMP/01/2019-20 dated April 2, 2019, and SEBI Circulars ....",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/638b9f0f-27c5-4ed0-8bb7-7411df50c241.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "SEBI"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-21T11:46+05:30"
-  },
-  {
-   "id": "3a01dc9b30a5",
-   "kind": "news",
-   "time": "2026-12-21T11:30+05:30",
-   "source": "BusinessLine",
-   "headline": "HDFC Bank shares slip after flat opening",
-   "summary": "HDFC Bank shares have declined 0.39% over the past week",
-   "link": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-shares-slip-after-flat-opening/article71840199.ece",
-   "symbols": [
-    "HDFCBANK"
-   ],
-   "symbol_keys": [
-    "HDFCBANK"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-21T11:46+05:30"
-  },
-  {
-   "id": "182ba5036d0f",
-   "kind": "news",
-   "time": "2026-12-21T11:24+05:30",
-   "source": "BusinessLine",
-   "headline": "Sensex today | Stock Market Live: Sensex falls 300 pts, Nifty at 25,600 as Banks, Metal stocks drag; Adani Enterprises falls 6%",
-   "summary": "Sensex, Nifty, Share Prices Live: Equity ‌benchmarks fell in ​early trade on ⁠Monday, dragged by state-owned lenders and ‌metal stocks, while a rise ‌in crude ‌oil ⁠prices also ⁠weighed on sentiment.",
-   "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-21st-december-2026/article71839937.ece",
-   "symbols": [
-    "ADANIENT"
-   ],
-   "symbol_keys": [
-    "ADANIENT"
-   ],
-   "keywords": [],
-   "moving": [
-    "ADANIENT"
-   ],
-   "score": 5,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-21T11:46+05:30"
-  },
-  {
-   "id": "614d159b2932",
-   "kind": "news",
-   "time": "2026-12-21T11:22+05:30",
-   "source": "BSE announcements",
-   "headline": "Afcom Holdings Ltd: Updates on Disclosures under Reg. 10(5) in respect of acquisition under Reg. 10(1)(a) of SEBI (SAST) Regulations, 2011",
-   "summary": "Insider Trading / SAST. Manjula Annamalai has informed the Exchange that the acquisition transaction was executed prior to the proposed date of acquisition specified in the earlier disclosure submitted under Regulation ....",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/AC92453C_CDDD_406A_A7D6_EDDE03DDB8B3_112832.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "M&A"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-21T11:46+05:30"
-  },
-  {
-   "id": "7136870b80d9",
-   "kind": "news",
-   "time": "2026-12-21T11:17+05:30",
-   "source": "NSE announcements",
-   "headline": "Belding India Limited: The Exchange had sought clarification from Belding India Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was required to clarify the following: The response of the Company is enclosed.",
-   "summary": "The Exchange had sought clarification from Belding India Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company ",
-   "link": "https://nsearchives.nseindia.in/corporate/BELDING_09122026154819_Reply_Final.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-21T11:46+05:30"
-  },
-  {
-   "id": "935422ee5bf8",
-   "kind": "news",
-   "time": "2026-12-21T11:15+05:30",
-   "source": "NSE announcements",
-   "headline": "Keystone Realtors Limited: The Exchange had sought clarification from Keystone Realtors Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was required to clarify the following: The response of the Company is enclosed.",
-   "summary": "The Exchange had sought clarification from Keystone Realtors Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Comp",
-   "link": "https://nsearchives.nseindia.in/corporate/RUSTOMJEE_09122026182512_Resubmission.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
    "high": false,
    "theses": [],
    "second_order_candidates": [],
