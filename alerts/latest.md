@@ -1,11 +1,23 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-12-21 09:46 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via Google News RSS), CNBC top news.
-Quotes: 54 symbols checked, 2 moving.
+Generated 2026-12-21 11:46 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
+Quotes: 53 symbols checked, 4 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
 
-## 1. [6 HIGH] ADANIENT -4.5% vs previous close, volume 36.0x 20-day average (close 2279.1, bar 2026-12-21)
+## 1. [8 HIGH] Adani Enterprises shares fall 4.5% after about Rs 11,000-crore block deals; 3.5% equity changes hands
+
+- Time: 2026-12-21 11:46 IST
+- Source: Moneycontrol
+- Link: https://www.moneycontrol.com/news/business/markets/adani-enterprises-shares-fall-4-5-after-about-rs-11-000-crore-block-deals-3-5-equity-changes-hands-14108135.html
+- Matched symbols: ADANIENT (moving today: ADANIENT)
+- Keywords: block deal
+- Thesis match: none
+- Score: 8
+- Alert id: 01e8ba9fd042
+- Second-order candidates: 
+
+## 2. [6 HIGH] ADANIENT -4.8% vs previous close, volume 40.4x 20-day average (close 2272.4, bar 2026-12-21)
 
 - Time: 2026-12-21 09:46 IST
 - Source: Yahoo quotes
@@ -15,42 +27,30 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: c18c6f6ec525
+- Second-order candidates: Winner: none clear; no cause found (BusinessLine live blog only lists Adani Enterprises among the day's fallers, with banks and metals dragging Nifty below 25,600). / Losers: none clear; Adani group peers (ADANIPORTS, ADANIPOWER) are the usual sympathy movers but no mechanism is confirmed. / Catalyst: unknown - no news found / Thesis fit: none
+
+## 3. [5] Sensex today | Stock Market Live: Sensex falls 300 pts, Nifty at 25,600 as Banks, Metal stocks drag; Adani Enterprises falls 6%
+
+- Time: 2026-12-21 11:24 IST
+- Source: BusinessLine
+- Link: https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-21st-december-2026/article71839937.ece
+- Matched symbols: ADANIENT (moving today: ADANIENT)
+- Keywords: none
+- Thesis match: none
+- Score: 5
+- Alert id: 182ba5036d0f
 - Second-order candidates: 
 
-## 2. [6 HIGH] JSW Steel Ltd: Intimation Under Regulation 30 Of SEBI LODR
+## 4. [5] Adani Enterprises sinks 9% on heavy volume; stock hits 8-month low
 
-- Time: 2026-12-20 10:12 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/85f55c38-35eb-4d0d-b6e6-a825a98e1b4d.pdf
-- Matched symbols: JSWSTEEL
-- Keywords: SEBI
+- Time: 2026-12-21 10:01 IST
+- Source: Business Standard
+- Link: https://www.business-standard.com/markets/news/adani-enterprises-sinks-9-on-heavy-volume-stock-hits-8-month-low-126122100142_1.html
+- Matched symbols: ADANIENT (moving today: ADANIENT)
+- Keywords: none
 - Thesis match: none
-- Score: 6
-- Alert id: 448e14552d5e
-- Second-order candidates: 
-
-## 3. [6 HIGH] JSW Steel Ltd: Shareholder Meeting / Postal Ballot-Outcome of Postal Ballot
-
-- Time: 2026-12-20 09:57 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/18e0be7b-304b-4e7e-93ba-86e7379cf528.pdf
-- Matched symbols: JSWSTEEL
-- Keywords: results
-- Thesis match: none
-- Score: 6
-- Alert id: eaaf8019f126
-- Second-order candidates: 
-
-## 4. [6 HIGH] JSW Steel Ltd: Shareholder Meeting / Postal Ballot-Scrutinizer"s Report
-
-- Time: 2026-12-20 09:55 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/0d5f3405-f4c3-4d0e-b8e4-365457c43317.pdf
-- Matched symbols: JSWSTEEL
-- Keywords: results
-- Thesis match: none
-- Score: 6
-- Alert id: ca0008752dbe
+- Score: 5
+- Alert id: b8c12bfb0661
 - Second-order candidates: 
 
 ## 5. [5] Sensex today | Stock Market Live: Sensex down 400 pts, Nifty below 25,600 as Banks, Metal stocks drag; Adani Enterprises falls 6%
@@ -77,110 +77,110 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 7c9cad400fda
 - Second-order candidates: 
 
-## 7. [4] CRWV +7.6% vs previous close (close 55.51, bar 2026-12-18)
+## 7. [4] DRREDDY -4.3% vs previous close (close 1325.9, bar 2026-12-21)
 
-- Time: 2026-12-21 09:46 IST
+- Time: 2026-12-21 11:46 IST
 - Source: Yahoo quotes
-- Link: https://finance.yahoo.com/quote/CRWV
-- Matched symbols: CRWV (moving today: CRWV)
+- Link: https://finance.yahoo.com/quote/DRREDDY.NS
+- Matched symbols: DRREDDY (moving today: DRREDDY)
 - Keywords: price move
 - Thesis match: none
 - Score: 4
-- Alert id: 3fe05f082a92
+- Alert id: 8c2a7f9057b1
 - Second-order candidates: 
 
-## 8. [4] Skipper Ltd: Announcement under Regulation 30 (LODR)-Award of Order Receipt of Order
+## 8. [4] WAAREEENER -4.3% vs previous close (close 2026.9, bar 2026-12-21)
 
-- Time: 2026-12-21 09:27 IST
+- Time: 2026-12-21 11:46 IST
+- Source: Yahoo quotes
+- Link: https://finance.yahoo.com/quote/WAAREEENER.NS
+- Matched symbols: WAAREEENER (moving today: WAAREEENER)
+- Keywords: price move
+- Thesis match: none
+- Score: 4
+- Alert id: 08411d7ccb49
+- Second-order candidates: 
+
+## 9. [4] Desco Infratech Ltd: Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)
+
+- Time: 2026-12-21 11:45 IST
 - Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/a5fca0b8-8e64-4a92-9cf6-0c9485c5b119.pdf
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/e0910416-31e2-4081-9174-ee6a1e55e038.pdf
 - Matched symbols: none
 - Keywords: order win
 - Thesis match: none
 - Score: 4
-- Alert id: 341a2f09a8bf
+- Alert id: 3da865d7775a
 - Second-order candidates: 
 
-## 9. [4] Pernod Ricard's Indian subsidiary confidentially files for IPO with Sebi
+## 10. [4] Eicher Motors Limited: a press release dated December 21, 2026, titled "ROYAL ENFIELD AND HPCL PARTNER ON AN INDUSTRY-FIRST LUBRICANT CIRCULARITY INITIATIVE".
 
-- Time: 2026-12-21 07:31 IST
-- Source: Business Standard
-- Link: https://www.business-standard.com/companies/news/pernod-ricard-s-indian-subsidiary-confidentially-files-for-ipo-with-sebi-126122100043_1.html
-- Matched symbols: none
-- Keywords: IPO, SEBI
-- Thesis match: none
-- Score: 4
-- Alert id: 42af8924bd7b
-- Second-order candidates: 
-
-## 10. [4] SEBI board may scrap additional FPI disclosures, halve SME IPO entry size
-
-- Time: 2026-12-20 20:50 IST
-- Source: BusinessLine
-- Link: https://www.thehindubusinessline.com/markets/sebi-board-may-scrap-additional-fpi-disclosures-halve-sme-ipo-entry-size/article71838348.ece
-- Matched symbols: none
-- Keywords: IPO, SEBI
-- Thesis match: none
-- Score: 4
-- Alert id: 4d7be3081ef0
-- Second-order candidates: 
-
-## 11. [4] Ceigall India Ltd: Action(S) Initiated Or Orders Passed
-
-- Time: 2026-12-20 18:30 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/dc7317f9-7d77-432d-95bf-7c90bbf6dcda.pdf
-- Matched symbols: none
-- Keywords: listing, SEBI
-- Thesis match: none
-- Score: 4
-- Alert id: a2043325d075
-- Second-order candidates: 
-
-## 12. [4] MSEDCL targets March 2027 launch of ₹10,000 crore IPO to cut debt
-
-- Time: 2026-12-20 12:00 IST
-- Source: Business Standard
-- Link: https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html
-- Matched symbols: none
-- Keywords: IPO, enters/launches business
-- Thesis match: none
-- Score: 4
-- Alert id: 7ffd96f4102c
-- Second-order candidates: 
-
-## 13. [3] Steel Exchange India Ltd: Intimation Under Regulation 30 Of SEBI (LODR) Regulations, 2015 - Foundation Stone Laying Ceremony For Expansion Of Integrated Steel Plant By Shri Nara Chandrababu Naidu, Hon''ble Chief Minister Of Andhra Pradesh
-
-- Time: 2026-12-21 09:01 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/86e8ec0f-a616-49db-8d4b-98548dc71419.pdf
-- Matched symbols: none
-- Keywords: SEBI
-- Thesis match: none
-- Score: 3
-- Alert id: 2f54c19a450d
-- Second-order candidates: 
-
-## 14. [3] Here's why Angel One is bullish on Hindalco, Medanta, KFin Technologies
-
-- Time: 2026-12-21 07:59 IST
-- Source: Business Standard
-- Link: https://www.business-standard.com/markets/news/nifty-trend-remains-indecisive-angel-one-bullish-on-these-3-stocks-126122100059_1.html
-- Matched symbols: HINDALCO
+- Time: 2026-12-21 10:55 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/corporate/rahulrathore_royalenfield_com_21122026105235_Press_Release_Royal_Enfield_x_HPCL_MoU_21122026_S.pdf
+- Matched symbols: EICHERMOT
 - Keywords: none
 - Thesis match: none
-- Score: 3
-- Alert id: 8b6446d9afe7
+- Score: 4
+- Alert id: bd8a5ca4cc16
 - Second-order candidates: 
 
-## 15. [3] Stocks to watch, Dec 21: Bank of Maharashtra, Kotak Bank, IndusInd Bank, Aurobindo Phama, Dr Reddy’s Lab, Tech Mahindra, Bondada, Zen Tech, Zetwerk, Refex Ind, Diamond Power, Lupin
+## 11. [4] Eicher Motors Ltd: Announcement under Regulation 30 (LODR)-Press Release / Media Release
 
-- Time: 2026-12-21 07:37 IST
-- Source: BusinessLine
-- Link: https://www.thehindubusinessline.com/markets/stocks-to-watch-dec-21-bank-of-maharashtra-kotak-bank-indusind-bank-aurobindo-phama-dr-reddys-lab-tech-mahindra-bondada-zen-tech-zetwerk-refex-ind-diamond-power-lupin/article71839951.ece
-- Matched symbols: TECHM, KOTAKBANK, DRREDDY
-- Keywords: round-up
+- Time: 2026-12-21 10:55 IST
+- Source: BSE announcements
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/4dd6982f-9e63-49d6-9bef-787ce53ae408.pdf
+- Matched symbols: EICHERMOT
+- Keywords: none
 - Thesis match: none
-- Score: 3
-- Alert id: 2f9272e29942
+- Score: 4
+- Alert id: 95e035ba2f96
+- Second-order candidates: 
+
+## 12. [4] Bajaj Finserv Mutual Fund - Bajaj Finserv Nifty 50 ETF: the Net Asset Value (per unit) of Bajaj Finserv Mutual Fund - Bajaj Finserv Nifty 50 ETF as on December 18, 2026 is Rs. 265.2633.
+
+- Time: 2026-12-21 10:01 IST
+- Source: NSE announcements
+- Link: 
+- Matched symbols: BAJAJFINSV
+- Keywords: none
+- Thesis match: none
+- Score: 4
+- Alert id: 0fa1be19708f
+- Second-order candidates: 
+
+## 13. [4] Bajaj Finserv Nifty 1D Rate Liquid ETF-Growth: the Net Asset Value (per unit) of Bajaj Finserv Mutual Fund - Bajaj Finserv Nifty 1D Rate Liquid ETF as on December 18, 2026 is Rs. 1113.3126.
+
+- Time: 2026-12-21 10:01 IST
+- Source: NSE announcements
+- Link: 
+- Matched symbols: BAJAJFINSV
+- Keywords: none
+- Thesis match: none
+- Score: 4
+- Alert id: 3507d2c18dfb
+- Second-order candidates: 
+
+## 14. [4] BAJAJ FINSERV MUTUAL FUND - Bajaj Finserv BSE Top 10 Banks ETF: the Net Asset Value (per unit) of BAJAJ FINSERV MUTUAL FUND - Bajaj Finserv BSE Top 10 Banks ETF as on December 18, 2026 is Rs. 23.8137.
+
+- Time: 2026-12-21 10:01 IST
+- Source: NSE announcements
+- Link: 
+- Matched symbols: BAJAJFINSV
+- Keywords: none
+- Thesis match: none
+- Score: 4
+- Alert id: 563b756b3323
+- Second-order candidates: 
+
+## 15. [4] Bajaj Finserv Mutual Fund - Bajaj Finserv Nifty Bank ETF: the Net Asset Value (per unit) of Bajaj Finserv Mutual Fund - Bajaj Finserv Nifty Bank ETF as on December 18, 2026 is Rs. 65.0505.
+
+- Time: 2026-12-21 10:01 IST
+- Source: NSE announcements
+- Link: 
+- Matched symbols: BAJAJFINSV
+- Keywords: none
+- Thesis match: none
+- Score: 4
+- Alert id: 4d4f7ed36496
 - Second-order candidates: 
