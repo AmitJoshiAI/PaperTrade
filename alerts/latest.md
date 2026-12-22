@@ -1,7 +1,7 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-12-21 17:12 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
-Quotes: 54 symbols checked, 5 moving.
+Generated 2026-12-22 09:46 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
+Quotes: 54 symbols checked, 1 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
 
@@ -65,7 +65,19 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 01e8ba9fd042
 - Second-order candidates: Winner: block-deal buyers (institutions absorbing 3.5% at a discount) and, if the stake was sold by a promoter-group entity, the group's deleveraging; the Yahoo price/volume alert c18c6f6ec525 (-4.8%, 40x volume) is the same event and now has a cause. / Losers: ADANIENT holders short term, since a 3.5% overhang sold at a discount resets the near-term price; group peers (ADANIPORTS, ADANIPOWER) are sympathy movers only if the seller turns out to be a group entity; the headline does not name the seller, so no further loser is confirmed. / Catalyst: surprise - a large block placement is a one-off supply event; the seller's identity (not in the headline) decides whether it is a sell-down or a rotation. / Thesis fit: none
 
-## 6. [6 HIGH] HDFC Bank Limited: Board Meeting to be held on 16-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .
+## 6. [6 HIGH] GQG Partners sells 2.27% stake in Adani Enterprises for ₹6,702 crore
+
+- Time: 2026-12-21 22:06 IST
+- Source: BusinessLine
+- Link: https://www.thehindubusinessline.com/markets/stock-markets/gqg-partners-sells-227-stake-in-adani-enterprises-for-6702-crore/article71842557.ece
+- Matched symbols: ADANIENT
+- Keywords: stake sale
+- Thesis match: none
+- Score: 6
+- Alert id: a9ef84dfb9ff
+- Second-order candidates: 
+
+## 7. [6 HIGH] HDFC Bank Limited: Board Meeting to be held on 16-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .
 
 - Time: 2026-12-21 17:07 IST
 - Source: NSE announcements
@@ -77,7 +89,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 8e39014f7c5d
 - Second-order candidates: 
 
-## 7. [6 HIGH] Hindalco Industries Ltd: Shareholder Meeting / Postal Ballot-Outcome of Postal Ballot
+## 8. [6 HIGH] Hindalco Industries Ltd: Shareholder Meeting / Postal Ballot-Outcome of Postal Ballot
 
 - Time: 2026-12-21 16:28 IST
 - Source: BSE announcements
@@ -89,7 +101,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 347b17b37130
 - Second-order candidates: 
 
-## 8. [6 HIGH] Hindalco Industries Limited: voting results.
+## 9. [6 HIGH] Hindalco Industries Limited: voting results.
 
 - Time: 2026-12-21 16:25 IST
 - Source: NSE announcements
@@ -101,7 +113,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 15b66c685729
 - Second-order candidates: 
 
-## 9. [6 HIGH] Sensex rejig: Trent gains 3%, Shriram Finance slips post changes
+## 10. [6 HIGH] Sensex rejig: Trent gains 3%, Shriram Finance slips post changes
 
 - Time: 2026-12-21 15:13 IST
 - Source: Business Standard
@@ -113,7 +125,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 580178d61a6a
 - Second-order candidates: 
 
-## 10. [6 HIGH] Titan Company Ltd: Announcement Under Regulation 30 Of SEBI LODR 2015
+## 11. [6 HIGH] Titan Company Ltd: Announcement Under Regulation 30 Of SEBI LODR 2015
 
 - Time: 2026-12-21 15:06 IST
 - Source: BSE announcements
@@ -125,7 +137,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: e75f901d6588
 - Second-order candidates: 
 
-## 11. [6 HIGH] Adani Enterprises Ltd: Rumour verification - Regulation 30(11)
+## 12. [6 HIGH] Adani Enterprises Ltd: Rumour verification - Regulation 30(11)
 
 - Time: 2026-12-21 15:05 IST
 - Source: BSE announcements
@@ -137,7 +149,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 68ae19c113e0
 - Second-order candidates: 
 
-## 12. [6 HIGH] Larsen & Toubro Limited: Scheme of Amalgamation - Notice to Equity Shareholders and Creditors of Larsen & Toubro Limited
+## 13. [6 HIGH] Larsen & Toubro Limited: Scheme of Amalgamation - Notice to Equity Shareholders and Creditors of Larsen & Toubro Limited
 
 - Time: 2026-12-21 14:39 IST
 - Source: NSE announcements
@@ -149,7 +161,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 9b783135bce0
 - Second-order candidates: 
 
-## 13. [6 HIGH] DRREDDY -4.2% vs previous close, volume 3.4x 20-day average (close 1327.0, bar 2026-12-21)
+## 14. [6 HIGH] DRREDDY -4.2% vs previous close, volume 3.4x 20-day average (close 1327.0, bar 2026-12-21)
 
 - Time: 2026-12-21 11:46 IST
 - Source: Yahoo quotes
@@ -161,7 +173,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 8c2a7f9057b1
 - Second-order candidates: 
 
-## 14. [6 HIGH] WAAREEENER -5.6% vs previous close, volume 5.0x 20-day average (close 2000.0, bar 2026-12-21)
+## 15. [6 HIGH] WAAREEENER -5.6% vs previous close, volume 5.0x 20-day average (close 2000.0, bar 2026-12-21)
 
 - Time: 2026-12-21 11:46 IST
 - Source: Yahoo quotes
@@ -172,15 +184,3 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Score: 6
 - Alert id: 08411d7ccb49
 - Second-order candidates: Winner: none clear; no cause found for today's fall. / Losers: none clear; other listed solar makers (Premier Energies) often move with it on US duty news, but nothing dated today confirms that. / Catalyst: unknown - no news found (one search; results were older Waaree falls from US duty and CBP rulings and results, nothing dated today). / Thesis fit: none
-
-## 15. [6 HIGH] ADANIENT -5.0% vs previous close, volume 44.9x 20-day average (close 2265.8, bar 2026-12-21)
-
-- Time: 2026-12-21 09:46 IST
-- Source: Yahoo quotes
-- Link: https://finance.yahoo.com/quote/ADANIENT.NS
-- Matched symbols: ADANIENT (moving today: ADANIENT)
-- Keywords: price move
-- Thesis match: none
-- Score: 6
-- Alert id: c18c6f6ec525
-- Second-order candidates: Winner: none clear; no cause found (BusinessLine live blog only lists Adani Enterprises among the day's fallers, with banks and metals dragging Nifty below 25,600). / Losers: none clear; Adani group peers (ADANIPORTS, ADANIPOWER) are the usual sympathy movers but no mechanism is confirmed. / Catalyst: unknown - no news found / Thesis fit: none
