@@ -1,23 +1,35 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-12-22 14:53 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news. Failed: Business Standard (ParseError: not well-formed (invalid token): line 155, column 64).
+Generated 2026-12-22 16:11 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news. Failed: Business Standard (ParseError: not well-formed (invalid token): line 193, column 64).
 Quotes: 54 symbols checked, 2 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
 
-## 1. [10 HIGH] Adani Enterprises Limited: The Exchange has sought clarification from Adani Enterprises Limited with respect to recent news item captioned Adani in talks with IndiGo co-founder Rakesh Gangwal over airline venture, sources say. The response from the Company is attached.
+## 1. [6 HIGH] ICICI Bank Ltd: Board Meeting Intimation for Board Meeting Intimation For Approval Of Financial Results
 
-- Time: 2026-12-21 14:58 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/nishant_joshi_adani_com_21122026145832_AELResponse21122026.pdf
-- Matched symbols: ADANIENT, INDIGO (moving today: ADANIENT)
-- Keywords: report/sources
+- Time: 2026-12-22 15:41 IST
+- Source: BSE announcements
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/17aa4284-155b-4dc8-8d1c-d43a7a5382cd.pdf
+- Matched symbols: ICICIBANK
+- Keywords: results
 - Thesis match: none
-- Score: 10
-- Alert id: 23eebee39605
-- Second-order candidates: Winner: none clear; a company response to an exchange query on a "sources say" report confirms the talks were news-worthy, but the PDF is not readable from this sandbox, so whether Adani confirmed, denied or said "no material event" is unknown. / Losers: INDIGO (InterGlobe Aviation) only if a credible new airline entrant with Gangwal's know-how materialises, which would be years away; nothing confirmed today. / Catalyst: surprise - report/leak with an exchange-prompted response; any later definitive agreement would be the real event. / Thesis fit: none
+- Score: 6
+- Alert id: 9e6f38650da0
+- Second-order candidates: 
 
-## 2. [6 HIGH] Asian Paints, IndiGo fall up to 2.4% as crude oil holds above $90; paint, tyre and aviation stocks slide
+## 2. [6 HIGH] Axis Bank Limited: Board Meeting to be held on 16-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .
+
+- Time: 2026-12-22 15:05 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_1693_WebXMLFile_20261222_150517911.xml
+- Matched symbols: AXISBANK
+- Keywords: results
+- Thesis match: none
+- Score: 6
+- Alert id: 5f480262a800
+- Second-order candidates: 
+
+## 3. [6 HIGH] Asian Paints, IndiGo fall up to 2.4% as crude oil holds above $90; paint, tyre and aviation stocks slide
 
 - Time: 2026-12-22 14:53 IST
 - Source: Moneycontrol
@@ -27,19 +39,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: b8cf8038098f
-- Second-order candidates: 
-
-## 3. [6 HIGH] WAAREEENER -4.2% vs previous close, volume 3.8x 20-day average (close 1917.1, bar 2026-12-22)
-
-- Time: 2026-12-22 14:53 IST
-- Source: Yahoo quotes
-- Link: https://finance.yahoo.com/quote/WAAREEENER.NS
-- Matched symbols: WAAREEENER (moving today: WAAREEENER)
-- Keywords: price move
-- Thesis match: none
-- Score: 6
-- Alert id: 458cead7074c
-- Second-order candidates: 
+- Second-order candidates: Winner: upstream producers (ONGC, OIL) earn more per barrel at $90+ Brent; no open thesis holds that leg now (crude-ongc-vs-hpcl is closed). / Losers: ASIANPAINT (crude-derived solvents, resins and monomers are a large share of input cost, margin squeeze with a lag), INDIGO (ATF is ~30-40% of costs and fares cannot be repriced quickly), tyre makers (APOLLOTYRE, MRF, CEATLTD: synthetic rubber and carbon black are crude-linked). / Catalyst: surprise - crude persistence is a macro driver, no dated event; next dated checks are Q3 results in Jan-Feb 2027 where input-cost commentary will show up. / Thesis fit: none
 
 ## 4. [6 HIGH] HCL Technologies Ltd: Release - 'Hcltech Launches AMD AI Factory Hub'
 
@@ -51,7 +51,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: e772a8d8e019
-- Second-order candidates: 
+- Second-order candidates: Winner: HCLTECH (new AI infrastructure services offering) and AMD as hardware partner; small incremental revenue at best. / Losers: none clear; competing IT services firms (INFY, WIPRO, TCS) have similar partner hubs with Nvidia, so this is parity, not displacement. / Catalyst: surprise - a partner product launch, no dated revenue event; Q3 results (Jan 2027) are the first place any contribution could show. / Thesis fit: none
 
 ## 5. [6 HIGH] HCL Technologies Limited: Release HCLTech launches AMD AI Factory Hub .
 
@@ -75,7 +75,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 49b6f50cf173
-- Second-order candidates: 
+- Second-order candidates: Winner: none clear. / Losers: none clear; the BSE PDF is not readable from this sandbox, so the content is unknown. It sits next to the Adani/Gangwal airline-venture query and the crude-driven fall in INDIGO, but no link is confirmed. / Catalyst: unknown - content not verified; keyword match was only "SEBI". / Thesis fit: none
 
 ## 7. [6 HIGH] Mahindra & Mahindra Limited: Board Meeting to be held on 02-Feb-2027 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Other business.
 
@@ -99,7 +99,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 9caa5080a9de
-- Second-order candidates: 
+- Second-order candidates: Winner: none clear; M&M is incorporating new subsidiaries (restructuring filing, likely intra-group), no outside seller or buyer named. / Losers: none clear. / Catalyst: surprise - routine Reg 30 restructuring intimation; the 2 Feb 2027 Q3 board meeting [0e41e9aec0c0] is the next scheduled event and is too far ahead to draft a catalyst thesis now. / Thesis fit: none
 
 ## 9. [6 HIGH] Mahindra & Mahindra Limited: Acquisition
 
@@ -161,7 +161,19 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: a5b7baecd413
 - Second-order candidates: False match: year-end round-up slideshow of IT share-price declines, no single catalyst and nothing that is new today.
 
-## 14. [6 HIGH] GQG Partners sells 2.27% stake in Adani Enterprises for ₹6,702 crore
+## 14. [6 HIGH] Sensex Today | Nifty 50 | Stock Market Highlights: Sensex ends 446 pts lower post CAS, Nifty below 25,450; SBI Life, Asian Paints drop 2% each
+
+- Time: 2026-12-22 07:01 IST
+- Source: ET Markets
+- Link: https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hcl-tech-adani-enterprises-share-price-22-december-2026/liveblog/136936331.cms
+- Matched symbols: ASIANPAINT, SBILIFE
+- Keywords: none
+- Thesis match: none
+- Score: 6
+- Alert id: 205ea2ebacfa
+- Second-order candidates: 
+
+## 15. [6 HIGH] GQG Partners sells 2.27% stake in Adani Enterprises for ₹6,702 crore
 
 - Time: 2026-12-21 22:06 IST
 - Source: BusinessLine
@@ -172,15 +184,3 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Score: 6
 - Alert id: a9ef84dfb9ff
 - Second-order candidates: 
-
-## 15. [6 HIGH] HDFC Bank Limited: Board Meeting to be held on 16-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .
-
-- Time: 2026-12-21 17:07 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_797_WebXMLFile_20261221_170750763.xml
-- Matched symbols: HDFCBANK
-- Keywords: results
-- Thesis match: none
-- Score: 6
-- Alert id: 8e39014f7c5d
-- Second-order candidates: Winner: none clear; routine prior intimation of a results date. / Losers: none clear. / Catalyst: scheduled - Q3 results on 16 Jan 2027; too far ahead and no edge to draft a catalyst thesis now. / Thesis fit: none
