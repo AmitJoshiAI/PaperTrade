@@ -1,34 +1,34 @@
 {
- "generated_at": "2026-12-23T13:47+05:30",
+ "generated_at": "2026-12-23T15:53+05:30",
  "feeds": [
   {
    "id": "nse",
    "name": "NSE announcements",
-   "ok": true,
-   "items": 706,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden",
    "optional": false,
-   "seconds": 0.6
+   "seconds": 1.7
   },
   {
    "id": "nse_results",
    "name": "NSE results",
-   "ok": true,
-   "items": 3,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden",
    "optional": false,
-   "seconds": 0.5
+   "seconds": 1.7
   },
   {
    "id": "bse",
    "name": "BSE announcements",
    "ok": true,
-   "items": 100,
+   "items": 99,
    "error": null,
    "optional": false,
    "path": "cffi_api",
    "skipped": [],
-   "seconds": 1.9
+   "seconds": 1.4
   },
   {
    "id": "et_markets",
@@ -37,7 +37,7 @@
    "items": 50,
    "error": null,
    "optional": false,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "id": "et_stocks",
@@ -46,7 +46,7 @@
    "items": 50,
    "error": null,
    "optional": false,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   {
    "id": "bs_markets",
@@ -55,7 +55,7 @@
    "items": 35,
    "error": null,
    "optional": false,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   {
    "id": "bl_markets",
@@ -64,7 +64,7 @@
    "items": 60,
    "error": null,
    "optional": false,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "id": "moneycontrol",
@@ -77,7 +77,7 @@
    "skipped": [
     "curl_cffi RSS: ValueError: RSS stale (newest item 2024-04-23)"
    ],
-   "seconds": 1.7
+   "seconds": 1.0
   },
   {
    "id": "cnbc",
@@ -93,12 +93,533 @@
  "quotes_checked": 54,
  "movers": 2,
  "quotes_error": null,
- "new_alerts": 73,
+ "new_alerts": 27,
  "high_score": 6,
- "seconds": 6.8,
+ "seconds": 3.4,
  "theses": [],
  "watchlist_size": 54,
  "alerts": [
+  {
+   "id": "ead85e8fbe6f",
+   "kind": "news",
+   "time": null,
+   "source": "Moneycontrol",
+   "headline": "FirstCry arm Swara Baby Products shares jump 6% as Q2 profit rises 35%, revenue surges 46%",
+   "summary": "Swara Baby Products shares jumped 6 percent after the newly listed company reported a 35 percent rise in Q2 net profit and 46 percent revenue growth in its maiden earnings announcement since listing, despite a contraction in operating margi",
+   "link": "https://www.moneycontrol.com/news/business/markets/firstcry-arm-swara-baby-products-shares-jump-6-as-q2-profit-rises-35-revenue-surges-46-14110136.html",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T15:53+05:30"
+  },
+  {
+   "id": "69ea4b614a6a",
+   "kind": "news",
+   "time": "2026-12-23T15:51+05:30",
+   "source": "BSE announcements",
+   "headline": "Vivanta Industries Ltd: Closure of Trading Window",
+   "summary": "Insider Trading / SAST. The Trading window for dealing in securities of the company will be closed from 1st January 2027 till 48 hours after the declaration of the Unaudited Financial Results (Standalone & Consolidated) ....",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/def2889c-695b-476e-954a-4ebb465a5d06.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T15:53+05:30"
+  },
+  {
+   "id": "c4a74cc4a207",
+   "kind": "news",
+   "time": "2026-12-23T15:51+05:30",
+   "source": "BSE announcements",
+   "headline": "Mahindra & Mahindra Financial Services Ltd: Announcement under Regulation 30 (LODR)-Issue of Securities",
+   "summary": "Company Update. Issuance of NCDs",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ca9b4feb-8737-412d-8c27-da5f8a380d0a.pdf",
+   "symbols": [
+    "M&M"
+   ],
+   "symbol_keys": [
+    "M&M"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T15:53+05:30"
+  },
+  {
+   "id": "d98061cc4cf3",
+   "kind": "news",
+   "time": "2026-12-23T15:46+05:30",
+   "source": "BSE announcements",
+   "headline": "Compucom Software Ltd-$: Closure of Trading Window",
+   "summary": "Insider Trading / SAST. The Trading window closed for all Designated persons and their Immediate Relatives from 1st January 2026 to 48 hours after declaration of Un Audited Financial results for the quarter ended ....",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f66bbd3c-ed86-4781-b351-03f1da1dd449.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T15:53+05:30"
+  },
+  {
+   "id": "f6f1e442d5c6",
+   "kind": "news",
+   "time": "2026-12-23T15:44+05:30",
+   "source": "BSE announcements",
+   "headline": "L&T Finance Ltd: Closure of Trading Window",
+   "summary": "Insider Trading / SAST. Please find enclosed intimation regarding closure of trading window.",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e32ddf8e-a37e-4c80-ae2f-bc613465dbd2.pdf",
+   "symbols": [
+    "LT"
+   ],
+   "symbol_keys": [
+    "LT"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T15:53+05:30"
+  },
+  {
+   "id": "ccbe222f9862",
+   "kind": "news",
+   "time": "2026-12-23T15:43+05:30",
+   "source": "BSE announcements",
+   "headline": "Jubilant Ingrevia Ltd: Certificate Under Chapter XVII Of SEBI Master Circular For Issue And Listing Of Non-Convertible Securities, Securitised Debt Instruments, Security Receipts, Municipal Debt Securities And Commercial Paper Dated October 15, 2025 ('SEBI Master Circular')",
+   "summary": "Company Update. Certificate for fulfilment of payment obligation in respect to Commercial Paper",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8838c4ad-6ae3-4137-baa4-9e740cbb2ada.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "listing",
+    "SEBI"
+   ],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T15:53+05:30"
+  },
+  {
+   "id": "3469e9687f55",
+   "kind": "news",
+   "time": "2026-12-23T15:43+05:30",
+   "source": "BSE announcements",
+   "headline": "Larsen & Toubro Ltd: Closure of Trading Window",
+   "summary": "Insider Trading / SAST. Intimation of closure of trading window",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5b3eca0f-2111-482f-8484-8dc18b79555c.pdf",
+   "symbols": [
+    "LT"
+   ],
+   "symbol_keys": [
+    "LT"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T15:53+05:30"
+  },
+  {
+   "id": "ef3563ca8577",
+   "kind": "news",
+   "time": "2026-12-23T15:38+05:30",
+   "source": "BSE announcements",
+   "headline": "Larsen & Toubro Ltd: Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "summary": "Company Update. Newspaper Publication",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/835432f3-bb7b-4481-9993-9e68c113c94a.pdf",
+   "symbols": [
+    "LT"
+   ],
+   "symbol_keys": [
+    "LT"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T15:53+05:30"
+  },
+  {
+   "id": "15f59f851c1d",
+   "kind": "news",
+   "time": "2026-12-23T15:38+05:30",
+   "source": "BSE announcements",
+   "headline": "GM Breweries Ltd: Board Meeting Intimation for Un Audited Financial Results For The Quarter Ended 31-12-2026",
+   "summary": "Board Meeting. GM Breweries Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 12/01/2027 ,inter alia, to consider and approve Un Audited Financial Results for ....",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6fc3fb75-6a04-4b3d-a649-bc2d1812ee78.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T15:53+05:30"
+  },
+  {
+   "id": "63b382103b4b",
+   "kind": "news",
+   "time": "2026-12-23T15:34+05:30",
+   "source": "BSE announcements",
+   "headline": "Bharat Electronics Ltd: Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)",
+   "summary": "Others. BEL receives orders worth Rs.1035 Crore.",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/08903c83-7716-4bef-b2f6-cf7b5f18c32c.pdf",
+   "symbols": [
+    "BEL"
+   ],
+   "symbol_keys": [
+    "BEL"
+   ],
+   "keywords": [
+    "order win"
+   ],
+   "moving": [],
+   "score": 7,
+   "high": true,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T15:53+05:30"
+  },
+  {
+   "id": "316d22a7115c",
+   "kind": "news",
+   "time": "2026-12-23T15:32+05:30",
+   "source": "BSE announcements",
+   "headline": "Aeroflex Industries Ltd: Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "summary": "Company Update. Aeroflex Industries Limited approves fundraise upto Rs. 200.53 Crore, further expansion of liquid cooling capacity to 40,000 pieces and entry into the US Market.",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6883278f-c269-4659-8d45-46c02cdb6885.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "enters/launches business"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T15:53+05:30"
+  },
+  {
+   "id": "87fdb44ae2a4",
+   "kind": "news",
+   "time": "2026-12-23T15:24+05:30",
+   "source": "BSE announcements",
+   "headline": "Can Fin Homes Ltd: Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "summary": "Company Update. Please find enclosed the copies of newspaper publication on declaration of Interim Dividend and Record Date published in Financial Express and Kannada Prabha. For details please refer the attachment.",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ad3d7d70-47f6-48e7-b2c9-bcdc07c1feff.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "dividend"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T15:53+05:30"
+  },
+  {
+   "id": "f42750031784",
+   "kind": "news",
+   "time": "2026-12-23T15:20+05:30",
+   "source": "BSE announcements",
+   "headline": "INOX India Ltd: Disclosures under Reg. 10(5) in respect of acquisition under Reg. 10(1)(a) of SEBI (SAST) Regulations, 2011",
+   "summary": "Insider Trading / SAST. The Exchange has received the disclosure under Regulation 10(5) in respect of acquisition under Regulation 10(1)(a) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, ....",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/E6E87398_CA31_49A5_8F36_BCF38561A378_152033.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "M&A"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T15:53+05:30"
+  },
+  {
+   "id": "a303dafa6087",
+   "kind": "news",
+   "time": "2026-12-23T15:19+05:30",
+   "source": "BSE announcements",
+   "headline": "Cubex Tubings Ltd: Disclosure Under Regulation 30 Of SEBI LODR Reg 2015",
+   "summary": "Company Update. Disclosure under Regulation 30 of SEBI LODR Reg 2015",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9b651f37-4a77-48c7-aa16-c892239e7b86.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "SEBI"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T15:53+05:30"
+  },
+  {
+   "id": "6fdfa81d50aa",
+   "kind": "news",
+   "time": "2026-12-23T15:18+05:30",
+   "source": "BSE announcements",
+   "headline": "Great Eastern Shipping Company Ltd: Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "summary": "Company Update. We wish to inform that the Company has entered into a contract for acquisition of 2 new building Medium Range Tankers",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d1500c96-b4f0-450f-844c-5405790e0550.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "M&A"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T15:53+05:30"
+  },
+  {
+   "id": "42756b6471cf",
+   "kind": "news",
+   "time": "2026-12-23T15:15+05:30",
+   "source": "BSE announcements",
+   "headline": "Hindustan Unilever Ltd: Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "summary": "Company Update. Newspaper Publication for Outcome of Postal Ballot",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c06f37a9-fa72-490d-9cc3-94ec6cdd9c70.pdf",
+   "symbols": [
+    "HINDUNILVR"
+   ],
+   "symbol_keys": [
+    "HINDUNILVR"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T15:53+05:30"
+  },
+  {
+   "id": "dba5337e4cf2",
+   "kind": "news",
+   "time": "2026-12-23T15:14+05:30",
+   "source": "BSE announcements",
+   "headline": "Yuken India Ltd-$: Closure of Trading Window",
+   "summary": "Insider Trading / SAST. Closure of Trading Window for considering unaudited financial results for the quarter ending December 31, 2026",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/bfe12efe-9766-4437-8575-ebcf7b7410ea.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T15:53+05:30"
+  },
+  {
+   "id": "caca891aec0c",
+   "kind": "news",
+   "time": "2026-12-23T15:13+05:30",
+   "source": "BSE announcements",
+   "headline": "Godrej Industries Ltd: Announcement under Regulation 30 (LODR)-Acquisition",
+   "summary": "Company Update. Please find attached intimation which is self-explanatory",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fe1eaeb7-9bf5-4436-baf1-80d80e71d02e.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "M&A"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T15:53+05:30"
+  },
+  {
+   "id": "83505c9a32f0",
+   "kind": "news",
+   "time": "2026-12-23T14:57+05:30",
+   "source": "BSE announcements",
+   "headline": "Ramkrishna Forgings Ltd: Submission Of Certificate From Statutory Auditor In Terms Of Regulation 169(5) Of The SEBI ICDR Regulations, 2018",
+   "summary": "Company Update. Submission of Certificate from Statutory Auditor in terms of Regulation 169(5) of the SEBI ICDR Regulations, 2018",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2eaeae7b-0795-4ae1-a22a-24af94400219.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "SEBI"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T15:53+05:30"
+  },
+  {
+   "id": "58957e0aa624",
+   "kind": "news",
+   "time": "2026-12-23T14:57+05:30",
+   "source": "BSE announcements",
+   "headline": "Coal India Ltd: Closure of Trading Window",
+   "summary": "Insider Trading / SAST. Closure of Trading Window for the 3rd Quarter and nine months ended 31st Dec.''26",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6fa16a4d-24fb-4b93-bccf-2c4f5d9317e1.pdf",
+   "symbols": [
+    "COALINDIA"
+   ],
+   "symbol_keys": [
+    "COALINDIA"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T15:53+05:30"
+  },
+  {
+   "id": "ec10ddfd7435",
+   "kind": "news",
+   "time": "2026-12-23T14:55+05:30",
+   "source": "BSE announcements",
+   "headline": "Computer Age Management Services Ltd: Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+   "summary": "Company Update. Intimation of Q3 FY26-27 Earnings Call",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/faede827-3d37-437b-8381-ed6c47b83080.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T15:53+05:30"
+  },
+  {
+   "id": "6d14a4a18b18",
+   "kind": "news",
+   "time": "2026-12-23T14:53+05:30",
+   "source": "BSE announcements",
+   "headline": "Benares Hotels Ltd: Shareholder Meeting / Postal Ballot-Outcome of Postal Ballot",
+   "summary": "AGM/EGM. Please find enclosed Postal Ballot outcome dated December 23, 2026 i.e., voting results and Scrutinizers report.",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/124a4cfe-10bc-4e7b-ae95-07f869657ced.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T15:53+05:30"
+  },
+  {
+   "id": "50d588c10a7b",
+   "kind": "news",
+   "time": "2026-12-23T14:24+05:30",
+   "source": "Business Standard",
+   "headline": "IREDA, Waaree to Premier Energies: What led to 3-10% rise in solar stocks?",
+   "summary": "Solar stocks rose after the government said that the PM Surya Ghar: Muft Bijli Yojana portal will resume accepting applications from January onwards.",
+   "link": "https://www.business-standard.com/markets/news/ireda-waaree-to-premier-energies-what-led-to-3-10-rise-in-solar-stocks-126122300566_1.html",
+   "symbols": [
+    "WAAREEENER"
+   ],
+   "symbol_keys": [
+    "WAAREEENER"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T15:53+05:30"
+  },
+  {
+   "id": "5e966ce4ed62",
+   "kind": "news",
+   "time": "2026-12-23T14:20+05:30",
+   "source": "BusinessLine",
+   "headline": "SEBI eyes mid-2027 for completing corporate bond tokenisation pilot",
+   "summary": "Secondary market trading infrastructure targeted by March; regulator in talks with RBI to enable retail participation through digital rupee wallets",
+   "link": "https://www.thehindubusinessline.com/markets/sebi-eyes-mid-2027-for-completing-corporate-bond-tokenisation-pilot/article71848151.ece",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "SEBI"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T15:53+05:30"
+  },
+  {
+   "id": "344d44253418",
+   "kind": "news",
+   "time": "2026-12-23T14:14+05:30",
+   "source": "BusinessLine",
+   "headline": "Sensex, Nifty slip as Tech Mahindra, Indigo, Suzuki drags",
+   "summary": "The decline follows two sessions of losses. On Tuesday, the Nifty fell 97.35 points and the Sensex 446 points.",
+   "link": "https://www.thehindubusinessline.com/markets/sensex-nifty-slip-as-tech-mahindra-drags/article71847658.ece",
+   "symbols": [
+    "TECHM"
+   ],
+   "symbol_keys": [
+    "TECHM"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T15:53+05:30"
+  },
   {
    "id": "dcbe156c0413",
    "kind": "news",
@@ -144,7 +665,12 @@
    "score": 6,
    "high": true,
    "theses": [],
-   "second_order_candidates": [],
+   "second_order_candidates": [
+    "Winner: CoreWeave (CRWV) credit, as its CDS cost eases for a fifth day, so refinancing risk on its GPU-backed debt is fading; headline not opened (sandbox blocks the host), read from the scanner text only.",
+    "Losers: Nvidia (NVDA) as its credit spread widens after the S&P downgrade, which raises its financing cost for vendor-financing of customers like CoreWeave; no clear Indian-listed loser, since Indian AI-capex exposure (e.g. data-centre builders) is indirect.",
+    "Catalyst: surprise - an S&P rating action; no scheduled event ahead that a position could be taken before.",
+    "Thesis fit: none (US names are outside the thesis sleeve's scope; no draft)"
+   ],
    "first_seen": "2026-12-23T13:47+05:30"
   },
   {
@@ -657,7 +1183,9 @@
    "score": 6,
    "high": true,
    "theses": [],
-   "second_order_candidates": [],
+   "second_order_candidates": [
+    "False match: intraday market live blog (round-up), same article series as [18fc7a354996] and [09aa014725df]; IndiGo's weakness is the crude-above-$90 story already noted under [b8cf8038098f]."
+   ],
    "first_seen": "2026-12-23T13:47+05:30"
   },
   {
@@ -1185,6 +1713,28 @@
    "theses": [],
    "second_order_candidates": [],
    "first_seen": "2026-12-23T13:47+05:30"
+  },
+  {
+   "id": "4221de7ccc61",
+   "kind": "news",
+   "time": "2026-12-23T12:48+05:30",
+   "source": "Business Standard",
+   "headline": "Vi stock down for 4th month; Airtel at 100-day EMA; what changed on charts?",
+   "summary": "Sudeep Shah of SBI Securities says Bharti Airtel has slipped below its 20- and 50-day EMAs; meanwhile, Tushar Mesta of Indiabulls Securities flags formation of 'Death Cross' on Voda Idea stock chart.",
+   "link": "https://www.business-standard.com/markets/news/voda-idea-down-4th-straight-month-bharti-airtel-tests-100-day-ema-what-changed-on-charts-126122300446_1.html",
+   "symbols": [
+    "BHARTIARTL"
+   ],
+   "symbol_keys": [
+    "BHARTIARTL"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T15:53+05:30"
   },
   {
    "id": "6309208af03e",
@@ -2759,562 +3309,6 @@
    "second_order_candidates": [],
    "change_pct": -6.34,
    "volume_x": 0.56,
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "ef00634b4109",
-   "kind": "news",
-   "time": "2026-12-23T09:56+05:30",
-   "source": "BSE announcements",
-   "headline": "Dabur India Ltd: Board Meeting Intimation for Intimation Of Board Meeting To Consider Un-Audited Financial Results Of The Company For The Quarter And Nine Months Ending On December 31, 2026",
-   "summary": "Board Meeting. Dabur India Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 29/01/2027 ,inter alia, to consider and approve Intimation of Board Meeting to ....",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/208317ac-c701-44c7-ac97-982fda05969a.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "c5c36cd1e8ba",
-   "kind": "news",
-   "time": "2026-12-23T09:47+05:30",
-   "source": "NSE announcements",
-   "headline": "Motilal Oswal Mutual Fund - Motilal Oswal BSE Select IPO ETF: the Net Asset Value (per unit) of Motilal Oswal Mutual Fund - Motilal Oswal BSE Select IPO ETF as on December 22, 2026 is Rs. 48.67.",
-   "summary": "MOIPO : Motilal Oswal Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Motilal Oswal Mutual Fund - Motilal Oswal BSE Select IPO ETF as on December 22, 2026 is Rs. 48.67. |SUBJECT: Declaration",
-   "link": "",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "18fc7a354996",
-   "kind": "news",
-   "time": "2026-12-23T09:47+05:30",
-   "source": "BusinessLine",
-   "headline": "Sensex today | Stock Market Live: Sensex trades flat, Nifty above 25,450; Tech Mahindra, IndiGo lead losers",
-   "summary": "Sensex, Nifty, Share Prices LIVE: Benchmark indices fell in early trade on Wednesday, with Tech Mahindra, Maruti Suzuki and IndiGo leading losses on the Nifty 50.ergy facilities.",
-   "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-23rd-december-2026/article71846269.ece",
-   "symbols": [
-    "TECHM",
-    "INDIGO"
-   ],
-   "symbol_keys": [
-    "TECHM",
-    "INDIGO"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 6,
-   "high": true,
-   "theses": [],
-   "second_order_candidates": [
-    "False match: an intraday market live blog (round-up); IndiGo's weakness is the crude-above-$90 story already noted under [b8cf8038098f]."
-   ],
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "b9b3e434422c",
-   "kind": "news",
-   "time": "2026-12-23T09:43+05:30",
-   "source": "BSE announcements",
-   "headline": "Dabur India Ltd: Closure of Trading Window",
-   "summary": "Insider Trading / SAST. Intimation of Closure of Trading Window for declaration of Un-Audited Financial Results for the quarter and nine months ending December 31, 2026",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c8180932-b1b9-4a90-8a7b-55954b999c23.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "0b0bee31e774",
-   "kind": "news",
-   "time": "2026-12-23T09:33+05:30",
-   "source": "BusinessLine",
-   "headline": "Sensex, Nifty slip as Tech Mahindra drags",
-   "summary": "The decline follows two sessions of losses. On Tuesday, the Nifty fell 97.35 points and the Sensex 446 points.",
-   "link": "https://www.thehindubusinessline.com/markets/sensex-nifty-slip-as-tech-mahindra-drags/article71847658.ece",
-   "symbols": [
-    "TECHM"
-   ],
-   "symbol_keys": [
-    "TECHM"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "781bb5c4f0c7",
-   "kind": "news",
-   "time": "2026-12-23T09:32+05:30",
-   "source": "NSE announcements",
-   "headline": "Nippon India ETF Nifty Dividend Opportunities 50: the Net Asset Value (per unit) of NIPPON INDIA ETF DIVIDEND OPPORTUNITIES as on December 22, 2026 is Rs. 77.0559.",
-   "summary": "Nippon Life India Asset Management Limited has informed the Exchange that the Net Asset Value (per unit) of NIPPON INDIA ETF DIVIDEND OPPORTUNITIES as on December 22, 2026 is Rs. 77.0559. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "dividend"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "ee2f4df4645e",
-   "kind": "news",
-   "time": "2026-12-23T09:15+05:30",
-   "source": "BSE announcements",
-   "headline": "Oravel Stays Ltd: Intimation Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 - Notice Issued To Lenders For Prepayment Of A Minimum Of INR 2,500 Crore Of Borrowings Out Of IPO Proceeds",
-   "summary": "Company Update. Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Notice issued to lenders for prepayment of a minimum of INR 2,500 crore ....",
-   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ed2cb1b1-e855-4bbc-9e53-6548d8c69e0e.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "0aa9c5f120b1",
-   "kind": "news",
-   "time": "2026-12-23T09:05+05:30",
-   "source": "NSE announcements",
-   "headline": "Oravel Stays Limited: 'Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Notice issued to lenders for prepayment of a minimum of ₹2,500 crore of borrowings out of IPO proceeds'.",
-   "summary": "Oravel Stays Limited has informed the Exchange regarding 'Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Notice issued to lenders for prepayment of a minimum of ₹2,500 crore of",
-   "link": "https://nsearchives.nseindia.in/corporate/OYO_23122026090423_PRISM_Reg_30_Intimation_-_Prepayment_Notice_to_Lenders_-Signed.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "6945f7e9dcba",
-   "kind": "news",
-   "time": "2026-12-23T09:01+05:30",
-   "source": "NSE announcements",
-   "headline": "BASF India Limited: voting results.",
-   "summary": "BASF India Limited has submitted the Exchange a copy Srutinizers report of Postal Ballot. Further, the company has informed the Exchange regarding voting results. |SUBJECT: Shareholders meeting",
-   "link": "https://nsearchives.nseindia.in/corporate/BASFIL_23122026085955_pb.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "460c5834f34f",
-   "kind": "news",
-   "time": "2026-12-23T08:27+05:30",
-   "source": "NSE announcements",
-   "headline": "HFCL Limited: 'Disclosures under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 received from MNV Alliances Private Limited, a promoter group entity, in respect of its acquisition of 20,00,000 equity shares of the Company.'.",
-   "summary": "HFCL Limited has informed the Exchange regarding 'Disclosures under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 received from MNV Alliances Private Limited, a promoter group entity, in respec",
-   "link": "https://nsearchives.nseindia.in/corporate/AHMED_23122026082647_HFCL_STX_Reg29_2_22122026.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "M&A"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "7de416a96010",
-   "kind": "news",
-   "time": "2026-12-23T08:13+05:30",
-   "source": "BSE announcements",
-   "headline": "Svatantra Microfin Ltd: Listing of Equity Shares of Svatantra Microfin Ltd",
-   "summary": "New Listing. Trading Members of the Exchange are hereby informed that effective from December 23, 2026, the Equity Shares of Svatantra Microfin Ltd (Scrip Code: 545077) are listed and admitted to dealings ....",
-   "link": "https://www.bseindia.com/stock-share-price/svatantra-microfin-ltd/svatantra/545077/",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "listing"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "87409c7191aa",
-   "kind": "news",
-   "time": "2026-12-23T08:06+05:30",
-   "source": "BSE announcements",
-   "headline": "Sillverton Industries Ltd: Listing of Equity Shares of Sillverton Industries Ltd",
-   "summary": "New Listing. Trading Members of the Exchange are hereby informed that effective from December 23, 2026, the Equity Shares of Sillverton Industries Ltd (Scrip Code: 545078) are listed and admitted to ....",
-   "link": "https://www.bseindia.com/stock-share-price/sillverton-industries-ltd/sillverton/545078/",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "listing"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "53b77442b33a",
-   "kind": "news",
-   "time": "2026-12-23T07:00+05:30",
-   "source": "NSE announcements",
-   "headline": "SBI Nifty Private Bank ETF: the Net Asset Value (per unit) of SBI Mutual Fund - SBI ETF Private Bank - SBI ETF Private Bank as on December 22, 2026 is Rs. 319.3304.",
-   "summary": "SBIPVTBNK : SBI Funds Management Limited has informed the Exchange that the Net Asset Value (per unit) of SBI Mutual Fund - SBI ETF Private Bank - SBI ETF Private Bank as on December 22, 2026 is Rs. 319.3304. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [
-    "SBIN"
-   ],
-   "symbol_keys": [
-    "SBIN"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "3560cffa84ff",
-   "kind": "news",
-   "time": "2026-12-23T07:00+05:30",
-   "source": "NSE announcements",
-   "headline": "SBI Nifty IT ETF: the Net Asset Value (per unit) of SBI Mutual Fund-SBI ETF IT as on December 22, 2026 is Rs. 364.4735.",
-   "summary": "SBIIT : SBI Funds Management Limited has informed the Exchange that the Net Asset Value (per unit) of SBI Mutual Fund-SBI ETF IT as on December 22, 2026 is Rs. 364.4735. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [
-    "SBIN"
-   ],
-   "symbol_keys": [
-    "SBIN"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "1294c1d98402",
-   "kind": "news",
-   "time": "2026-12-23T07:00+05:30",
-   "source": "NSE announcements",
-   "headline": "SBI Nifty 200 Quality 30 ETF: the Net Asset Value (per unit) of SBI Mutual Fund - SBI - ETF Quality - SBI-ETF Quality as on December 22, 2026 is Rs. 218.7073.",
-   "summary": "SBI Funds Management Limited has informed the Exchange that the Net Asset Value (per unit) of SBI Mutual Fund - SBI - ETF Quality - SBI-ETF Quality as on December 22, 2026 is Rs. 218.7073. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [
-    "SBIN"
-   ],
-   "symbol_keys": [
-    "SBIN"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "041c62df23d4",
-   "kind": "news",
-   "time": "2026-12-23T07:00+05:30",
-   "source": "NSE announcements",
-   "headline": "SBI Nifty Bank ETF: the Net Asset Value (per unit) of SBI-ETF Nifty Bank as on December 22, 2026 is Rs. 644.9537.",
-   "summary": "SBI Funds Management Limited has informed the Exchange that the Net Asset Value (per unit) of SBI-ETF Nifty Bank as on December 22, 2026 is Rs. 644.9537. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [
-    "SBIN"
-   ],
-   "symbol_keys": [
-    "SBIN"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "94babef320c9",
-   "kind": "news",
-   "time": "2026-12-23T07:00+05:30",
-   "source": "NSE announcements",
-   "headline": "SBI Nifty 10 yr Benchmark G-Sec ETF: the Net Asset Value (per unit) of SBI Mutual Fund - SBI-ETF 10 YEAR GILT as on December 22, 2026 is Rs. 263.6153.",
-   "summary": "SBI Funds Management Limited has informed the Exchange that the Net Asset Value (per unit) of SBI Mutual Fund - SBI-ETF 10 YEAR GILT as on December 22, 2026 is Rs. 263.6153. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [
-    "SBIN"
-   ],
-   "symbol_keys": [
-    "SBIN"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "95553d9cb5ac",
-   "kind": "news",
-   "time": "2026-12-23T07:00+05:30",
-   "source": "NSE announcements",
-   "headline": "SBI Nifty 50 ETF: the Net Asset Value (per unit) of SBI-ETF Nifty 50 as on December 22, 2026 is Rs. 274.6567.",
-   "summary": "SBI Funds Management Limited has informed the Exchange that the Net Asset Value (per unit) of SBI-ETF Nifty 50 as on December 22, 2026 is Rs. 274.6567. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [
-    "SBIN"
-   ],
-   "symbol_keys": [
-    "SBIN"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "38e614b59871",
-   "kind": "news",
-   "time": "2026-12-23T07:00+05:30",
-   "source": "NSE announcements",
-   "headline": "SBI Mutual Fund - SBI Nifty Midcap 150 ETF: the Net Asset Value (per unit) of SBI Mutual Fund - SBI Nifty Midcap 150 ETF as on December 22, 2026 is Rs. 22.4956.",
-   "summary": "SBIMID150 : SBI Funds Management Limited has informed the Exchange that the Net Asset Value (per unit) of SBI Mutual Fund - SBI Nifty Midcap 150 ETF as on December 22, 2026 is Rs. 22.4956. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [
-    "SBIN"
-   ],
-   "symbol_keys": [
-    "SBIN"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "186769d2c5e2",
-   "kind": "news",
-   "time": "2026-12-23T07:00+05:30",
-   "source": "NSE announcements",
-   "headline": "SBI Mutual Fund - SBI Nifty50 Equal Weight ETF: the Net Asset Value (per unit) of SBI Mutual Fund - SBI Nifty50 Equal Weight ETF as on December 22, 2026 is Rs. 34.3303.",
-   "summary": "SBI Funds Management Limited has informed the Exchange that the Net Asset Value (per unit) of SBI Mutual Fund - SBI Nifty50 Equal Weight ETF as on December 22, 2026 is Rs. 34.3303. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [
-    "SBIN"
-   ],
-   "symbol_keys": [
-    "SBIN"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "9a3c9ee6bc4d",
-   "kind": "news",
-   "time": "2026-12-23T07:00+05:30",
-   "source": "NSE announcements",
-   "headline": "SBI Nifty Consumption ETF: the Net Asset Value (per unit) of SBI Mutual Fund - SBI ETF Consumption as on December 22, 2026 is Rs. 126.8999.",
-   "summary": "SBICONS : SBI Funds Management Limited has informed the Exchange that the Net Asset Value (per unit) of SBI Mutual Fund - SBI ETF Consumption as on December 22, 2026 is Rs. 126.8999. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [
-    "SBIN"
-   ],
-   "symbol_keys": [
-    "SBIN"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "6204de4aa685",
-   "kind": "news",
-   "time": "2026-12-23T07:00+05:30",
-   "source": "NSE announcements",
-   "headline": "SBI Nifty 1D Rate Liquid ETF - IDCW: the Net Asset Value (per unit) of SBI Mutual Fund - SBI NIFTY 1D Rate ETF as on December 22, 2026 is Rs. 1000.",
-   "summary": "LIQUIDSBI : SBI Funds Management Limited has informed the Exchange that the Net Asset Value (per unit) of SBI Mutual Fund - SBI NIFTY 1D Rate ETF as on December 22, 2026 is Rs. 1000. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [
-    "SBIN"
-   ],
-   "symbol_keys": [
-    "SBIN"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "cbaf43fee061",
-   "kind": "news",
-   "time": "2026-12-23T07:00+05:30",
-   "source": "NSE announcements",
-   "headline": "SBI Nifty Midcap150 Momentum 50 ETF: the Net Asset Value (per unit) of SBI Nifty Midcap150 Momentum 50 ETF as on December 22, 2026 is Rs. 64.0618.",
-   "summary": "SBIMIDMOM : SBI Funds Management Limited has informed the Exchange that the Net Asset Value (per unit) of SBI Nifty Midcap150 Momentum 50 ETF as on December 22, 2026 is Rs. 64.0618. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [
-    "SBIN"
-   ],
-   "symbol_keys": [
-    "SBIN"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "294fd588ce20",
-   "kind": "news",
-   "time": "2026-12-23T07:00+05:30",
-   "source": "NSE announcements",
-   "headline": "SBI Mutual Fund - SBI SILVER ETF: the Net Asset Value (per unit) of SBI Mutual Fund - SBI SILVER ETF as on December 22, 2026 is Rs. 141.2221.",
-   "summary": "SBISILVER : SBI Funds Management Limited has informed the Exchange that the Net Asset Value (per unit) of SBI Mutual Fund - SBI SILVER ETF as on December 22, 2026 is Rs. 141.2221. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [
-    "SBIN"
-   ],
-   "symbol_keys": [
-    "SBIN"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "499df0c4439a",
-   "kind": "news",
-   "time": "2026-12-23T07:00+05:30",
-   "source": "NSE announcements",
-   "headline": "SBI Mutual Fund - SBI Nifty200 Value 30 ETF: the Net Asset Value (per unit) of SBI Mutual Fund - SBI Nifty200 Value 30 ETF SBI Nifty200 Value 30 ETF as on December 22, 2026 is Rs. 14.3518.",
-   "summary": "SBIVALETF : SBI Funds Management Limited has informed the Exchange that the Net Asset Value (per unit) of SBI Mutual Fund - SBI Nifty200 Value 30 ETF SBI Nifty200 Value 30 ETF as on December 22, 2026 is Rs. 14.3518. |SUBJECT: Declaration of",
-   "link": "",
-   "symbols": [
-    "SBIN"
-   ],
-   "symbol_keys": [
-    "SBIN"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "f67bdb91b230",
-   "kind": "news",
-   "time": "2026-12-23T07:00+05:30",
-   "source": "NSE announcements",
-   "headline": "SBI Mutual Fund - SBI BSE India Defence ETF: the Net Asset Value (per unit) of SBI Mutual Fund - SBI BSE India Defence ETF as on December 22, 2026 is Rs. 82.1299.",
-   "summary": "SBIDEFETF : SBI Funds Management Limited has informed the Exchange that the Net Asset Value (per unit) of SBI Mutual Fund - SBI BSE India Defence ETF as on December 22, 2026 is Rs. 82.1299. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [
-    "SBIN"
-   ],
-   "symbol_keys": [
-    "SBIN"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
    "first_seen": "2026-12-23T09:58+05:30"
   }
  ]
