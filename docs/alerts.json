@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-23T15:53+05:30",
+ "generated_at": "2026-12-23T16:15+05:30",
  "feeds": [
   {
    "id": "nse",
    "name": "NSE announcements",
    "ok": false,
    "items": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "error": "ParseError: no element found: line 1, column 392090",
    "optional": false,
-   "seconds": 1.7
+   "seconds": 0.4
   },
   {
    "id": "nse_results",
    "name": "NSE results",
-   "ok": false,
-   "items": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "ok": true,
+   "items": 3,
+   "error": null,
    "optional": false,
-   "seconds": 1.7
+   "seconds": 0.4
   },
   {
    "id": "bse",
    "name": "BSE announcements",
    "ok": true,
-   "items": 99,
+   "items": 100,
    "error": null,
    "optional": false,
    "path": "cffi_api",
@@ -37,7 +37,7 @@
    "items": 50,
    "error": null,
    "optional": false,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "id": "et_stocks",
@@ -55,7 +55,7 @@
    "items": 35,
    "error": null,
    "optional": false,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "id": "bl_markets",
@@ -77,7 +77,7 @@
    "skipped": [
     "curl_cffi RSS: ValueError: RSS stale (newest item 2024-04-23)"
    ],
-   "seconds": 1.0
+   "seconds": 0.7
   },
   {
    "id": "cnbc",
@@ -90,15 +90,337 @@
   }
  ],
  "optional_unavailable": [],
- "quotes_checked": 54,
+ "quotes_checked": 53,
  "movers": 2,
  "quotes_error": null,
- "new_alerts": 27,
+ "new_alerts": 19,
  "high_score": 6,
- "seconds": 3.4,
+ "seconds": 3.6,
  "theses": [],
  "watchlist_size": 54,
  "alerts": [
+  {
+   "id": "19e93e870112",
+   "kind": "news",
+   "time": "2026-12-23T16:14+05:30",
+   "source": "BSE announcements",
+   "headline": "Scoda Tubes Ltd: Announcement under Regulation 30 (LODR)-Credit Rating",
+   "summary": "Company Update. we submitting herewith credit rating letter in respect of credit rating assigned by CRISIL",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d2337f06-9de7-4883-8abd-dbf5718c724a.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "rating"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T16:15+05:30"
+  },
+  {
+   "id": "adedb9d9329d",
+   "kind": "news",
+   "time": "2026-12-23T16:14+05:30",
+   "source": "BSE announcements",
+   "headline": "Keystone Realtors Ltd: Announcement under Regulation 30 (LODR)-Acquisition",
+   "summary": "Company Update. 7,241 Class B Equity Shares of Rs. 10/- each of Luceat Realtors Private Limited acquired by the Company",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/02d74cc0-95e6-4ff1-befa-fddd6b013909.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "M&A"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T16:15+05:30"
+  },
+  {
+   "id": "6fd27bb5e30f",
+   "kind": "news",
+   "time": "2026-12-23T16:11+05:30",
+   "source": "BSE announcements",
+   "headline": "Jaiprakash Power Ventures Ltd: Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
+   "summary": "AGM/EGM. Voting Results and Scrutinizer''s Report on the Postal Ballot",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d8aca7f8-506e-4bfe-b1f1-7ad2dce3aa2f.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T16:15+05:30"
+  },
+  {
+   "id": "9bee1ccb16a2",
+   "kind": "news",
+   "time": "2026-12-23T16:09+05:30",
+   "source": "BSE announcements",
+   "headline": "ICICI Lombard General Insurance Company Ltd: Board Meeting Intimation for Consideration And Approval Of Audited Financial Results And Audited Financial Statements For The Quarter And Nine Months Ending On December 31, 2026",
+   "summary": "Board Meeting. ICICI Lombard General Insurance Company Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 13/01/2027 ,inter alia, to consider and approve Audited ....",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/239ad050-2fe4-4d88-9c28-9403221612c9.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T16:15+05:30"
+  },
+  {
+   "id": "252b2d135b7e",
+   "kind": "news",
+   "time": "2026-12-23T16:09+05:30",
+   "source": "BusinessLine",
+   "headline": "IPO Listing Updates: Svatantra Microfin, Sillverton Industries stock ends with 2% listing gain",
+   "summary": "Svatantra Microfin, Sillverton Microfin IPO listing & share price live updates: Stay tuned to businessline for more updates",
+   "link": "https://www.thehindubusinessline.com/markets/svatantra-microfin-sillverton-industries-ipo-listing-and-share-live-updates-dec-23/article71844573.ece",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "IPO",
+    "listing"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T16:15+05:30"
+  },
+  {
+   "id": "5aa76cad7247",
+   "kind": "news",
+   "time": "2026-12-23T16:07+05:30",
+   "source": "BSE announcements",
+   "headline": "Jaiprakash Power Ventures Ltd: Shareholder Meeting / Postal Ballot-Outcome of Postal Ballot",
+   "summary": "AGM/EGM. Outcome of Postal Ballot - Voting Results",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/163333b8-6e00-4687-babd-c8635713e6d1.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T16:15+05:30"
+  },
+  {
+   "id": "268017e0a31a",
+   "kind": "news",
+   "time": "2026-12-23T16:05+05:30",
+   "source": "BSE announcements",
+   "headline": "Greenpanel Industries Ltd: Announcement under Regulation 30 (LODR)-Award of Order Receipt of Order",
+   "summary": "Company Update. Greenpanel Industries Ltd. informed the exchange about receipt of the Assessment order from the Income Tax Department.",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a7b25929-8f52-4e07-aa61-40908ceef583.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "order win"
+   ],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T16:15+05:30"
+  },
+  {
+   "id": "b3417e579d09",
+   "kind": "news",
+   "time": "2026-12-23T16:04+05:30",
+   "source": "BSE announcements",
+   "headline": "Veto Switchgears and Cables Ltd: Closure of Trading Window",
+   "summary": "Insider Trading / SAST. Pursuant to the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015 and in terms of the provisions of the \"Code of Conduct\" for trading in Listing ....",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/632f90f4-549e-455a-9df1-0d835c222d4a.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "listing"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T16:15+05:30"
+  },
+  {
+   "id": "73dd48ad7f89",
+   "kind": "news",
+   "time": "2026-12-23T16:04+05:30",
+   "source": "BSE announcements",
+   "headline": "Mangal Electrical Industries Ltd: Closure of Trading Window",
+   "summary": "Insider Trading / SAST. Intimation of closure of Trading window for approval of unaudited financial results of the company for the quarter and nine months ending on December 31, 2026.",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/40df2412-6375-4723-b9ae-f71a9210f3c3.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T16:15+05:30"
+  },
+  {
+   "id": "90038c5a8721",
+   "kind": "news",
+   "time": "2026-12-23T16:03+05:30",
+   "source": "BSE announcements",
+   "headline": "TV Today Network Ltd: Board Meeting Intimation for Considering And Approval Of The Un-Audited Standalone And Consolidated Financial Results For The Third Quarter And Nine Months Ending On December 31, 2026.",
+   "summary": "Board Meeting. TV Today Network Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 05/02/2027 ,inter alia, to consider and approve the Un-audited Standalone ....",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d2155853-f104-43bc-aa21-5be60b9952b2.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T16:15+05:30"
+  },
+  {
+   "id": "6f4136ce31fb",
+   "kind": "news",
+   "time": "2026-12-23T15:59+05:30",
+   "source": "BSE announcements",
+   "headline": "Natraj Proteins Ltd: Closure of Trading Window",
+   "summary": "Insider Trading / SAST. The Window for trading in shares of the company shall remian close from 1st January 2027 till the completion of 48 hours after declaration of Quarterly and nine months un-audited financial ....",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8da843d3-9964-4230-bc46-789bd74a1e05.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T16:15+05:30"
+  },
+  {
+   "id": "80fdf2b11c5a",
+   "kind": "news",
+   "time": "2026-12-23T15:59+05:30",
+   "source": "BSE announcements",
+   "headline": "Galaxy Bearings Ltd: Announcement Under Regulation 30 (LODR)-Updates On Land Purchase/Acquisition",
+   "summary": "Company Update. With reference to our earlier letter dated on 27th August,2026, Please find update on the same. i.e. Proposed Expenditure for land development",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cb9b623b-06fb-418f-96a8-e6515e456512.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "M&A"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T16:15+05:30"
+  },
+  {
+   "id": "e0e91b0f2959",
+   "kind": "news",
+   "time": "2026-12-23T15:58+05:30",
+   "source": "BSE announcements",
+   "headline": "Sangal Papers Ltd: Closure of Trading Window",
+   "summary": "Insider Trading / SAST. Intimation for Closure of Trading Window in respect of Unaudited results for the quarter and nine months ended 31.12.2026.",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7a3d5930-ea9f-492c-8c38-a3a8284717a5.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T16:15+05:30"
+  },
+  {
+   "id": "8b4918786be6",
+   "kind": "news",
+   "time": "2026-12-23T15:58+05:30",
+   "source": "BSE announcements",
+   "headline": "Prozone Realty Ltd: Announcement under Regulation 30 (LODR)-Daily Buy Back of equity shares",
+   "summary": "Corp Action. This is in relation to the captioned Buyback, the Company hereby submits the daily report pursuant to Regulation 18(i) of the Buyback Regulations regarding the Equity Shares bought back ....",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3d0c3dfa-f8e3-40a7-b751-25764db3f9d4.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "buyback"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T16:15+05:30"
+  },
+  {
+   "id": "a6aca2c89b64",
+   "kind": "news",
+   "time": "2026-12-23T15:58+05:30",
+   "source": "BSE announcements",
+   "headline": "Dalal Street Investments Ltd: Closure of Trading Window",
+   "summary": "Insider Trading / SAST. Trading Window Closure w.r.t. Q3 of 2026-2027. (detailed letter is attached)",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8dd46506-8398-4bd0-a0f0-a6962cc3b77f.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T16:15+05:30"
+  },
+  {
+   "id": "5b3f228aed01",
+   "kind": "news",
+   "time": "2026-12-23T15:56+05:30",
+   "source": "BusinessLine",
+   "headline": "Shriram Food Industry to launch ₹150.5-crore IPO on December 28",
+   "summary": "The rice exporter will raise funds through a fresh issue and promoter share sale, with listing scheduled for January 4.",
+   "link": "https://www.thehindubusinessline.com/markets/shriram-food-industry-to-launch-1505-crore-ipo-on-december-28/article71848424.ece",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "IPO",
+    "enters/launches business"
+   ],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T16:15+05:30"
+  },
   {
    "id": "ead85e8fbe6f",
    "kind": "news",
@@ -202,6 +524,30 @@
    "theses": [],
    "second_order_candidates": [],
    "first_seen": "2026-12-23T15:53+05:30"
+  },
+  {
+   "id": "0ade74ad7882",
+   "kind": "news",
+   "time": "2026-12-23T15:44+05:30",
+   "source": "BusinessLine",
+   "headline": "Tata Steel outlook remains negative",
+   "summary": "",
+   "link": "https://www.thehindubusinessline.com/markets/tata-steel-outlook-remains-negative/article64677683.ece",
+   "symbols": [
+    "TATASTEEL"
+   ],
+   "symbol_keys": [
+    "TATASTEEL"
+   ],
+   "keywords": [
+    "guidance"
+   ],
+   "moving": [],
+   "score": 5,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-23T16:15+05:30"
   },
   {
    "id": "ccbe222f9862",
@@ -309,7 +655,12 @@
    "score": 7,
    "high": true,
    "theses": [],
-   "second_order_candidates": [],
+   "second_order_candidates": [
+    "Winner: BEL, adds to its defence electronics order book; order size and customer not readable (BSE PDF host blocked from this sandbox), so the size relative to its order book is unknown.",
+    "Losers: none clear; defence electronics orders are typically nominated or tendered among a few players and the filing names no rival.",
+    "Catalyst: surprise - a routine order-win filing; no dated follow-up known - too thin to draft a thesis without the order value.",
+    "Thesis fit: none"
+   ],
    "first_seen": "2026-12-23T15:53+05:30"
   },
   {
@@ -2926,390 +3277,6 @@
    "theses": [],
    "second_order_candidates": [],
    "first_seen": "2026-12-23T11:53+05:30"
-  },
-  {
-   "id": "36fa4a3f79a0",
-   "kind": "news",
-   "time": "2026-12-23T10:17+05:30",
-   "source": "NSE announcements",
-   "headline": "Bajaj Finserv Mutual Fund - Bajaj Finserv Nifty 50 ETF: the Net Asset Value (per unit) of Bajaj Finserv Mutual Fund - Bajaj Finserv Nifty 50 ETF as on December 22, 2026 is Rs. 262.5479.",
-   "summary": "NIFTYBETF : BAJAJ ASSET MANAGEMENT LIMITED has informed the Exchange that the Net Asset Value (per unit) of Bajaj Finserv Mutual Fund - Bajaj Finserv Nifty 50 ETF as on December 22, 2026 is Rs. 262.5479. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [
-    "BAJAJFINSV"
-   ],
-   "symbol_keys": [
-    "BAJAJFINSV"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T11:53+05:30"
-  },
-  {
-   "id": "6057be83af2c",
-   "kind": "news",
-   "time": "2026-12-23T10:17+05:30",
-   "source": "NSE announcements",
-   "headline": "Mirae Asset Mutual Fund - Mirae Asset BSE 500 Dividend Leaders 50 ETF: the Net Asset Value (per unit) of Mirae Asset Mutual Fund - Mirae Asset BSE 500 Dividend Leaders 50 ETF as on December 22, 2026 is Rs. 34.8239.",
-   "summary": "DIVIDEND : Mirae Asset Investment Managers (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Mirae Asset Mutual Fund - Mirae Asset BSE 500 Dividend Leaders 50 ETF as on December 22, 2026 is Rs. 34.8239",
-   "link": "",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "dividend"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T11:53+05:30"
-  },
-  {
-   "id": "6f18eab155ed",
-   "kind": "news",
-   "time": "2026-12-23T10:17+05:30",
-   "source": "NSE announcements",
-   "headline": "Mirae Asset Mutual Fund - Mirae Asset BSE Select IPO ETF: the Net Asset Value (per unit) of Mirae Asset Mutual Fund - Mirae Asset BSE Select IPO ETF as on December 22, 2026 is Rs. 48.648.",
-   "summary": "SELECTIPO : Mirae Asset Investment Managers (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Mirae Asset Mutual Fund - Mirae Asset BSE Select IPO ETF as on December 22, 2026 is Rs. 48.648. |SUBJECT: D",
-   "link": "",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T11:53+05:30"
-  },
-  {
-   "id": "5ef5441d3c77",
-   "kind": "news",
-   "time": "2026-12-23T10:17+05:30",
-   "source": "NSE announcements",
-   "headline": "Mirae Asset BSE LargeMid (60:40) Stable Dividend 50 ETF: the Net Asset Value (per unit) of Mirae Asset BSE LargeMid (60:40) Stable Dividend 50 ETF as on December 22, 2026 is Rs. 37.8177.",
-   "summary": "Mirae Asset Investment Managers (India) Private Limited has informed the Exchange that the Net Asset Value (per unit) of Mirae Asset BSE LargeMid (60:40) Stable Dividend 50 ETF as on December 22, 2026 is Rs. 37.8177. |SUBJECT: Declaration o",
-   "link": "",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "dividend"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T11:53+05:30"
-  },
-  {
-   "id": "753181cf4388",
-   "kind": "news",
-   "time": "2026-12-23T10:09+05:30",
-   "source": "NSE announcements",
-   "headline": "Infosys Limited: General Updates",
-   "summary": "Infosys Limited has informed the Exchange about General Updates |SUBJECT: General Updates",
-   "link": "https://nsearchives.nseindia.in/corporate/Infosys_23122026100625_Reg30Disclosure_Optimum_V4.pdf",
-   "symbols": [
-    "INFY"
-   ],
-   "symbol_keys": [
-    "INFY"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T11:53+05:30"
-  },
-  {
-   "id": "8a3679fa5603",
-   "kind": "news",
-   "time": "2026-12-23T10:02+05:30",
-   "source": "Business Standard",
-   "headline": "Tepid debut! Sillverton Industries shares list at 1% discount to IPO price",
-   "summary": "The ₹425-crore Sillverton Industries IPO received a healthy demand for its book-built offer, garnering 7.48 times bids at the end of the subscription period.",
-   "link": "https://www.business-standard.com/markets/news/tepid-debut-sillverton-industries-shares-list-at-1-discount-to-ipo-price-126122300159_1.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO",
-    "listing"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T13:47+05:30"
-  },
-  {
-   "id": "7d4c0138f922",
-   "kind": "news",
-   "time": "2026-12-23T10:01+05:30",
-   "source": "NSE announcements",
-   "headline": "Capacit'e Infraprojects Limited: 'Letter of Award from K. Raheja Corp Real Estate Pvt Ltd'.",
-   "summary": "Capacite Infraprojects Limited has informed the Exchange regarding 'Letter of Award from K. Raheja Corp Real Estate Pvt Ltd'. |SUBJECT: Updates",
-   "link": "https://nsearchives.nseindia.in/corporate/CAPACITE_23122026100130_Intimation.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "order win"
-   ],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T11:53+05:30"
-  },
-  {
-   "id": "c9111000250b",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "Vedanta Aluminium Metal stock outlook bullish; CLSA sees 53% upside, expects Rs 3,400-cr buyback to boost EPS",
-   "summary": "CLSA expects Vedanta Aluminium Metal's Rs 3,400-crore share buyback to boost earnings per share in FY28 and FY29, though higher net debt could limit the incremental valuation benefit. The brokerage sees nearly 53 percent upside in the stock",
-   "link": "https://www.moneycontrol.com/news/business/markets/vedanta-aluminium-metal-stock-outlook-bullish-clsa-sees-53-upside-expects-rs-3-400-cr-buyback-to-boost-eps-14109806.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "buyback",
-    "guidance"
-   ],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "0d651438742a",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence, L&T Technology, and others on December 23?",
-   "summary": "Bears may tighten their grip on the market amid the ongoing consolidation phase if key support levels are decisively breached. Here are some short-term trading ideas to consider.",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html",
-   "symbols": [
-    "TITAN",
-    "LT"
-   ],
-   "symbol_keys": [
-    "TITAN",
-    "LT"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 6,
-   "high": true,
-   "theses": [],
-   "second_order_candidates": [
-    "False match: a daily round-up of technical trade ideas; TITAN and LT are only names in a list, there is no single company event."
-   ],
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "22cd4a8454b7",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "IPO bankers see moderating fees as competition intensifies, large deals pay less",
-   "summary": "India's investment bankers are earning smaller fee shares from surging IPO proceeds despite rising capital raised.",
-   "link": "https://www.moneycontrol.com/news/business/markets/ipo-bankers-see-moderating-fees-as-competition-intensifies-large-deals-pay-less-14109669.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "8935b3f8e97a",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "Sensex Today | Stock Market LIVE Updates: Sensex down 120 pts, Nifty above 25,400; IndiGo, Tech Mahindra, Maruti Suzuki top losers",
-   "summary": "Sensex Today | Stock Market LIVE Updates: Indian benchmark indices erased some of the opening gains but still trading lower with Sensex down 126.05 points or 0.15 percent at 82,705.51, and the Nifty down 51.15 points or 0.20 percent at 25,4",
-   "link": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-23-12-2026-alpha-liveblog-14109752.html",
-   "symbols": [
-    "MARUTI",
-    "TECHM",
-    "INDIGO"
-   ],
-   "symbol_keys": [
-    "MARUTI",
-    "TECHM",
-    "INDIGO"
-   ],
-   "keywords": [
-    "round-up"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "690bf8965d41",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "NDR InvIT Trust IPO subscribed 1.29 times on final day; listing scheduled for December 31",
-   "summary": "NDR InvIT Trust IPO | The issue comprises a fresh issuance of units worth Rs 450 crore and an offer-for-sale of units worth Rs 300 crore by Investcorp India Warehousing IFSC Trust.",
-   "link": "https://www.moneycontrol.com/news/business/ipo/ndr-invit-trust-ipo-subscribed-1-29-times-on-final-day-listing-scheduled-for-december-31-14109653.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO",
-    "listing"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "3033d9b5aed5",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "Norwest Venture Partners sells additional 0.62% stake in Amagi Media Labs for Rs 77.28 crore",
-   "summary": "This was the second stake sale by Norwest Venture Partners in Amagi Media Labs during the current quarter.",
-   "link": "https://www.moneycontrol.com/news/business/markets/norwest-venture-partners-sells-additional-0-62-stake-in-amagi-media-labs-for-rs-77-28-crore-14109636.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "stake sale"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "9e863b91f229",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "SBI Mutual Fund acquires 2.28% stake in Syrma SGS Technology",
-   "summary": "On other side, promoters and founders were the sellers in the block deal of Syrma SGS, offloading shares at a price of Rs 1,614 apiece.",
-   "link": "https://www.moneycontrol.com/news/business/markets/sbi-mutual-fund-acquires-2-28-stake-in-syrma-sgs-technology-14109573.html",
-   "symbols": [
-    "SBIN"
-   ],
-   "symbol_keys": [
-    "SBIN"
-   ],
-   "keywords": [
-    "stake sale",
-    "M&A"
-   ],
-   "moving": [],
-   "score": 8,
-   "high": true,
-   "theses": [],
-   "second_order_candidates": [
-    "False match: the scanner matched SBIN, but SBI Mutual Fund is an asset manager buying a minority stake in SYRMA (EMS maker); it is not SBI the bank. A 2.28% fund purchase is portfolio flow, not a business event."
-   ],
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "ef31fbbb0c7f",
-   "kind": "news",
-   "time": null,
-   "source": "Moneycontrol",
-   "headline": "SEBI seeks clarity from mutual funds on executives’ Sagar Defence investments, says chair Tuhin Kanta Pandey",
-   "summary": "SEBI is probing potential conflicts of interest after mutual fund executives invested in unlisted shares of Sagar Defence Engineering ahead of its IPO.",
-   "link": "https://www.moneycontrol.com/news/business/markets/sebi-examines-sagar-defence-investments-by-mutual-fund-executives-reaches-out-to-fund-houses-14109624.html",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "SEBI"
-   ],
-   "moving": [],
-   "score": 2,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "6cd0621e5520",
-   "kind": "price",
-   "time": "2026-12-23T09:58+05:30",
-   "source": "Yahoo quotes",
-   "headline": "CRWV -4.7% vs previous close (close 52.29, bar 2026-12-22)",
-   "summary": "Headlines this run: CoreWeave debt protection costs ease for fifth day; Nvidia CDS spread widens after S&P rating downgrade",
-   "link": "https://finance.yahoo.com/quote/CRWV",
-   "symbols": [
-    "CRWV"
-   ],
-   "symbol_keys": [
-    "US:CRWV"
-   ],
-   "keywords": [
-    "price move"
-   ],
-   "moving": [
-    "CRWV"
-   ],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "change_pct": -4.68,
-   "volume_x": 0.57,
-   "first_seen": "2026-12-23T09:58+05:30"
-  },
-  {
-   "id": "854aace79b34",
-   "kind": "price",
-   "time": "2026-12-23T09:58+05:30",
-   "source": "Yahoo quotes",
-   "headline": "NBIS -6.3% vs previous close (close 93.07, bar 2026-12-22)",
-   "summary": "No matching headline in this run's feeds.",
-   "link": "https://finance.yahoo.com/quote/NBIS",
-   "symbols": [
-    "NBIS"
-   ],
-   "symbol_keys": [
-    "US:NBIS"
-   ],
-   "keywords": [
-    "price move"
-   ],
-   "moving": [
-    "NBIS"
-   ],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "change_pct": -6.34,
-   "volume_x": 0.56,
-   "first_seen": "2026-12-23T09:58+05:30"
   }
  ]
 }
