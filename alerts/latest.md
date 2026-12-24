@@ -1,23 +1,11 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-12-24 09:58 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via nse_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
+Generated 2026-12-24 11:47 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via nse_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
 Quotes: 54 symbols checked, 1 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
 
-## 1. [8 HIGH] SBI Mutual Fund acquires 2.28% stake in Syrma SGS Technology
-
-- Time: 2026-12-23 09:58 IST
-- Source: Moneycontrol
-- Link: https://www.moneycontrol.com/news/business/markets/sbi-mutual-fund-acquires-2-28-stake-in-syrma-sgs-technology-14109573.html
-- Matched symbols: SBIN
-- Keywords: stake sale, M&A
-- Thesis match: none
-- Score: 8
-- Alert id: 9e863b91f229
-- Second-order candidates: False match: the scanner matched SBIN, but SBI Mutual Fund is an asset manager buying a minority stake in SYRMA (EMS maker); it is not SBI the bank. A 2.28% fund purchase is portfolio flow, not a business event.
-
-## 2. [7 HIGH] Tata Consultancy Services Ltd: Board Meeting Intimation for Approval Of Financial Results And Consideration Of Declaration Of Third Interim Dividend For The Quarter Ended December 31, 2026
+## 1. [7 HIGH] Tata Consultancy Services Ltd: Board Meeting Intimation for Approval Of Financial Results And Consideration Of Declaration Of Third Interim Dividend For The Quarter Ended December 31, 2026
 
 - Time: 2026-12-23 16:35 IST
 - Source: BSE announcements
@@ -27,9 +15,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 7
 - Alert id: 039baadc2ed4
-- Second-order candidates: 
+- Second-order candidates: Winner: TCS itself only if the print and deal-win commentary beat expectations; the filing alone carries no information beyond the date being set (meeting date not readable, BSE PDF host blocked from this sandbox). / Losers: none clear; a TCS read-across would hit mid-tier IT (INFY, WIPRO, HCLTECH, TECHM, LTIM) via demand and pricing commentary, but direction is unknown until results. / Catalyst: scheduled - Q3 FY27 results and interim dividend, the first large-cap IT print of the season, which sets the tone for the sector - exact date to be read from the filing before any pre-event position. / Thesis fit: none (no dated source for the event yet, so no catalyst draft)
 
-## 3. [7 HIGH] Bharat Electronics Ltd: Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)
+## 2. [7 HIGH] Bharat Electronics Ltd: Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)
 
 - Time: 2026-12-23 15:34 IST
 - Source: BSE announcements
@@ -41,6 +29,18 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 63b382103b4b
 - Second-order candidates: Winner: BEL, adds to its defence electronics order book; order size and customer not readable (BSE PDF host blocked from this sandbox), so the size relative to its order book is unknown. / Losers: none clear; defence electronics orders are typically nominated or tendered among a few players and the filing names no rival. / Catalyst: surprise - a routine order-win filing; no dated follow-up known - too thin to draft a thesis without the order value. / Thesis fit: none
 
+## 3. [6 HIGH] Emkay’s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside potential
+
+- Time: 2026-12-24 09:59 IST
+- Source: ET Markets
+- Link: https://economictimes.indiatimes.com/markets/stocks/news/emkays-top-stock-picks-for-2027-hdfc-bank-adani-ports-9-others-with-up-to-37-upside-potential/slideshow/137002998.cms
+- Matched symbols: ADANIPORTS, HDFCBANK
+- Keywords: none
+- Thesis match: none
+- Score: 6
+- Alert id: 4a72b11a2a3c
+- Second-order candidates: 
+
 ## 4. [6 HIGH] BSE, M&M, Hindalco: Ajit Mishra bullish on 2 stocks, turns bearish on 1
 
 - Time: 2026-12-24 08:07 IST
@@ -51,7 +51,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 50ca5d3bbaa4
-- Second-order candidates: 
+- Second-order candidates: False match: analyst stock-picks round-up with no company event behind it.
 
 ## 5. [6 HIGH] ITC, Exide Industries, HUL: Jatin Gedia sees upside in these 3 stocks
 
@@ -63,7 +63,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: ecc56d94a193
-- Second-order candidates: 
+- Second-order candidates: False match: analyst technical-picks round-up with no company event behind it.
 
 ## 6. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO as on December 23, 2026 is Rs. 13.7862.
 
@@ -75,7 +75,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: a74056f4da45
-- Second-order candidates: 
+- Second-order candidates: False match: routine mutual fund NAV publication, not a business event for any listed company.
 
 ## 7. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO as on December 23, 2026 is Rs. 39.7834.
 
@@ -87,7 +87,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: d51d13748c02
-- Second-order candidates: 
+- Second-order candidates: False match: routine mutual fund NAV publication, not a business event for any listed company.
 
 ## 8. [6 HIGH] CoreWeave debt protection costs ease for fifth day; Nvidia CDS spread widens after S&P rating downgrade
 
@@ -113,74 +113,74 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: c9cffe3a321e
 - Second-order candidates: False match: intraday market live blog (round-up), same article series as [18fc7a354996] and [09aa014725df]; IndiGo's weakness is the crude-above-$90 story already noted under [b8cf8038098f].
 
-## 10. [6 HIGH] Sensex today | Stock Market Live: Sensex down 300 pts, Nifty slips below 25,400; Tech Mahindra, IndiGo lead losers
+## 10. [5] UAE investors exit Trump-linked crypto stake ahead of Democrat takeover
 
-- Time: 2026-12-23 11:34 IST
-- Source: BusinessLine
-- Link: https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-23rd-december-2026/article71846269.ece
-- Matched symbols: TECHM, INDIGO
+- Time: 2026-12-24 11:08 IST
+- Source: Business Standard
+- Link: https://www.business-standard.com/world-news/uae-investors-exit-trump-linked-crypto-stake-ahead-of-democrat-takeover-126122400255_1.html
+- Matched symbols: none
+- Keywords: stake sale, M&A
+- Thesis match: none
+- Score: 5
+- Alert id: 507ab1798775
+- Second-order candidates: 
+
+## 11. [5] Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’
+
+- Time: 2026-12-24 03:07 IST
+- Source: CNBC top news
+- Link: https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html
+- Matched symbols: CRWV (moving today: CRWV)
 - Keywords: none
 - Thesis match: none
-- Score: 6
-- Alert id: 09aa014725df
-- Second-order candidates: False match: an intraday market live blog (round-up), same series as [18fc7a354996]; no single company event.
-
-## 11. [6 HIGH] Larsen & Toubro Limited: Acquisition (including agreement to acquire)
-
-- Time: 2026-12-23 11:09 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_2203_WebXMLFile_20261223_110900413.xml
-- Matched symbols: LT
-- Keywords: M&A
-- Thesis match: none
-- Score: 6
-- Alert id: 264f7addaa91
-- Second-order candidates: Winner: unclear; the filing text could not be opened from this sandbox (NSE archive host blocked), so the target and size are unknown. Likely a bolt-on for L&T's own business, not a re-rating event. / Losers: none clear. / Catalyst: surprise - a Reg 30 acquisition filing; no dated follow-up known. Re-check the XML for target and consideration before any thesis. / Thesis fit: none
-
-## 12. [6 HIGH] L&T Technology Services Ltd: Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation
-
-- Time: 2026-12-23 11:02 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/d29f8605-27a9-4b71-ab9d-c74aff41fc03.pdf
-- Matched symbols: LT
-- Keywords: results
-- Thesis match: none
-- Score: 6
-- Alert id: b538fb638df0
+- Score: 5
+- Alert id: 7b27ad6c8742
 - Second-order candidates: 
 
-## 13. [6 HIGH] L&T Technology Services Limited: Board Meeting to be held on 19-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .
+## 12. [5] Sebi's revised SME IPO norms to reshape listing choices, improve access
 
-- Time: 2026-12-23 10:48 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_14235_WebXMLFile_20261223_104818493.xml
-- Matched symbols: LT
-- Keywords: results
+- Time: 2026-12-23 17:48 IST
+- Source: Business Standard
+- Link: https://www.business-standard.com/markets/news/sebi-s-revised-sme-ipo-norms-to-reshape-listing-choices-improve-access-126122300960_1.html
+- Matched symbols: none
+- Keywords: IPO, listing, SEBI
 - Thesis match: none
-- Score: 6
-- Alert id: 09206a067c54
-- Second-order candidates: Winner: none clear; these are date intimations, an investor-meet notice and a trading-window closure, not news. Matched symbol LT is the parent; the subject is LTTS (a separate listed company). / Losers: none clear. / Catalyst: scheduled - LTTS Q3 results on 19 Jan 2027, 27 days ahead (the trading window closure is the routine pre-results blackout); too far out to draft a catalyst thesis. / Thesis fit: none
-
-## 14. [6 HIGH] L&T Technology Services Limited: the details of Earnings Call for Q3 FY27 scheduled to be held on January 19, 2027 at 18:15 Hours IST.
-
-- Time: 2026-12-23 10:42 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/LTTS_23122026104042_LTTSBMIntimation19012027sd.pdf
-- Matched symbols: LT
-- Keywords: results
-- Thesis match: none
-- Score: 6
-- Alert id: 8fbfee946a49
+- Score: 5
+- Alert id: 4e88b06703bc
 - Second-order candidates: 
 
-## 15. [6 HIGH] L&T Technology Services Ltd: Closure of Trading Window
+## 13. [5] AI enters its voice era as OpenAI, Anthropic and Meta vie to win users
 
-- Time: 2026-12-23 10:39 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/54209fd5-ea7d-4f5b-8aee-a5fce9dfdc34.pdf
-- Matched symbols: LT
-- Keywords: results
+- Time: 2026-12-23 17:30 IST
+- Source: CNBC top news
+- Link: https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html
+- Matched symbols: META
+- Keywords: enters/launches business
 - Thesis match: none
-- Score: 6
-- Alert id: 49ac355eebcd
+- Score: 5
+- Alert id: 4508b11ba68f
+- Second-order candidates: 
+
+## 14. [5] Tata Consultancy Services Limited: Record date for the purpose of third interim Dividend is 16-Jan-2027.
+
+- Time: 2026-12-23 16:49 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/corporate/TCS_CORPCS_23122026164217_PriorIntimation_december2026.pdf
+- Matched symbols: TCS
+- Keywords: dividend
+- Thesis match: none
+- Score: 5
+- Alert id: 16fdf43550a7
+- Second-order candidates: 
+
+## 15. [5] Tata Consultancy Services Ltd: Corporate Action-Board to consider Dividend
+
+- Time: 2026-12-23 16:44 IST
+- Source: BSE announcements
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/3eada9b3-eb29-46b5-bd72-0c50d392fb30.pdf
+- Matched symbols: TCS
+- Keywords: dividend
+- Thesis match: none
+- Score: 5
+- Alert id: 18cbab2c995c
 - Second-order candidates: 
