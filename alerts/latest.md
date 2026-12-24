@@ -1,7 +1,7 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-12-23 16:53 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
-Quotes: 54 symbols checked, 2 moving.
+Generated 2026-12-24 09:58 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via nse_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
+Quotes: 54 symbols checked, 1 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
 
@@ -41,7 +41,55 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 63b382103b4b
 - Second-order candidates: Winner: BEL, adds to its defence electronics order book; order size and customer not readable (BSE PDF host blocked from this sandbox), so the size relative to its order book is unknown. / Losers: none clear; defence electronics orders are typically nominated or tendered among a few players and the filing names no rival. / Catalyst: surprise - a routine order-win filing; no dated follow-up known - too thin to draft a thesis without the order value. / Thesis fit: none
 
-## 4. [6 HIGH] CoreWeave debt protection costs ease for fifth day; Nvidia CDS spread widens after S&P rating downgrade
+## 4. [6 HIGH] BSE, M&M, Hindalco: Ajit Mishra bullish on 2 stocks, turns bearish on 1
+
+- Time: 2026-12-24 08:07 IST
+- Source: Business Standard
+- Link: https://www.business-standard.com/markets/news/bse-m-m-hindalco-ajit-mishra-bullish-on-2-stocks-turns-bearish-on-1-126122400091_1.html
+- Matched symbols: HINDALCO, M&M
+- Keywords: none
+- Thesis match: none
+- Score: 6
+- Alert id: 50ca5d3bbaa4
+- Second-order candidates: 
+
+## 5. [6 HIGH] ITC, Exide Industries, HUL: Jatin Gedia sees upside in these 3 stocks
+
+- Time: 2026-12-24 07:45 IST
+- Source: Business Standard
+- Link: https://www.business-standard.com/markets/news/itc-exide-industries-hul-jatin-gedia-sees-upside-in-these-3-stocks-126122400082_1.html
+- Matched symbols: HINDUNILVR, ITC
+- Keywords: none
+- Thesis match: none
+- Score: 6
+- Alert id: ecc56d94a193
+- Second-order candidates: 
+
+## 6. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO as on December 23, 2026 is Rs. 13.7862.
+
+- Time: 2026-12-24 07:00 IST
+- Source: NSE announcements
+- Link: 
+- Matched symbols: RELIANCE
+- Keywords: results
+- Thesis match: none
+- Score: 6
+- Alert id: a74056f4da45
+- Second-order candidates: 
+
+## 7. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO as on December 23, 2026 is Rs. 39.7834.
+
+- Time: 2026-12-24 07:00 IST
+- Source: NSE announcements
+- Link: 
+- Matched symbols: RELIANCE
+- Keywords: results
+- Thesis match: none
+- Score: 6
+- Alert id: d51d13748c02
+- Second-order candidates: 
+
+## 8. [6 HIGH] CoreWeave debt protection costs ease for fifth day; Nvidia CDS spread widens after S&P rating downgrade
 
 - Time: 2026-12-23 13:47 IST
 - Source: Moneycontrol
@@ -53,7 +101,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 5bb6cc5b142f
 - Second-order candidates: Winner: CoreWeave (CRWV) credit, as its CDS cost eases for a fifth day, so refinancing risk on its GPU-backed debt is fading; headline not opened (sandbox blocks the host), read from the scanner text only. / Losers: Nvidia (NVDA) as its credit spread widens after the S&P downgrade, which raises its financing cost for vendor-financing of customers like CoreWeave; no clear Indian-listed loser, since Indian AI-capex exposure (e.g. data-centre builders) is indirect. / Catalyst: surprise - an S&P rating action; no scheduled event ahead that a position could be taken before. / Thesis fit: none (US names are outside the thesis sleeve's scope; no draft)
 
-## 5. [6 HIGH] Sensex today | Stock Market Live: Sensex trades flat, Nifty touches 25,400; Tech Mahindra, IndiGo lead losers
+## 9. [6 HIGH] Sensex today | Stock Market Live: Sensex trades flat, Nifty touches 25,400; Tech Mahindra, IndiGo lead losers
 
 - Time: 2026-12-23 12:55 IST
 - Source: BusinessLine
@@ -65,7 +113,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: c9cffe3a321e
 - Second-order candidates: False match: intraday market live blog (round-up), same article series as [18fc7a354996] and [09aa014725df]; IndiGo's weakness is the crude-above-$90 story already noted under [b8cf8038098f].
 
-## 6. [6 HIGH] Sensex today | Stock Market Live: Sensex down 300 pts, Nifty slips below 25,400; Tech Mahindra, IndiGo lead losers
+## 10. [6 HIGH] Sensex today | Stock Market Live: Sensex down 300 pts, Nifty slips below 25,400; Tech Mahindra, IndiGo lead losers
 
 - Time: 2026-12-23 11:34 IST
 - Source: BusinessLine
@@ -77,7 +125,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 09aa014725df
 - Second-order candidates: False match: an intraday market live blog (round-up), same series as [18fc7a354996]; no single company event.
 
-## 7. [6 HIGH] Larsen & Toubro Limited: Acquisition (including agreement to acquire)
+## 11. [6 HIGH] Larsen & Toubro Limited: Acquisition (including agreement to acquire)
 
 - Time: 2026-12-23 11:09 IST
 - Source: NSE announcements
@@ -89,7 +137,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 264f7addaa91
 - Second-order candidates: Winner: unclear; the filing text could not be opened from this sandbox (NSE archive host blocked), so the target and size are unknown. Likely a bolt-on for L&T's own business, not a re-rating event. / Losers: none clear. / Catalyst: surprise - a Reg 30 acquisition filing; no dated follow-up known. Re-check the XML for target and consideration before any thesis. / Thesis fit: none
 
-## 8. [6 HIGH] L&T Technology Services Ltd: Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation
+## 12. [6 HIGH] L&T Technology Services Ltd: Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation
 
 - Time: 2026-12-23 11:02 IST
 - Source: BSE announcements
@@ -101,7 +149,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: b538fb638df0
 - Second-order candidates: 
 
-## 9. [6 HIGH] L&T Technology Services Limited: Board Meeting to be held on 19-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .
+## 13. [6 HIGH] L&T Technology Services Limited: Board Meeting to be held on 19-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .
 
 - Time: 2026-12-23 10:48 IST
 - Source: NSE announcements
@@ -113,7 +161,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 09206a067c54
 - Second-order candidates: Winner: none clear; these are date intimations, an investor-meet notice and a trading-window closure, not news. Matched symbol LT is the parent; the subject is LTTS (a separate listed company). / Losers: none clear. / Catalyst: scheduled - LTTS Q3 results on 19 Jan 2027, 27 days ahead (the trading window closure is the routine pre-results blackout); too far out to draft a catalyst thesis. / Thesis fit: none
 
-## 10. [6 HIGH] L&T Technology Services Limited: the details of Earnings Call for Q3 FY27 scheduled to be held on January 19, 2027 at 18:15 Hours IST.
+## 14. [6 HIGH] L&T Technology Services Limited: the details of Earnings Call for Q3 FY27 scheduled to be held on January 19, 2027 at 18:15 Hours IST.
 
 - Time: 2026-12-23 10:42 IST
 - Source: NSE announcements
@@ -125,7 +173,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 8fbfee946a49
 - Second-order candidates: 
 
-## 11. [6 HIGH] L&T Technology Services Ltd: Closure of Trading Window
+## 15. [6 HIGH] L&T Technology Services Ltd: Closure of Trading Window
 
 - Time: 2026-12-23 10:39 IST
 - Source: BSE announcements
@@ -135,52 +183,4 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 49ac355eebcd
-- Second-order candidates: 
-
-## 12. [6 HIGH] L&T Technology Services Ltd: Board Meeting Intimation for Consideration And Approval Of Unaudited Standalone And Consolidated Financial Results For The Quarter And Nine Months Ending December 31, 2026.
-
-- Time: 2026-12-23 10:18 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/484f2cb3-0ca2-4e7c-a7a6-de0f5d3a61d5.pdf
-- Matched symbols: LT
-- Keywords: results
-- Thesis match: none
-- Score: 6
-- Alert id: effa78d11184
-- Second-order candidates: 
-
-## 13. [6 HIGH] Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence, L&T Technology, and others on December 23?
-
-- Time: 2026-12-23 09:58 IST
-- Source: Moneycontrol
-- Link: https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html
-- Matched symbols: TITAN, LT
-- Keywords: none
-- Thesis match: none
-- Score: 6
-- Alert id: 0d651438742a
-- Second-order candidates: False match: a daily round-up of technical trade ideas; TITAN and LT are only names in a list, there is no single company event.
-
-## 14. [6 HIGH] Sensex today | Stock Market Live: Sensex trades flat, Nifty above 25,450; Tech Mahindra, IndiGo lead losers
-
-- Time: 2026-12-23 09:47 IST
-- Source: BusinessLine
-- Link: https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-23rd-december-2026/article71846269.ece
-- Matched symbols: TECHM, INDIGO
-- Keywords: none
-- Thesis match: none
-- Score: 6
-- Alert id: 18fc7a354996
-- Second-order candidates: False match: an intraday market live blog (round-up); IndiGo's weakness is the crude-above-$90 story already noted under [b8cf8038098f].
-
-## 15. [5] Tata Consultancy Services Limited: Record date for the purpose of third interim Dividend is 16-Jan-2027.
-
-- Time: 2026-12-23 16:49 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/TCS_CORPCS_23122026164217_PriorIntimation_december2026.pdf
-- Matched symbols: TCS
-- Keywords: dividend
-- Thesis match: none
-- Score: 5
-- Alert id: 16fdf43550a7
 - Second-order candidates: 
