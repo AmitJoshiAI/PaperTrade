@@ -1,6 +1,6 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-12-24 11:47 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via nse_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
+Generated 2026-12-24 13:47 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
 Quotes: 54 symbols checked, 1 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
@@ -29,7 +29,31 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 63b382103b4b
 - Second-order candidates: Winner: BEL, adds to its defence electronics order book; order size and customer not readable (BSE PDF host blocked from this sandbox), so the size relative to its order book is unknown. / Losers: none clear; defence electronics orders are typically nominated or tendered among a few players and the filing names no rival. / Catalyst: surprise - a routine order-win filing; no dated follow-up known - too thin to draft a thesis without the order value. / Thesis fit: none
 
-## 3. [6 HIGH] Emkay’s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside potential
+## 3. [6 HIGH] Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate hike fears
+
+- Time: 2026-12-24 13:47 IST
+- Source: Moneycontrol
+- Link: https://www.moneycontrol.com/news/business/markets/nifty-auto-falls-over-1-bosch-plunges-11-bharat-forge-m-m-maruti-suzuki-slide-amid-us-fed-rate-hike-fears-14110799.html
+- Matched symbols: MARUTI, M&M
+- Keywords: none
+- Thesis match: none
+- Score: 6
+- Alert id: c604be25847b
+- Second-order candidates: 
+
+## 4. [6 HIGH] Tata Steel Limited: Update-Acquisition/Scheme/Sale/Disposal-XBRL
+
+- Time: 2026-12-24 11:50 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_234_WebXMLFile_20261224_115058257.xml
+- Matched symbols: TATASTEEL
+- Keywords: M&A
+- Thesis match: none
+- Score: 6
+- Alert id: be6987452c13
+- Second-order candidates: 
+
+## 5. [6 HIGH] Emkay’s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside potential
 
 - Time: 2026-12-24 09:59 IST
 - Source: ET Markets
@@ -39,9 +63,9 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 4a72b11a2a3c
-- Second-order candidates: 
+- Second-order candidates: Winner: none specific - broker year-ahead round-up of 11 picks (HDFC Bank, Adani Ports named); a view, not a business event / Losers: none clear / Catalyst: surprise - broker research note, no dated trigger; likely partly priced in / Thesis fit: none
 
-## 4. [6 HIGH] BSE, M&M, Hindalco: Ajit Mishra bullish on 2 stocks, turns bearish on 1
+## 6. [6 HIGH] BSE, M&M, Hindalco: Ajit Mishra bullish on 2 stocks, turns bearish on 1
 
 - Time: 2026-12-24 08:07 IST
 - Source: Business Standard
@@ -53,7 +77,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 50ca5d3bbaa4
 - Second-order candidates: False match: analyst stock-picks round-up with no company event behind it.
 
-## 5. [6 HIGH] ITC, Exide Industries, HUL: Jatin Gedia sees upside in these 3 stocks
+## 7. [6 HIGH] ITC, Exide Industries, HUL: Jatin Gedia sees upside in these 3 stocks
 
 - Time: 2026-12-24 07:45 IST
 - Source: Business Standard
@@ -65,7 +89,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: ecc56d94a193
 - Second-order candidates: False match: analyst technical-picks round-up with no company event behind it.
 
-## 6. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO as on December 23, 2026 is Rs. 13.7862.
+## 8. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO as on December 23, 2026 is Rs. 13.7862.
 
 - Time: 2026-12-24 07:00 IST
 - Source: NSE announcements
@@ -77,7 +101,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: a74056f4da45
 - Second-order candidates: False match: routine mutual fund NAV publication, not a business event for any listed company.
 
-## 7. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO as on December 23, 2026 is Rs. 39.7834.
+## 9. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO as on December 23, 2026 is Rs. 39.7834.
 
 - Time: 2026-12-24 07:00 IST
 - Source: NSE announcements
@@ -89,7 +113,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: d51d13748c02
 - Second-order candidates: False match: routine mutual fund NAV publication, not a business event for any listed company.
 
-## 8. [6 HIGH] CoreWeave debt protection costs ease for fifth day; Nvidia CDS spread widens after S&P rating downgrade
+## 10. [6 HIGH] CoreWeave debt protection costs ease for fifth day; Nvidia CDS spread widens after S&P rating downgrade
 
 - Time: 2026-12-23 13:47 IST
 - Source: Moneycontrol
@@ -101,19 +125,19 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 5bb6cc5b142f
 - Second-order candidates: Winner: CoreWeave (CRWV) credit, as its CDS cost eases for a fifth day, so refinancing risk on its GPU-backed debt is fading; headline not opened (sandbox blocks the host), read from the scanner text only. / Losers: Nvidia (NVDA) as its credit spread widens after the S&P downgrade, which raises its financing cost for vendor-financing of customers like CoreWeave; no clear Indian-listed loser, since Indian AI-capex exposure (e.g. data-centre builders) is indirect. / Catalyst: surprise - an S&P rating action; no scheduled event ahead that a position could be taken before. / Thesis fit: none (US names are outside the thesis sleeve's scope; no draft)
 
-## 9. [6 HIGH] Sensex today | Stock Market Live: Sensex trades flat, Nifty touches 25,400; Tech Mahindra, IndiGo lead losers
+## 11. [5] Kotak Nifty Bank ETF: the Net Asset Value (per unit) of Kotak Mahindra MF - Kotak Banking ETF - Dividend Payout Option as on December 23, 2026 is Rs. 65.4415.
 
-- Time: 2026-12-23 12:55 IST
-- Source: BusinessLine
-- Link: https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-23rd-december-2026/article71846269.ece
-- Matched symbols: TECHM, INDIGO
-- Keywords: none
+- Time: 2026-12-24 12:47 IST
+- Source: NSE announcements
+- Link: 
+- Matched symbols: KOTAKBANK
+- Keywords: dividend
 - Thesis match: none
-- Score: 6
-- Alert id: c9cffe3a321e
-- Second-order candidates: False match: intraday market live blog (round-up), same article series as [18fc7a354996] and [09aa014725df]; IndiGo's weakness is the crude-above-$90 story already noted under [b8cf8038098f].
+- Score: 5
+- Alert id: fe83682bf6e7
+- Second-order candidates: 
 
-## 10. [5] UAE investors exit Trump-linked crypto stake ahead of Democrat takeover
+## 12. [5] UAE investors exit Trump-linked crypto stake ahead of Democrat takeover
 
 - Time: 2026-12-24 11:08 IST
 - Source: Business Standard
@@ -125,7 +149,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 507ab1798775
 - Second-order candidates: 
 
-## 11. [5] Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’
+## 13. [5] Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’
 
 - Time: 2026-12-24 03:07 IST
 - Source: CNBC top news
@@ -137,7 +161,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 7b27ad6c8742
 - Second-order candidates: 
 
-## 12. [5] Sebi's revised SME IPO norms to reshape listing choices, improve access
+## 14. [5] Sebi's revised SME IPO norms to reshape listing choices, improve access
 
 - Time: 2026-12-23 17:48 IST
 - Source: Business Standard
@@ -149,7 +173,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 4e88b06703bc
 - Second-order candidates: 
 
-## 13. [5] AI enters its voice era as OpenAI, Anthropic and Meta vie to win users
+## 15. [5] AI enters its voice era as OpenAI, Anthropic and Meta vie to win users
 
 - Time: 2026-12-23 17:30 IST
 - Source: CNBC top news
@@ -159,28 +183,4 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 5
 - Alert id: 4508b11ba68f
-- Second-order candidates: 
-
-## 14. [5] Tata Consultancy Services Limited: Record date for the purpose of third interim Dividend is 16-Jan-2027.
-
-- Time: 2026-12-23 16:49 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/TCS_CORPCS_23122026164217_PriorIntimation_december2026.pdf
-- Matched symbols: TCS
-- Keywords: dividend
-- Thesis match: none
-- Score: 5
-- Alert id: 16fdf43550a7
-- Second-order candidates: 
-
-## 15. [5] Tata Consultancy Services Ltd: Corporate Action-Board to consider Dividend
-
-- Time: 2026-12-23 16:44 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/3eada9b3-eb29-46b5-bd72-0c50d392fb30.pdf
-- Matched symbols: TCS
-- Keywords: dividend
-- Thesis match: none
-- Score: 5
-- Alert id: 18cbab2c995c
 - Second-order candidates: 
