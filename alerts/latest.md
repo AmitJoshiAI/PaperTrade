@@ -1,6 +1,6 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-12-25 12:53 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
+Generated 2026-12-25 16:30 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
 Quotes: 54 symbols checked, 0 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
@@ -15,7 +15,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: b46ae79bc527
-- Second-order candidates: 
+- Second-order candidates: False match: routine daily NAV publication of a mutual fund interval-fund plan, not a company event.
 
 ## 2. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO as on December 24, 2026 is Rs. 13.7872.
 
@@ -27,7 +27,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: ac2e010bee62
-- Second-order candidates: 
+- Second-order candidates: False match: routine daily NAV publication of a mutual fund interval-fund plan, not a company event.
 
 ## 3. [6 HIGH] Mahogany Singapore sells ₹186-crore stake in TVS Supply Chain Solutions through bulk deal
 
@@ -39,7 +39,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 73595648b85b
-- Second-order candidates: 
+- Second-order candidates: Winner: none clear - a shareholder exit through the market; the buyer is not named in the headline, and it is a supply overhang removed rather than a business gain. / Losers: none clear - a stake sale by an existing investor changes the free float, not the operating position of competitors. / Catalyst: surprise - bulk-deal disclosure with no dated follow-up; the size (about Rs 186 cr) is small and likely already priced in by the time the exchange data appears. / Thesis fit: none
 
 ## 4. [6 HIGH] Siti Networks Ltd: Un-Audited Financial Results For The Third Quarter Of Financial Year 2025-26 And Nine Months Ended On December 31, 2025,
 
@@ -53,67 +53,43 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 15038e52673e
 - Second-order candidates: Winner: none clear - routine results filing from a small, distressed cable operator; no new fact in the headline. / Losers: none clear / Catalyst: scheduled - quarterly results filing, already due; no price-relevant surprise visible from the headline. / Thesis fit: none
 
-## 5. [6 HIGH] NTPC Green Energy Ltd: Closure of Trading Window
+## 5. [5] Vertis Infrastructure Trust files IPO papers for 21.48-crore-unit OFS; eyes conversion into public InvIT
 
-- Time: 2026-12-24 16:20 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/33d7c4dc-978b-4429-ac1b-15291702b91b.pdf
-- Matched symbols: NTPC
-- Keywords: results
-- Thesis match: none
-- Score: 6
-- Alert id: fef5814cf203
-- Second-order candidates: False match: routine insider-trading-code notice ahead of results, not a news event; the "results" keyword is the only trigger.
-
-## 6. [6 HIGH] Asian Paints Limited: This is to inform that SEBI vide its Circular dated 30th January 2026, has decided to open a special window for a period of one year from 5th February 2026 to 4th February 2027 to facilitate transfer and dematerialisation of physical shares of the Company. Pursuant to the said Circular, please find attached copies of notice given to the investors of the Company.
-
-- Time: 2026-12-24 16:09 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/ASIANPAINT_24122026160748_SEIntimationSigned.pdf
-- Matched symbols: ASIANPAINT
-- Keywords: SEBI
-- Thesis match: none
-- Score: 6
-- Alert id: 65ae103e1f38
-- Second-order candidates: False match: generic compliance notice on the SEBI window for transfer and dematerialisation of physical shares; no business impact.
-
-## 7. [6 HIGH] Asian Paints Ltd: Announcement under Regulation 30 (LODR)-Newspaper Publication
-
-- Time: 2026-12-24 16:05 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/5cf24fbb-d096-48f1-b528-895430504a6e.pdf
-- Matched symbols: ASIANPAINT
-- Keywords: SEBI
-- Thesis match: none
-- Score: 6
-- Alert id: 078481bf87aa
-- Second-order candidates: False match: newspaper copy of a routine disclosure; no new information.
-
-## 8. [6 HIGH] Sensex today | Stock Market Live: Sensex drops about 800 pts, Nifty slips below 25,300; Tech Mahindra, BEL lead losers
-
-- Time: 2026-12-24 15:27 IST
-- Source: BusinessLine
-- Link: https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-24th-december-2026/article71849509.ece
-- Matched symbols: TECHM, BEL
-- Keywords: none
-- Thesis match: none
-- Score: 6
-- Alert id: 41efdd9f2c62
-- Second-order candidates: Winner: none clear - index-level selloff (US rate-hike fears, per same-day Moneycontrol auto note), not a company event. / Losers: none clear - round-up, losers named by index weight rather than a shared mechanism. / Catalyst: surprise - global rates repricing; no scheduled trigger identified. / Thesis fit: none
-
-## 9. [6 HIGH] Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate hike fears
-
-- Time: 2026-12-24 13:47 IST
+- Time: 2026-12-25 16:30 IST
 - Source: Moneycontrol
-- Link: https://www.moneycontrol.com/news/business/markets/nifty-auto-falls-over-1-bosch-plunges-11-bharat-forge-m-m-maruti-suzuki-slide-amid-us-fed-rate-hike-fears-14110799.html
-- Matched symbols: MARUTI, M&M
-- Keywords: none
+- Link: https://www.moneycontrol.com/news/business/ipo/kkr-backed-vertis-infrastructure-trust-files-ipo-papers-for-21-48-crore-unit-ofs-eyes-conversion-into-public-invit-14111368.html
+- Matched symbols: none
+- Keywords: IPO, stake sale
 - Thesis match: none
-- Score: 6
-- Alert id: c604be25847b
-- Second-order candidates: Winner: none clear - a sector-wide risk-off move; higher-rate fears hit auto-loan affordability and valuation multiples rather than favouring a specific company / Losers: Bosch (BOSCHLTD) fell far more than the sector (11%), which points to a stock-specific trigger on top of the macro move (cause not readable from the scanner text; headline not opened, sandbox blocks the host); rate-sensitive financed-vehicle names (MARUTI, M&M) carry the beta / Catalyst: surprise - Fed rate-hike talk; the next scheduled checks are December auto sales (1-Jan) and the next FOMC meeting - a macro read, not a company event / Thesis fit: none
+- Score: 5
+- Alert id: e91e7b2649a9
+- Second-order candidates: 
 
-## 10. [5] Dhvija Finance Ltd: Disclosure Pursuant To Regulation 7(2) Read With Regulation 6(2) Of SEBI (Prohibition Of Insider Trading) Regulation, 2015
+## 6. [5] Home First Finance Company India Ltd: Announcement Under Regulation 30 And 51 Of SEBI Listing Regulations - ESG Rating
+
+- Time: 2026-12-25 16:06 IST
+- Source: BSE announcements
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/64b0ad6a-a0eb-4cd9-8557-6f8cbd5f0cc6.pdf
+- Matched symbols: none
+- Keywords: listing, SEBI, rating
+- Thesis match: none
+- Score: 5
+- Alert id: 7c1a87800fd8
+- Second-order candidates: 
+
+## 7. [5] Asian Paints Ltd: Intimation Under Regulation 30 Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 ('Listing Regulation') - Imposition Of Fines & Penalty
+
+- Time: 2026-12-25 15:29 IST
+- Source: BSE announcements
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/96301986-76ee-422f-97d2-3967094a5508.pdf
+- Matched symbols: ASIANPAINT
+- Keywords: listing
+- Thesis match: none
+- Score: 5
+- Alert id: 71fa7e489ff6
+- Second-order candidates: 
+
+## 8. [5] Dhvija Finance Ltd: Disclosure Pursuant To Regulation 7(2) Read With Regulation 6(2) Of SEBI (Prohibition Of Insider Trading) Regulation, 2015
 
 - Time: 2026-12-24 16:47 IST
 - Source: BSE announcements
@@ -125,62 +101,86 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 64f01c23fe24
 - Second-order candidates: 
 
-## 11. [5] Bharat Rasayan Limited: Bharat Rasayan Limited has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011.
+## 9. [4] Cantabil Retail India Ltd: Received An Order From The Haryana State Pollution Control Board, Panchkula, Granting Suspension/Revocation Of The Earlier Closure Directions Issued For The Company''s Manufacturing Facility Located At Bahadurgarh, Haryana.
 
-- Time: 2026-12-24 16:24 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/team_bbodade_24122026151432_BHARATRAS1.pdf
+- Time: 2026-12-25 15:47 IST
+- Source: BSE announcements
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/c296df2a-c815-47f3-a325-caaf29f1c5bc.pdf
 - Matched symbols: none
-- Keywords: SEBI, M&A
+- Keywords: order win
 - Thesis match: none
-- Score: 5
-- Alert id: 4dded6389b77
+- Score: 4
+- Alert id: c28b7df4e0af
 - Second-order candidates: 
 
-## 12. [5] CoreWeave CDS spread widens 19 bps, snapping five-day decline; Oracle, Nvidia debt protection costs ease
+## 10. [4] Asian Paints Limited: Action(s) taken or orders passed (sub-para 20)
 
-- Time: 2026-12-24 16:21 IST
-- Source: Moneycontrol
-- Link: https://www.moneycontrol.com/news/business/markets/coreweave-cds-spread-widens-19-bps-snapping-five-day-decline-oracle-nvidia-debt-protection-costs-ease-14110881.html
-- Matched symbols: CRWV (moving today: CRWV)
+- Time: 2026-12-25 15:41 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/corporate/xbrl/AIATOP_288_WebXMLFile_20261225_154150556.xml
+- Matched symbols: ASIANPAINT
 - Keywords: none
 - Thesis match: none
-- Score: 5
-- Alert id: 62a67a353052
+- Score: 4
+- Alert id: 9ed7a5c6a505
 - Second-order candidates: 
 
-## 13. [5] Bharat Rasayan Limited: CENTUM FINANCE LIMITED has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011.
+## 11. [4] Utkarsh Small Finance Bank Ltd: Intimation Under Regulation 30 Of Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015
 
-- Time: 2026-12-24 16:17 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/team_bbodade_24122026151208_BHARATRAS.pdf
+- Time: 2026-12-25 15:36 IST
+- Source: BSE announcements
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/b393ffbc-0651-4e61-a7df-83f306677bb5.pdf
 - Matched symbols: none
-- Keywords: SEBI, M&A
+- Keywords: listing, SEBI
 - Thesis match: none
-- Score: 5
-- Alert id: 4c4f1a727697
+- Score: 4
+- Alert id: 3114d83fe71e
 - Second-order candidates: 
 
-## 14. [5] INOX India Limited: disclosure under SEBI Takeover Regulations
+## 12. [4] Go Digit General Insurance Ltd: Intimation Under Regulation 30 Of The SEBI Listing Regulations, 2015
 
-- Time: 2026-12-24 16:12 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/team_bbodade_24122026155609_INOXINDIA.pdf
+- Time: 2026-12-25 15:30 IST
+- Source: BSE announcements
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/6dc20ca2-d5fd-425d-8bd3-da6bed68574f.pdf
 - Matched symbols: none
-- Keywords: SEBI, M&A
+- Keywords: listing, SEBI
 - Thesis match: none
-- Score: 5
-- Alert id: 407b7ce1aa46
+- Score: 4
+- Alert id: bc7aa99d1d14
 - Second-order candidates: 
 
-## 15. [5] Megastar Foods Limited: Vikas Gupta has submitted to the Exchange a copy of Disclosures under Regulation 10(6)-Report to stock Exchange in respect of any acquisition made in reliance upon exemption provided for in regulation 10 of SEBI (SAST) Regulations, 2011.
+## 13. [4] Asian Paints Limited: An Order passed under Sections 73 and 122 of both, the Central Goods and Services Tax Act, 2017, Integrated Goods and Services Tax Act, 2017 and the corresponding provisions of the Punjab Goods and Services Tax Act, 2017 ( Acts ) for FY 2022-23 confirming demand of tax amounting to Rs. 4,79,19,948/- alongwith applicable interest and penalty of Rs. 47,91,995/-
 
-- Time: 2026-12-24 16:08 IST
+- Time: 2026-12-25 15:22 IST
 - Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/team_bbodade_24122026154338_MEGASTAR.pdf
-- Matched symbols: none
-- Keywords: SEBI, M&A
+- Link: https://nsearchives.nseindia.in/corporate/ASIANPAINT_25122026152138_Reg30IntimationPenaltyOrderSigned.pdf
+- Matched symbols: ASIANPAINT
+- Keywords: none
 - Thesis match: none
-- Score: 5
-- Alert id: 2c03c6ef3635
+- Score: 4
+- Alert id: 0b0e0c4e7429
+- Second-order candidates: 
+
+## 14. [4] Waaree Renewable Technologies Limited: Bagging/Receiving of orders/contracts (Sub-para 4-Para B)
+
+- Time: 2026-12-25 14:58 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_25069_WebXMLFile_20261225_145814857.xml
+- Matched symbols: WAAREEENER
+- Keywords: none
+- Thesis match: none
+- Score: 4
+- Alert id: 47a10703623f
+- Second-order candidates: 
+
+## 15. [4] Minda Corporation Ltd: Announcement under Regulation 30 (LODR)-Memorandum of Understanding /Agreements
+
+- Time: 2026-12-25 14:58 IST
+- Source: BSE announcements
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/c6ab8fe1-a4f1-4792-8353-53f1c5d7f42b.pdf
+- Matched symbols: none
+- Keywords: listing, SEBI
+- Thesis match: none
+- Score: 4
+- Alert id: b4e73198985f
 - Second-order candidates: 
