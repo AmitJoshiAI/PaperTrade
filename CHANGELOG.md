@@ -494,3 +494,16 @@ Zerodha opens within 5 bps on 20 trading days, phase 2 is not needed and the sub
   model-priced before the US open). No restatement. DEFERRED #26.
 - **Fortnight rule**: the only US-sleeve proposal since the FINRA fix (7 Nov).
 - **Revert if**: H.15 3-month bill yield falls below 3.9%.
+
+## PROPOSAL (2026-12-26) - US sleeve: FINRA TAF table 2027-2029 rows two years early (weekly strategist; not applied)
+
+Structural (wrong constant). `US_FINRA_TAF_BY_YEAR` in `papertrade/costs.py` holds 2027 (0.000232, 11.61, 0.00390),
+2028 (0.000240, 12.05, 0.00404), 2029 (0.000249, 12.50, 0.00420). FINRA's fee adjustment schedule
+(https://www.finra.org/rules-guidance/rule-filings/sr-finra-2024-019/fee-adjustment-schedule, fetched 26 Dec 2026)
+keeps $0.000195 per share, max $9.79 per trade, $0.00329 per contract for 2026, 2027 AND 2028; the step to
+0.000232 / 11.61 / 0.00390 comes on 1 Jan 2029, then 0.000240 / 12.05 / 0.00404 (2030) and 0.000249 / 12.50 /
+0.00420 (2031). Proposed: 2027 and 2028 -> (0.000195, 9.79, 0.00329); 2029 -> (0.000232, 11.61, 0.00390); add
+2030 (0.000240, 12.05, 0.00404) and 2031 (0.000249, 12.50, 0.00420). Expected effect: from 1 Jan 2027 US sells are
+charged about 16% less TAF than the code would charge (options $0.0006 per contract; at most $1.82 per capped
+share trade); cents on the SLV condor close (14 Jan). Nothing to restate (no 2027 trade yet) if done before the
+Mon 4 Jan run. Revert condition: a later FINRA filing that moves the 2027 rate. DEFERRED #35.
