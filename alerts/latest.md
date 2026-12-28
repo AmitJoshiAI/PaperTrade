@@ -1,6 +1,6 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-12-28 13:47 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
+Generated 2026-12-28 15:47 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
 Quotes: 54 symbols checked, 0 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
@@ -15,7 +15,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 64b64f4fd931
-- Second-order candidates: 
+- Second-order candidates: Winner: same event as [798a556b253b]; see that note. Orient Technologies gains full control of two associates. / Losers: none clear / Catalyst: surprise - board outcome already disclosed; no further dated trigger found. / Thesis fit: none
 
 ## 2. [6 HIGH] Orient Technologies Ltd: Announcement under Regulation 30 (LODR)-Acquisition
 
@@ -27,7 +27,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 4936c2e0e29f
-- Second-order candidates: 
+- Second-order candidates: Winner: same event as [798a556b253b]; see that note. / Losers: none clear / Catalyst: surprise - duplicate BSE filing of the same board outcome. / Thesis fit: none
 
 ## 3. [6 HIGH] Orient Technologies Limited: Outcome of Board Meeting held on December 28, 2026, have inter alia considered and approved: The proposed further acquisition of additional 29% equity stake each in Athena IT & Telecom Private Limited and AIT Internet Services Private Limited, existing associate companies of the Company.
 
@@ -39,7 +39,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 798a556b253b
-- Second-order candidates: 
+- Second-order candidates: Winner: Orient Technologies: raising stakes in two existing associates (likely moving them to subsidiaries, so their revenue consolidates); deal size and price are unread, the PDF host is blocked here. Same event as 4936c2e0e29f and 64b64f4fd931. / Losers: none clear (small-cap IT infrastructure integrator; no listed counterparty or competitor with a named mechanism) / Catalyst: surprise - board outcome filed today, no scheduled follow-up date known; completion timing unread. / Thesis fit: none
 
 ## 4. [6 HIGH] Mahindra Logistics Ltd: Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation
 
@@ -51,7 +51,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 7e1b82f18310
-- Second-order candidates: 
+- Second-order candidates: Winner: none, this is a scheduling notice only. Same event as 48020ea50e88. / Losers: none clear / Catalyst: scheduled - Q3 results and earnings call on 25 Jan 2027 (per the NSE filing), about four weeks out; too far ahead and no view on direction for a catalyst thesis. / Thesis fit: none
 
 ## 5. [6 HIGH] Mahindra Logistics Limited: In compliance with Regulation 30(6) read with Schedule III and other applicable provisions of the SEBI Listing Regulations, we hereby inform you that an earnings conference call for the unaudited Standalone and Consolidated Financial Results of the Company for the third quarter and nine months ended 31 December 2026, is scheduled to be held on 25 January 2027
 
@@ -63,7 +63,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 48020ea50e88
-- Second-order candidates: 
+- Second-order candidates: Winner: same event as [7e1b82f18310]; see that note. A dated Q3 results call, not a surprise. / Losers: none clear / Catalyst: scheduled - earnings call 25 January 2027; results date is the trigger, nothing to position for yet. / Thesis fit: none
 
 ## 6. [6 HIGH] Dr. Reddy's Laboratories Limited: The Exchange had sought clarification from Dr. Reddy's Laboratories Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was required to clarify the following: The response of the Company is enclosed.
 
@@ -75,7 +75,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: b071d633bbd1
-- Second-order candidates: 
+- Second-order candidates: Winner: none clear; likely a routine disclosure query, and the response text is unread (PDF host blocked here). / Losers: none clear / Catalyst: unknown - the filing alone gives no new event; a separate Moneycontrol item (score 5) mentions a CEO resignation with the stock up about 3%, not verified here and not enough for a thesis. / Thesis fit: none
 
 ## 7. [6 HIGH] Sensex Today | Stock Market Live: Sensex extends gains to over 300 pts, Nifty above 25,350; banks gain; ICICI Bank, Adani Ports lead recovery
 
@@ -149,38 +149,38 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 05f5ca72326e
 - Second-order candidates: 
 
-## 13. [4] Kotak Securities Limited: Confirmation of Redemption/Payment of Interest and Principal
+## 13. [4] Shriram Finance Ltd: Announcement under Regulation 30 (LODR)-Allotment
 
-- Time: 2026-12-28 13:38 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/content/debt/WDM/08081_28122026133702_Certificate_-_CP_redemption_-_ZI8.pdf
-- Matched symbols: KOTAKBANK
+- Time: 2026-12-28 15:45 IST
+- Source: BSE announcements
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/1bbf5ec1-9aee-4ea6-8a42-c6183b96d7e8.pdf
+- Matched symbols: SHRIRAMFIN
 - Keywords: none
 - Thesis match: none
 - Score: 4
-- Alert id: 1357bee8a7c6
+- Alert id: 240a80a8d889
 - Second-order candidates: 
 
-## 14. [4] Axis Bank Limited: Confirmation of Redemption/Payment of Interest and Principal
+## 14. [4] Meta Infotech Ltd: Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation
 
-- Time: 2026-12-28 13:37 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/content/debt/WDM/AXISBANK1_28122026133548_SEIntimation_FSeries4FinalSigned.pdf
-- Matched symbols: AXISBANK
+- Time: 2026-12-28 15:39 IST
+- Source: BSE announcements
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/b5d88d4d-6213-4747-9669-1dd236f8bf85.pdf
+- Matched symbols: META
 - Keywords: none
 - Thesis match: none
 - Score: 4
-- Alert id: 7c94cb3ad1e9
+- Alert id: d081fa0d45d8
 - Second-order candidates: 
 
-## 15. [4] Ceigall India Limited: a press release dated December 28, 2026, titled "Ceigall India receives shareholders' approval to raise Rs. 1,000 crore; secures approval for stake sale in two road SPV s as part of Capital Recycling Strategy".
+## 15. [4] Cyient DLM shares tumble 20%; hit lower circuit limit on Q3 FY27 revenue growth guidance cut
 
-- Time: 2026-12-28 13:10 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/ceigall_28122026130917_CEIGALLPRESSRELEASE.pdf
+- Time: 2026-12-28 15:28 IST
+- Source: BusinessLine
+- Link: https://www.thehindubusinessline.com/markets/stock-markets/cyient-dlm-shares-tumble-20-hit-lower-circuit-limit-on-q3-fy27-revenue-growth-guidance-cut/article71864522.ece
 - Matched symbols: none
-- Keywords: stake sale
+- Keywords: results, guidance
 - Thesis match: none
 - Score: 4
-- Alert id: 6ab98ab2ce11
+- Alert id: 1b36175a9a0f
 - Second-order candidates: 
