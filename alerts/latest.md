@@ -1,6 +1,6 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-12-28 15:47 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
+Generated 2026-12-28 17:47 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, Business Standard, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news.
 Quotes: 54 symbols checked, 0 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
@@ -113,7 +113,31 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: b001f42035ee
 - Second-order candidates: Winner: L&T (LT) if the release is an order win or new-business launch; content not verified, the BSE PDF host is blocked from this sandbox. / Losers: none clear (release text unread, so no mechanism can be named) / Catalyst: unknown - release unread, so cannot say whether it is scheduled or a surprise / Thesis fit: none
 
-## 10. [5] Dr Reddy's shares rise nearly 3% intraday; stock outlook remains bullish despite CEO's resignation
+## 10. [5] Race for Baazar Kolkata’s parent: TPG Capital enters exclusivity pact for majority stake buy at Rs 4,700-crore valuation
+
+- Time: 2026-12-28 17:47 IST
+- Source: Moneycontrol
+- Link: https://www.moneycontrol.com/news/business/markets/race-for-baazar-kolkata-s-parent-tpg-capital-enters-exclusivity-for-majority-stake-buy-at-rs-4-700-crore-valuation-14112544.html
+- Matched symbols: none
+- Keywords: stake sale, enters/launches business
+- Thesis match: none
+- Score: 5
+- Alert id: 35220e089848
+- Second-order candidates: 
+
+## 11. [5] SKF India (Industrial) Limited: This is to inform that the Company conducted the Postal Ballot through remote e-voting process, seeking approval of the Members for the resolutions as set out in the Notice of Postal Ballot ( Notice ) dated Monday, 23rd November 2026. In this regard, please find enclosed the following 1) Pursuant to Regulation 30 and 44(3) of the SEBI LODR, the Results of the Postal Ballot through remove e-voting on the aforesaid resolutions are enclosed in the prescribed format as Annexure - A. 2) Pursuant to Section 108 of the Companies Act, 2013 and Rule 20 (4) (xii) of the Companies (Management and Administration), Rules 2014, the Scrutinizer s Report dated Monday, 28th December 2026 on remote e-voting is enclosed herewith as an Annexure - B.
+
+- Time: 2026-12-28 17:14 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/corporate/SKFINDUS25_28122026171112_NSE.pdf
+- Matched symbols: none
+- Keywords: results, SEBI
+- Thesis match: none
+- Score: 5
+- Alert id: c214e7101ff3
+- Second-order candidates: 
+
+## 12. [5] Dr Reddy's shares rise nearly 3% intraday; stock outlook remains bullish despite CEO's resignation
 
 - Time: 2026-12-28 13:47 IST
 - Source: Moneycontrol
@@ -125,7 +149,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 594fc477a067
 - Second-order candidates: 
 
-## 11. [5] Kotak Nifty Bank ETF: the Net Asset Value (per unit) of Kotak Mahindra MF - Kotak Banking ETF - Dividend Payout Option as on December 24, 2026 is Rs. 65.4273.
+## 13. [5] Kotak Nifty Bank ETF: the Net Asset Value (per unit) of Kotak Mahindra MF - Kotak Banking ETF - Dividend Payout Option as on December 24, 2026 is Rs. 65.4273.
 
 - Time: 2026-12-28 12:02 IST
 - Source: NSE announcements
@@ -137,7 +161,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: f1776ed8dd43
 - Second-order candidates: 
 
-## 12. [5] Shriram Food Industry IPO: Why SBI Securities recommends avoiding the issue
+## 14. [5] Shriram Food Industry IPO: Why SBI Securities recommends avoiding the issue
 
 - Time: 2026-12-28 09:25 IST
 - Source: Business Standard
@@ -149,38 +173,14 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 05f5ca72326e
 - Second-order candidates: 
 
-## 13. [4] Shriram Finance Ltd: Announcement under Regulation 30 (LODR)-Allotment
+## 15. [4] Bharti Airtel Limited: Action(s) taken or orders passed (sub-para 20)
 
-- Time: 2026-12-28 15:45 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/1bbf5ec1-9aee-4ea6-8a42-c6183b96d7e8.pdf
-- Matched symbols: SHRIRAMFIN
+- Time: 2026-12-28 17:38 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/corporate/xbrl/AIATOP_2002_WebXMLFile_20261228_173823557.xml
+- Matched symbols: BHARTIARTL
 - Keywords: none
 - Thesis match: none
 - Score: 4
-- Alert id: 240a80a8d889
-- Second-order candidates: 
-
-## 14. [4] Meta Infotech Ltd: Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation
-
-- Time: 2026-12-28 15:39 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/b5d88d4d-6213-4747-9669-1dd236f8bf85.pdf
-- Matched symbols: META
-- Keywords: none
-- Thesis match: none
-- Score: 4
-- Alert id: d081fa0d45d8
-- Second-order candidates: 
-
-## 15. [4] Cyient DLM shares tumble 20%; hit lower circuit limit on Q3 FY27 revenue growth guidance cut
-
-- Time: 2026-12-28 15:28 IST
-- Source: BusinessLine
-- Link: https://www.thehindubusinessline.com/markets/stock-markets/cyient-dlm-shares-tumble-20-hit-lower-circuit-limit-on-q3-fy27-revenue-growth-guidance-cut/article71864522.ece
-- Matched symbols: none
-- Keywords: results, guidance
-- Thesis match: none
-- Score: 4
-- Alert id: 1b36175a9a0f
+- Alert id: de42f029fc4b
 - Second-order candidates: 
