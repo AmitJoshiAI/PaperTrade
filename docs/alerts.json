@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-29T17:01+05:30",
+ "generated_at": "2026-12-29T17:52+05:30",
  "feeds": [
   {
    "id": "nse",
    "name": "NSE announcements",
-   "ok": true,
-   "items": 1415,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "ParseError: unclosed token: line 1, column 621592",
    "optional": false,
-   "seconds": 0.2
+   "seconds": 0.9
   },
   {
    "id": "nse_results",
@@ -17,18 +17,18 @@
    "items": 3,
    "error": null,
    "optional": false,
-   "seconds": 0.1
+   "seconds": 0.5
   },
   {
    "id": "bse",
    "name": "BSE announcements",
    "ok": true,
-   "items": 99,
+   "items": 100,
    "error": null,
    "optional": false,
    "path": "cffi_api",
    "skipped": [],
-   "seconds": 1.2
+   "seconds": 1.5
   },
   {
    "id": "et_markets",
@@ -37,7 +37,7 @@
    "items": 50,
    "error": null,
    "optional": false,
-   "seconds": 0.1
+   "seconds": 0.3
   },
   {
    "id": "et_stocks",
@@ -46,7 +46,7 @@
    "items": 50,
    "error": null,
    "optional": false,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "id": "bs_markets",
@@ -55,7 +55,7 @@
    "items": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden",
    "optional": false,
-   "seconds": 1.9
+   "seconds": 1.6
   },
   {
    "id": "bl_markets",
@@ -77,7 +77,7 @@
    "skipped": [
     "curl_cffi RSS: ValueError: RSS stale (newest item 2024-04-23)"
    ],
-   "seconds": 1.8
+   "seconds": 1.0
   },
   {
    "id": "cnbc",
@@ -93,12 +93,534 @@
  "quotes_checked": 54,
  "movers": 1,
  "quotes_error": null,
- "new_alerts": 83,
+ "new_alerts": 26,
  "high_score": 6,
- "seconds": 4.1,
+ "seconds": 3.8,
  "theses": [],
  "watchlist_size": 54,
  "alerts": [
+  {
+   "id": "ae900373b8d2",
+   "kind": "news",
+   "time": null,
+   "source": "Moneycontrol",
+   "headline": "Transline Technologies IPO subscribed over 3x on Day 2; retail portion booked 2 times",
+   "summary": "The initial public offering (IPO) of Transline Technologies remained in strong demand on the second day of bidding, with the issue receiving 3.3 times subscription by 5:00 pm on December 29, according to NSE data.",
+   "link": "https://www.moneycontrol.com/news/business/ipo/transline-technologies-ipo-subscribed-over-2x-so-far-on-day-2-niis-lead-demand-14112975.html",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "IPO"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-29T17:52+05:30"
+  },
+  {
+   "id": "9e658a63e148",
+   "kind": "news",
+   "time": null,
+   "source": "Moneycontrol",
+   "headline": "Oswal Cables IPO fully subscribed on Day 2; retail portion booked nearly 2 times",
+   "summary": "The initial public offering (IPO) of Oswal Cables Limited continued to witness healthy investor interest on the second day of bidding, with the issue receiving 1.35 percent subscription by 5:00 pm on December 29, as per the NSE data.",
+   "link": "https://www.moneycontrol.com/news/business/ipo/oswal-cables-ipo-booked-75-so-far-on-day-2-retail-portion-fully-subscribed-14112900.html",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "IPO"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-29T17:52+05:30"
+  },
+  {
+   "id": "85c884fc8c48",
+   "kind": "news",
+   "time": "2026-12-29T17:51+05:30",
+   "source": "BSE announcements",
+   "headline": "Explicit Finance Ltd: Closure of Trading Window",
+   "summary": "Insider Trading / SAST. Dear Sir/Madam, Enclosed herewith is intimation of closure of trading window for the purpose of Financial results for the quarter and nine months ended December 31, 2026.",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3afe1e54-1769-4299-9a92-58ff31adc4e6.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-29T17:52+05:30"
+  },
+  {
+   "id": "74727796c5bc",
+   "kind": "news",
+   "time": "2026-12-29T17:46+05:30",
+   "source": "BSE announcements",
+   "headline": "Centrum Capital Ltd: Board Meeting Intimation for Intimation Under Regulation 29 Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+   "summary": "Board Meeting. Centrum Capital Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 05/02/2027 ,inter alia, to consider and approve Unaudited Financial Results ....",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/34cc9f69-79c8-4c2e-8f11-4e1d3818dc8a.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-29T17:52+05:30"
+  },
+  {
+   "id": "a8602e562dda",
+   "kind": "news",
+   "time": "2026-12-29T17:46+05:30",
+   "source": "BSE announcements",
+   "headline": "Chiraharit Ltd: Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)",
+   "summary": "Others. We wish to inform the Exchange that the Company has received a Purchase Order from Adani New Industries Limited for Supply, Installation, Testing and Commissioning (SITC) of Drain Piping ....",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9253aa6f-5018-478d-80dd-d2cb01deb675.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "order win"
+   ],
+   "moving": [],
+   "score": 4,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-29T17:52+05:30"
+  },
+  {
+   "id": "5784f70a7efe",
+   "kind": "news",
+   "time": "2026-12-29T17:44+05:30",
+   "source": "BSE announcements",
+   "headline": "Popular Vehicles and Services Ltd: Closure of Trading Window",
+   "summary": "Insider Trading / SAST. The trading window in dealing in the securities of the Company shall remain closed from Friday, 01st January, 2027 till 48 hours after the declartion of the un-audited financial results ....",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/63a29259-33ee-4495-b940-b4f9fbd2a1b4.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-29T17:52+05:30"
+  },
+  {
+   "id": "d6d31a016700",
+   "kind": "news",
+   "time": "2026-12-29T17:44+05:30",
+   "source": "BSE announcements",
+   "headline": "Gillette India Ltd: Board Meeting Intimation for Consideration And Approval Of Unaudited Financial Results For The Quarter Ended December 31, 2026",
+   "summary": "Board Meeting. Gillette India Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 29/01/2027 ,inter alia, to consider and approve Unaudited Financial Results ....",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/bac78a81-d8dc-43e1-810d-cb8328fe17bc.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-29T17:52+05:30"
+  },
+  {
+   "id": "68ed3f4978aa",
+   "kind": "news",
+   "time": "2026-12-29T17:43+05:30",
+   "source": "BSE announcements",
+   "headline": "Dhampur Bio Organics Ltd: Communication To The Shareholders Of The Company Regarding The Buy-Back Of Equity Shares",
+   "summary": "Company Update. Communication to the shareholders regarding the Buy-back of Equity Shares of the Company through open market route using stock exchange mechanism.",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/333f4e36-5740-4a98-8b56-c8f430d891e5.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "buyback"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-29T17:52+05:30"
+  },
+  {
+   "id": "8c0434292b27",
+   "kind": "news",
+   "time": "2026-12-29T17:42+05:30",
+   "source": "BSE announcements",
+   "headline": "Sudarshan Pharma Industries Ltd: Closure of Trading Window",
+   "summary": "Insider Trading / SAST. The Trading window of the company shall remain closed with effect from January 01, 2027 until the expiry of 48 hours after the declaration of the financial results for the quarter and nine ....",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/542a5875-c8b3-41d1-a6dc-9154a1f829ba.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-29T17:52+05:30"
+  },
+  {
+   "id": "15654c47343d",
+   "kind": "news",
+   "time": "2026-12-29T17:41+05:30",
+   "source": "BSE announcements",
+   "headline": "Harmony Capital Service Ltd: Closure of Trading Window",
+   "summary": "Insider Trading / SAST. Stock Exchange & Stakeholders are requested to take on record the intimation regarding closure of the trading window for the declaration of unaudited financial results for the quarter and ....",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/970c457d-d6a1-4191-ab20-9ce267986064.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-29T17:52+05:30"
+  },
+  {
+   "id": "f3cb264bf0d2",
+   "kind": "news",
+   "time": "2026-12-29T17:40+05:30",
+   "source": "BSE announcements",
+   "headline": "KPI Green Energy Ltd: Closure of Trading Window",
+   "summary": "Insider Trading / SAST. KPI Green Energy Limited submitted the intimation of closure of trading window from January 1, 2027 till 48 hours after the date of declaration of the Unaudited Financial Results for the ....",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/df35629e-68e8-4da4-9f9f-b911dc89ecf1.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-29T17:52+05:30"
+  },
+  {
+   "id": "e1317f83c61d",
+   "kind": "news",
+   "time": "2026-12-29T17:39+05:30",
+   "source": "BSE announcements",
+   "headline": "Afcons Infrastructure Ltd: Certificate Under Chapter XVII Of SEBI Master Circular No. SEBI/HO/DDHS/DDHS-Pod/P/CIR/2025/0000000137 Dated October 15, 2025",
+   "summary": "Company Update. Please find enclosed certificate under chapter XVII of SEBI Master Circular dated October 15, 2025 w.r.t redemption of Commercial Paper",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5643efa0-760f-4572-a928-d1973ca39b61.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "SEBI"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-29T17:52+05:30"
+  },
+  {
+   "id": "267d9f11220e",
+   "kind": "news",
+   "time": "2026-12-29T17:37+05:30",
+   "source": "BSE announcements",
+   "headline": "Gowra Leasing & Finance Ltd: Closure of Trading Window",
+   "summary": "Insider Trading / SAST. Trading Window will be closed from January 01, 2027 and shall be opened 48 hours after the declaration of Financial Results for the quarter ended December 31, 2026.",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ab237979-2520-4fc2-b64b-9cf7e84816c7.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-29T17:52+05:30"
+  },
+  {
+   "id": "39f5ef34cdf3",
+   "kind": "news",
+   "time": "2026-12-29T17:37+05:30",
+   "source": "BSE announcements",
+   "headline": "Panasonic Energy India Company Ltd-$: Closure of Trading Window",
+   "summary": "Insider Trading / SAST. Trading window for dealing in the shares of the company will remain closed for prevention of insider trading from July 01, 2027 till the 48 hours of declaration of unaudited financial result ....",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3e36bc15-9786-40e3-bff2-5134ff98cb4a.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-29T17:52+05:30"
+  },
+  {
+   "id": "50a0615a3838",
+   "kind": "news",
+   "time": "2026-12-29T17:35+05:30",
+   "source": "BSE announcements",
+   "headline": "Rentomojo Ltd: Closure of Trading Window",
+   "summary": "Insider Trading / SAST. Closure of Trading Window for Q3 Financial results",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/82030a0c-9faf-4408-9461-7591ade980bd.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-29T17:52+05:30"
+  },
+  {
+   "id": "15984b2eda39",
+   "kind": "news",
+   "time": "2026-12-29T17:34+05:30",
+   "source": "BSE announcements",
+   "headline": "Birla Cable Ltd: Announcement under Regulation 30 (LODR)-Credit Rating",
+   "summary": "Company Update. Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2025-Credit Ratings",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/86e55232-a470-4c0d-a63d-cd4421142b0f.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "rating"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-29T17:52+05:30"
+  },
+  {
+   "id": "43e5919da4ee",
+   "kind": "news",
+   "time": "2026-12-29T17:34+05:30",
+   "source": "BSE announcements",
+   "headline": "Sharda Cropchem Ltd: Closure of Trading Window",
+   "summary": "Insider Trading / SAST. This is to inform that the trading window will be closed from 1st January 2027 till 48 hours after the un-audited financial results are approved by the Board of Directors. The date of Board ....",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/28771581-3e3f-4ccf-86e1-869d8a17b620.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-29T17:52+05:30"
+  },
+  {
+   "id": "63c3a2fbb733",
+   "kind": "news",
+   "time": "2026-12-29T17:32+05:30",
+   "source": "BSE announcements",
+   "headline": "Kuwer Industries Ltd: Closure of Trading Window",
+   "summary": "Insider Trading / SAST. Intimation of closure of trading window commenced from January 1, 2027 and end 48 hours after the financial results of the Company for the quarter and nine months ended December 31, 2026 ....",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/358efb90-609b-46c5-9b8f-55f0968dd168.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-29T17:52+05:30"
+  },
+  {
+   "id": "2b2424c2e21a",
+   "kind": "news",
+   "time": "2026-12-29T17:32+05:30",
+   "source": "BSE announcements",
+   "headline": "Muthoot Microfin Ltd: Board Meeting Outcome for Outcome Of The Board Meeting Held On December 29, 2026",
+   "summary": "Others. Outcome Of The Board Meeting Held On December 29, 2026 - Disclosure Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 ('Listing Regulations')",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3ff3d445-4d5f-4be0-9361-91651d891e8c.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "listing"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-29T17:52+05:30"
+  },
+  {
+   "id": "b679eb213627",
+   "kind": "news",
+   "time": "2026-12-29T17:29+05:30",
+   "source": "BSE announcements",
+   "headline": "Adani Energy Solutions Ltd: Board Meeting Intimation for Consideration And Approval Of Unaudited Financial Results (Standalone And Consolidated) Of The Company For The Quarter And Nine Months Ended December 31, 2026",
+   "summary": "Board Meeting. Adani Energy Solutions Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 19/01/2027 ,inter alia, to consider and approve Unaudited Financial ....",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1c9559fe-99af-4806-835a-d4c852763ea4.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-29T17:52+05:30"
+  },
+  {
+   "id": "066dfb22cf05",
+   "kind": "news",
+   "time": "2026-12-29T17:28+05:30",
+   "source": "BSE announcements",
+   "headline": "Indosolar Ltd: Closure of Trading Window",
+   "summary": "Insider Trading / SAST. Trading Window Closure - standalone unaudited, financial results - quarter and nine months ended on December 31, 2026",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/088b814a-0b1d-494a-8bf6-b6ed2e16440f.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-29T17:52+05:30"
+  },
+  {
+   "id": "5b86b8f3c2cd",
+   "kind": "news",
+   "time": "2026-12-29T17:25+05:30",
+   "source": "BSE announcements",
+   "headline": "Foseco India Ltd: Announcement under Regulation 30 (LODR)-Updates on Acquisition",
+   "summary": "Company Update. Update on the extension of long stop date for completion of the acquisition",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/eff567fe-227a-494f-a8ab-8055dfc3f4f5.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "M&A"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-29T17:52+05:30"
+  },
+  {
+   "id": "290572685fd8",
+   "kind": "news",
+   "time": "2026-12-29T17:25+05:30",
+   "source": "BSE announcements",
+   "headline": "Supriya Lifescience Ltd: Announcement under Regulation 30 (LODR)-Daily Buy Back of equity shares",
+   "summary": "Corp Action. Enclosed is the report of Daily Buyback of Shares of the Company.",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3b11daa5-a470-462b-8439-d147a9526fc0.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "buyback"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-29T17:52+05:30"
+  },
+  {
+   "id": "90ddbc04203d",
+   "kind": "news",
+   "time": "2026-12-29T17:24+05:30",
+   "source": "BSE announcements",
+   "headline": "TVS Holdings Ltd: Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "summary": "Company Update. Intimation on the publication of advertisements in newspapers in pursuance of listing and trading approval for 93,06,76,784 6% Cumulative Non-Convertible Redeemable Preference Shares of INR 10 each",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/61eb3e03-3a04-4123-89ad-f4fdd5619c33.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "listing"
+   ],
+   "moving": [],
+   "score": 2,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-29T17:52+05:30"
+  },
+  {
+   "id": "f430eefb4ee3",
+   "kind": "news",
+   "time": "2026-12-29T17:24+05:30",
+   "source": "BSE announcements",
+   "headline": "Vikas Lifecare Ltd: Shareholder Meeting / Postal Ballot-Scrutinizer''s Report",
+   "summary": "AGM/EGM. Voting Result of 31st Annual General Meeting along with Scrutinizer's Report",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7cd39e39-be26-47ae-95b9-15cd92508193.pdf",
+   "symbols": [],
+   "symbol_keys": [],
+   "keywords": [
+    "results"
+   ],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-29T17:52+05:30"
+  },
+  {
+   "id": "2a7a92ccf96e",
+   "kind": "news",
+   "time": "2026-12-29T17:12+05:30",
+   "source": "CNBC top news",
+   "headline": "Amazon, Meta, Shopify: A look at some of Wall Street analysts' favorite stocks heading into 2027",
+   "summary": "Amazon, Meta, Navan and Shopify are among Wall Street analysts' top stock picks for 2027.",
+   "link": "https://www.cnbc.com/2026/12/29/2027-stock-picks-amazon-meta-navan-and-shopify.html",
+   "symbols": [
+    "META"
+   ],
+   "symbol_keys": [
+    "US:META"
+   ],
+   "keywords": [],
+   "moving": [],
+   "score": 3,
+   "high": false,
+   "theses": [],
+   "second_order_candidates": [],
+   "first_seen": "2026-12-29T17:52+05:30"
+  },
   {
    "id": "ee7de2646fad",
    "kind": "news",
@@ -2656,557 +3178,6 @@
    ],
    "symbol_keys": [
     "ASIANPAINT"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-29T14:47+05:30"
-  },
-  {
-   "id": "bf26fa9b2a88",
-   "kind": "news",
-   "time": "2026-12-29T13:37+05:30",
-   "source": "NSE announcements",
-   "headline": "Bafna Pharmaceuticals Limited: Acquisition of to be incorporated companies",
-   "summary": "BAFNA PHARMACEUTICALS LIMITED has informed the Exchange regarding Acquisition of to be incorporated companies |SUBJECT: Acquisition of 'to be incorporated companies'-XBRL",
-   "link": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_17773_WebXMLFile_20261229_133756335.xml",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "M&A"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-29T14:47+05:30"
-  },
-  {
-   "id": "5f18d04cb473",
-   "kind": "news",
-   "time": "2026-12-29T13:34+05:30",
-   "source": "NSE announcements",
-   "headline": "Shreyas Fabtech Limited: Board Meeting to be held on 02-Jan-2027 to consider and approve the Half Yearly Unaudited Financial results of the Company for the period ended September 2026 and Other business.",
-   "summary": "Shreyas Fabtech Limited has informed the Exchange about Board Meeting to be held on 02-Jan-2027 to consider and approve the Half Yearly Unaudited Financial results of the Company for the period ended September 2026 and Other business. |SUBJ",
-   "link": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_27060_WebXMLFile_20261229_133426570.xml",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-29T14:47+05:30"
-  },
-  {
-   "id": "66da1b3078c3",
-   "kind": "news",
-   "time": "2026-12-29T13:33+05:30",
-   "source": "NSE announcements",
-   "headline": "B.A.G. Convergence Limited: Proceedings of Postal Ballot. Further, the company has submitted the Exchange a copy of Srutinizers report along with voting results.",
-   "summary": "B.A.G. Convergence Limited has informed the Exchange regarding Proceedings of Postal Ballot. Further, the company has submitted the Exchange a copy of Srutinizers report along with voting results. |SUBJECT: Shareholders meeting",
-   "link": "https://nsearchives.nseindia.in/corporate/BAGCONVERGENCE_29122026133243_BCLEVOTINGPOSTALBALLOT29122026.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-29T14:47+05:30"
-  },
-  {
-   "id": "3bfc57ece6d4",
-   "kind": "news",
-   "time": "2026-12-29T13:01+05:30",
-   "source": "BusinessLine",
-   "headline": "IndiGo shares edge up amid weather disruption, tax order",
-   "summary": "Fog in Delhi forced several flight cancellations and delays on Tuesday morning, while IndiGo cautioned Dharamshala and Leh passengers about snow-related disruption",
-   "link": "https://www.thehindubusinessline.com/markets/stock-markets/indigo-shares-edge-up-amid-weather-disruption-tax-order/article71867848.ece",
-   "symbols": [
-    "INDIGO"
-   ],
-   "symbol_keys": [
-    "INDIGO"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-29T14:47+05:30"
-  },
-  {
-   "id": "37285da24458",
-   "kind": "news",
-   "time": "2026-12-29T12:55+05:30",
-   "source": "NSE announcements",
-   "headline": "PTC India Financial Services Limited: 'NSE vide their email dated 28th December 2026 had requested for machine readable Financial results for the period ended 31-Dec-2021. Thus, Machine readable financial results for the quarter ended 31-Dec-2021 are enclosed herewith'.",
-   "summary": "PTC India Financial Services Limited has informed the Exchange regarding 'NSE vide their email dated 28th December 2026 had requested for machine readable Financial results for the period ended 31-Dec-2021. Thus, Machine readable financial ",
-   "link": "https://nsearchives.nseindia.in/corporate/PFS_29122026125209_4thfeb2021.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-29T14:47+05:30"
-  },
-  {
-   "id": "3039f127ec90",
-   "kind": "news",
-   "time": "2026-12-29T12:53+05:30",
-   "source": "NSE announcements",
-   "headline": "Waaree Renewable Technologies Limited: Credit Rating",
-   "summary": "Waaree Renewable Technologies Limited has informed the Exchange about Credit Rating |SUBJECT: Credit Rating",
-   "link": "https://nsearchives.nseindia.in/corporate/WAAREERTL_29122026125337_Disclosure-s.pdf",
-   "symbols": [
-    "WAAREEENER"
-   ],
-   "symbol_keys": [
-    "WAAREEENER"
-   ],
-   "keywords": [
-    "rating"
-   ],
-   "moving": [],
-   "score": 5,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-29T14:47+05:30"
-  },
-  {
-   "id": "727d4bbc534d",
-   "kind": "news",
-   "time": "2026-12-29T12:52+05:30",
-   "source": "NSE announcements",
-   "headline": "Gyftr Limited: voting results.",
-   "summary": "Gyftr Limited has submitted the Exchange a copy Srutinizers report of Postal Ballot. Further, the company has informed the Exchange regarding voting results. |SUBJECT: Shareholders meeting",
-   "link": "https://nsearchives.nseindia.in/corporate/GYFTR_29122026125234_Voting_Results_and_scrutinizer_report.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-29T14:47+05:30"
-  },
-  {
-   "id": "2d41462c340d",
-   "kind": "news",
-   "time": "2026-12-29T12:49+05:30",
-   "source": "NSE announcements",
-   "headline": "Travelstack Tech Limited: Transcripts - earnings or quarterly calls",
-   "summary": "TRAVELSTACK TECH LIMITED has informed the Exchange about Transcripts - earnings or quarterly calls |SUBJECT: Analyst/Investor Meet Para A-XBRL",
-   "link": "https://nsearchives.nseindia.in/corporate/xbrl/SAIIM_27537_WebXMLFile_20261229_124920359.xml",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-29T14:47+05:30"
-  },
-  {
-   "id": "62a0371e42cc",
-   "kind": "news",
-   "time": "2026-12-29T12:30+05:30",
-   "source": "NSE announcements",
-   "headline": "JSW Dulux Limited: Pendency of Litigation(s)/dispute(s) - receipt of order from West Bengal GST Dept",
-   "summary": "JSW Dulux Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) - receipt of order from West Bengal GST Dept |SUBJECT: Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
-   "link": "https://nsearchives.nseindia.in/corporate/AKZOINDIA_29122026122928_Regulation30Disclosure-Update_29Dec2026_West_Bengal.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "order win"
-   ],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-29T14:47+05:30"
-  },
-  {
-   "id": "cc7ce3bbeea1",
-   "kind": "news",
-   "time": "2026-12-29T12:30+05:30",
-   "source": "BusinessLine",
-   "headline": "FarEye IPO: Microsoft-backed delivery software firm files draft papers with SEBI",
-   "summary": "The Noida-based company serves customers across 64 countries and processed more than 1.95 billion delivery transactions during FY26",
-   "link": "https://www.thehindubusinessline.com/markets/fareye-ipo-microsoft-backed-delivery-software-firm-files-draft-papers-with-sebi/article71867788.ece",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "IPO",
-    "SEBI"
-   ],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-29T14:47+05:30"
-  },
-  {
-   "id": "e01859288c89",
-   "kind": "news",
-   "time": "2026-12-29T12:28+05:30",
-   "source": "NSE announcements",
-   "headline": "JSW Dulux Limited: Pendency of Litigation(s)/dispute(s) - receipt order from Odisha GST Dept.",
-   "summary": "JSW Dulux Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) - receipt order from Odisha GST Dept. |SUBJECT: Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
-   "link": "https://nsearchives.nseindia.in/corporate/AKZOINDIA_29122026122734_Regulation30Disclosure-Update_29Dec2026_Odisha.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "order win"
-   ],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-29T14:47+05:30"
-  },
-  {
-   "id": "f611b3217ce1",
-   "kind": "news",
-   "time": "2026-12-29T12:28+05:30",
-   "source": "NSE announcements",
-   "headline": "Ugro Capital Limited: a press release dated December 29, 2026, titled \"UGRO Capital and The Policy Exchange launch CLIP to help families revive lapsed life insurance policies\".",
-   "summary": "Ugro Capital Limited has informed the Exchange regarding a press release dated December 29, 2026, titled \"UGRO Capital and The Policy Exchange launch CLIP to help families revive lapsed life insurance policies\". |SUBJECT: Press Release",
-   "link": "https://nsearchives.nseindia.in/corporate/UGROCAP_29122026122701_PressRelease.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "enters/launches business"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-29T14:47+05:30"
-  },
-  {
-   "id": "22aaea9b4311",
-   "kind": "news",
-   "time": "2026-12-29T12:26+05:30",
-   "source": "BusinessLine",
-   "headline": "HDFC Bank falls, annual streak at risk",
-   "summary": "The stock opened higher at ₹861.40 and touched ₹862.80 before slipping to a low of ₹850.60. About 93.72 lakh shares worth ₹803.49 crore had been traded",
-   "link": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-falls-annual-streak-at-risk/article71867749.ece",
-   "symbols": [
-    "HDFCBANK"
-   ],
-   "symbol_keys": [
-    "HDFCBANK"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-29T14:47+05:30"
-  },
-  {
-   "id": "a1dff5ad9e61",
-   "kind": "news",
-   "time": "2026-12-29T12:22+05:30",
-   "source": "NSE announcements",
-   "headline": "Shriram Finance Limited: Closure of Trading Window",
-   "summary": "Shriram Finance Limited has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
-   "link": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_1464_WebXMLFile_20261229_122226350.xml",
-   "symbols": [
-    "SHRIRAMFIN"
-   ],
-   "symbol_keys": [
-    "SHRIRAMFIN"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-29T14:47+05:30"
-  },
-  {
-   "id": "73a478aeb22a",
-   "kind": "news",
-   "time": "2026-12-29T12:19+05:30",
-   "source": "NSE announcements",
-   "headline": "Shriram Finance Limited: Trading Window",
-   "summary": "Trading Window |SUBJECT: Trading Window",
-   "link": "https://nsearchives.nseindia.in/content/debt/WDM/Mathew_29122026121846_BSENSETradingWindowClosureDec26.pdf",
-   "symbols": [
-    "SHRIRAMFIN"
-   ],
-   "symbol_keys": [
-    "SHRIRAMFIN"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-29T14:47+05:30"
-  },
-  {
-   "id": "000451320388",
-   "kind": "news",
-   "time": "2026-12-29T12:16+05:30",
-   "source": "NSE announcements",
-   "headline": "Shriram Finance Limited: the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-   "summary": "Shriram Finance Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-   "link": "https://nsearchives.nseindia.in/corporate/Mathew_29122026121458_BSENSETradingWindowClosureDec26.pdf",
-   "symbols": [
-    "SHRIRAMFIN"
-   ],
-   "symbol_keys": [
-    "SHRIRAMFIN"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-29T14:47+05:30"
-  },
-  {
-   "id": "7e1ebe58e62d",
-   "kind": "news",
-   "time": "2026-12-29T12:15+05:30",
-   "source": "NSE announcements",
-   "headline": "Mahindra & Mahindra Financial Services Limited: Allotment of Securities",
-   "summary": "Allotment of Securities |SUBJECT: Allotment of Securities",
-   "link": "https://nsearchives.nseindia.in/content/debt/WDM/M_MFIN_29122026121525_20261229-SEs_Intimationsigned.pdf",
-   "symbols": [
-    "M&M"
-   ],
-   "symbol_keys": [
-    "M&M"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-29T14:47+05:30"
-  },
-  {
-   "id": "0b9a36d01af7",
-   "kind": "news",
-   "time": "2026-12-29T12:15+05:30",
-   "source": "NSE announcements",
-   "headline": "Tamilnadu PetroProducts Limited: voting results.",
-   "summary": "Tamilnadu PetroProducts Limited has submitted the Exchange a copy Srutinizers report of Postal Ballot. Further, the company has informed the Exchange regarding voting results. |SUBJECT: Shareholders meeting",
-   "link": "https://nsearchives.nseindia.in/corporate/TPLSECTL_29122026121004_PostalBallotDec2026votingresults.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-29T14:47+05:30"
-  },
-  {
-   "id": "b6d76aceecb8",
-   "kind": "news",
-   "time": "2026-12-29T12:12+05:30",
-   "source": "NSE announcements",
-   "headline": "Mahindra & Mahindra Financial Services Limited: allotment of NCDs.",
-   "summary": "Mahindra & Mahindra Financial Services Limited has informed the Exchange regarding allotment of NCDs. |SUBJECT: Allotment of Securities",
-   "link": "https://nsearchives.nseindia.in/corporate/M_MFIN_29122026121043_20261229-SEs_Intimationsigned.pdf",
-   "symbols": [
-    "M&M"
-   ],
-   "symbol_keys": [
-    "M&M"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-29T14:47+05:30"
-  },
-  {
-   "id": "36044aeb7ff3",
-   "kind": "news",
-   "time": "2026-12-29T12:02+05:30",
-   "source": "NSE announcements",
-   "headline": "Travelstack Tech Limited: Transcript of the earnings call, conducted on December 22, 2026, in relation to the unaudited financial results of the Company for the quarter and half year ended September 30, 2026",
-   "summary": "Transcript of the earnings call, conducted on December 22, 2026, in relation to the unaudited financial results of the Company for the quarter and half year ended September 30, 2026 |SUBJECT: Analysts/Institutional Investor Meet/Con. Call U",
-   "link": "https://nsearchives.nseindia.in/corporate/TRAVELSTACKIPO_29122026120123_TravelPlus-Earnings-Dec22-2026p.pdf",
-   "symbols": [],
-   "symbol_keys": [],
-   "keywords": [
-    "results"
-   ],
-   "moving": [],
-   "score": 3,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-29T14:47+05:30"
-  },
-  {
-   "id": "1c32d050dcf0",
-   "kind": "news",
-   "time": "2026-12-29T12:02+05:30",
-   "source": "NSE announcements",
-   "headline": "Kotak Mahindra Mutual Fund - Kotak Nifty Next 50 ETF: the Net Asset Value (per unit) of Kotak Mahindra Mutual Fund - Kotak Nifty Next 50 ETF as on December 28, 2026 is Rs. 72.404.",
-   "summary": "NEXT50ETF : Kotak Mahindra Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Kotak Mahindra Mutual Fund - Kotak Nifty Next 50 ETF as on December 28, 2026 is Rs. 72.404. |SUBJECT: Declaration o",
-   "link": "",
-   "symbols": [
-    "KOTAKBANK"
-   ],
-   "symbol_keys": [
-    "KOTAKBANK"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-29T14:47+05:30"
-  },
-  {
-   "id": "3bc760833161",
-   "kind": "news",
-   "time": "2026-12-29T12:02+05:30",
-   "source": "NSE announcements",
-   "headline": "Kotak Mahindra Mutual Fund - Kotak Silver ETF: the Net Asset Value (per unit) of Kotak Mahindra Mutual Fund - Kotak Silver ETF as on December 28, 2026 is Rs. 14.1631.",
-   "summary": "SILVER1 : Kotak Mahindra Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Kotak Mahindra Mutual Fund - Kotak Silver ETF as on December 28, 2026 is Rs. 14.1631. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [
-    "KOTAKBANK"
-   ],
-   "symbol_keys": [
-    "KOTAKBANK"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-29T14:47+05:30"
-  },
-  {
-   "id": "54a320e0f9f4",
-   "kind": "news",
-   "time": "2026-12-29T12:02+05:30",
-   "source": "NSE announcements",
-   "headline": "Kotak Mahindra Mutual Fund - Kotak Nifty Chemicals ETF: the Net Asset Value (per unit) of Kotak Mahindra Mutual Fund - Kotak Nifty Chemicals ETF as on December 28, 2026 is Rs. 28.884.",
-   "summary": "CHEMICAL : Kotak Mahindra Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Kotak Mahindra Mutual Fund - Kotak Nifty Chemicals ETF as on December 28, 2026 is Rs. 28.884. |SUBJECT: Declaration ",
-   "link": "",
-   "symbols": [
-    "KOTAKBANK"
-   ],
-   "symbol_keys": [
-    "KOTAKBANK"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-29T14:47+05:30"
-  },
-  {
-   "id": "1bc3b84d0bd3",
-   "kind": "news",
-   "time": "2026-12-29T12:02+05:30",
-   "source": "NSE announcements",
-   "headline": "Kotak Nifty PSU Bank ETF: the Net Asset Value (per unit) of Kotak Mahindra Mutual Fund as on December 28, 2026 is Rs. 92.6083.",
-   "summary": "PSUBANK : Kotak Mahindra Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Kotak Mahindra Mutual Fund as on December 28, 2026 is Rs. 92.6083. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [
-    "KOTAKBANK"
-   ],
-   "symbol_keys": [
-    "KOTAKBANK"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-29T14:47+05:30"
-  },
-  {
-   "id": "7176a3c91674",
-   "kind": "news",
-   "time": "2026-12-29T12:02+05:30",
-   "source": "NSE announcements",
-   "headline": "Kotak Mutual Fund - Gold Exchange Traded Fund: the Net Asset Value (per unit) of Kotak Mutual Fund - Gold Exchange Traded Fund as on December 28, 2026 is Rs. 103.3638.",
-   "summary": "GOLD1 : Kotak Mahindra Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Kotak Mutual Fund - Gold Exchange Traded Fund as on December 28, 2026 is Rs. 103.3638. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [
-    "KOTAKBANK"
-   ],
-   "symbol_keys": [
-    "KOTAKBANK"
-   ],
-   "keywords": [],
-   "moving": [],
-   "score": 4,
-   "high": false,
-   "theses": [],
-   "second_order_candidates": [],
-   "first_seen": "2026-12-29T14:47+05:30"
-  },
-  {
-   "id": "fc5b5b543083",
-   "kind": "news",
-   "time": "2026-12-29T12:02+05:30",
-   "source": "NSE announcements",
-   "headline": "Kotak Nifty 50 ETF: the Net Asset Value (per unit) of Kotak Mahindra Mutual Fund-Kotak Nifty ETF as on December 28, 2026 is Rs. 282.3187.",
-   "summary": "NIFTY1 : Kotak Mahindra Asset Management Company Limited has informed the Exchange that the Net Asset Value (per unit) of Kotak Mahindra Mutual Fund-Kotak Nifty ETF as on December 28, 2026 is Rs. 282.3187. |SUBJECT: Declaration of NAV",
-   "link": "",
-   "symbols": [
-    "KOTAKBANK"
-   ],
-   "symbol_keys": [
-    "KOTAKBANK"
    ],
    "keywords": [],
    "moving": [],
