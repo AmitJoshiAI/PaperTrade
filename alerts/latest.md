@@ -1,6 +1,6 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-12-30 16:40 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news. Failed: Business Standard (HTTPError: HTTP Error 403: Forbidden).
+Generated 2026-12-30 17:17 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news. Failed: Business Standard (HTTPError: HTTP Error 403: Forbidden).
 Quotes: 54 symbols checked, 2 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
@@ -137,31 +137,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 145df9063220
 - Second-order candidates: False match: routine daily NAV publication of a mutual fund interval scheme; not a company catalyst (same series noted earlier under other ids). / False match: routine mutual fund NAV publication, not a Reliance Industries event.
 
-## 12. [6 HIGH] Allcargo Global Ltd: Shareholder Meeting / Postal Ballot-Outcome of Postal Ballot
-
-- Time: 2026-12-29 16:58 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/ea701b7e-7a5b-40f2-8c2b-979a954f65f9.pdf
-- Matched symbols: none
-- Keywords: results, listing, SEBI
-- Thesis match: none
-- Score: 6
-- Alert id: 54af27b8ad51
-- Second-order candidates: Winner: none clear - procedural voting outcome; resolutions unread (PDF host blocked here), keyword "results" is a false trigger for a vote tally. / Losers: none clear / Catalyst: unknown - procedural, no dated event. / Thesis fit: none
-
-## 13. [6 HIGH] InterGlobe Aviation Ltd: Disclosure Under Regulation 30 Of SEBI LODR Regulations
-
-- Time: 2026-12-29 16:55 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/78ed4dee-c703-4359-a6db-d8c30c9059bb.pdf
-- Matched symbols: INDIGO
-- Keywords: SEBI
-- Thesis match: none
-- Score: 6
-- Alert id: 49b6f50cf173
-- Second-order candidates: Winner: none clear - generic Reg 30 disclosure; subject unread (PDF host blocked here), keyword match is only "SEBI". / Losers: none clear / Catalyst: unknown - no news found; content of the disclosure not verified. / Thesis fit: none
-
-## 14. [5] Sensex today | Stock Market Live: Sensex ends 635 pts down at 81,546, Nifty closes at 25,078; BSE, Shriram Finance lose most
+## 12. [5] Sensex today | Stock Market Live: Sensex ends 635 pts down at 81,546, Nifty closes at 25,078; BSE, Shriram Finance lose most
 
 - Time: 2026-12-30 16:20 IST
 - Source: BusinessLine
@@ -173,7 +149,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 72a2f8b47266
 - Second-order candidates: 
 
-## 15. [5] Kotak Nifty Bank ETF: the Net Asset Value (per unit) of Kotak Mahindra MF - Kotak Banking ETF - Dividend Payout Option as on December 29, 2026 is Rs. 65.294.
+## 13. [5] Kotak Nifty Bank ETF: the Net Asset Value (per unit) of Kotak Mahindra MF - Kotak Banking ETF - Dividend Payout Option as on December 29, 2026 is Rs. 65.294.
 
 - Time: 2026-12-30 12:48 IST
 - Source: NSE announcements
@@ -183,4 +159,28 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 5
 - Alert id: a7007962170b
+- Second-order candidates: 
+
+## 14. [5] Physicswallah shares jump 5% as edtech firm announces to acquire 65.85% stake in SmartSchool Education
+
+- Time: 2026-12-30 10:53 IST
+- Source: Moneycontrol
+- Link: https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVi1KQVFrVUZ0ZmlkeWNSWTNHcUx5bHBIQjk3YklkdnFtanZnbHNmZEQwRHUydFV6QnJQdTM1M1o1Zms0c3QxRmZUTmhyWmczR0tsaWdQS01PRFVybTRQZHNiOFFBMkNNU000bHBvZU5fX045aFY0VmlnakdEdC11eU1idncyZnZVcG4xSEdNNk9xVHJ5MjlzSnl3TUhUdHR5LXNnMmRRMGRESzJ0Y3dYODJpZHdUTzZnOFFpQi1obmZBZTJfQnBialNvRFpmbnNmR3VSVVAzcmNfUWFaS3NJWWZvWWNrbWl6SmZjMzFxcWdTSi1jcEgzdNIB_gFBVV95cUxOZE9pZm8zcnhKWk1IVEhGeV9HREktYzJhSDgwU0pzVFNfVFFrLUpibVBINTZ0RzFUVnRnRGxDQWpOSGRoSHZEbkhlbUx2a3JfaDBDMjBGaVpfNkcyYk1OcDc0MzZqaEhsMk10U3hyMnFSR0lXdUNFZld4TVRTWHUzSkxDSllzeXlnbHRsRkVrYWRNTkt4ZFdLTlRla2Y5WkpSOU44bjdoMUpMOXd4dktTTkV0bXJnamRYX2h5OTVjOFl4cXVyU3lOQWIwVm1LUzdIeGV0ZUprc05TMWY0U0hvNzRjV0l2ZnNwS0NZeWNyTHRWZ2NiQ2EzX0dfVVQxQQ?oc=5
+- Matched symbols: none
+- Keywords: stake sale, M&A
+- Thesis match: none
+- Score: 5
+- Alert id: 328b522bea5f
+- Second-order candidates: 
+
+## 15. [4] JSW Steel Limited: Allotment of Securities
+
+- Time: 2026-12-30 17:15 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_2266_WebXMLFile_20261230_171555068.xml
+- Matched symbols: JSWSTEEL
+- Keywords: none
+- Thesis match: none
+- Score: 4
+- Alert id: 53ae31c9efd0
 - Second-order candidates: 
