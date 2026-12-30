@@ -1,7 +1,7 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-12-29 17:52 IST. High score = 6+. Feeds OK: NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news. Failed: NSE announcements (ParseError: unclosed token: line 1, column 621592); Business Standard (HTTPError: HTTP Error 403: Forbidden).
-Quotes: 54 symbols checked, 1 moving.
+Generated 2026-12-30 09:52 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via nse_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news. Failed: Business Standard (HTTPError: HTTP Error 403: Forbidden).
+Quotes: 54 symbols checked, 0 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
 
@@ -17,31 +17,43 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: c25412816978
 - Second-order candidates: Winner: same event as [a1bd01cc2691]; see that note. / Losers: none clear / Catalyst: surprise - third filing of the same Rs 532 Crore order (BSE order-intimation form, 10:23 IST). / Thesis fit: none
 
-## 2. [7 HIGH] SPML Infra Limited: a press release dated December 29, 2026, titled "SPML Infra Limited secures Rs. 532 Crore order from Power Grid Corporation of India Limited".
+## 2. [6 HIGH] Stocks in focus: Dixon, SBI, Info Edge, ONGC, Waaree Energies, Som Distilleries and others
 
-- Time: 2026-12-29 08:10 IST
+- Time: 2026-12-30 07:41 IST
+- Source: BusinessLine
+- Link: https://www.thehindubusinessline.com/markets/stocks-in-focus-dixon-sbi-info-edge-ongc-waaree-energies-som-distilleries-and-others/article71871126.ece
+- Matched symbols: WAAREEENER, ONGC, SBIN
+- Keywords: none
+- Thesis match: none
+- Score: 6
+- Alert id: c9e29263f38d
+- Second-order candidates: 
+
+## 3. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO as on December 29, 2026 is Rs. 13.7997.
+
+- Time: 2026-12-30 07:00 IST
 - Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/SPMLINFRA_29122026081038_Press_Release.pdf
-- Matched symbols: POWERGRID
-- Keywords: order win
+- Link: 
+- Matched symbols: RELIANCE
+- Keywords: results
 - Thesis match: none
-- Score: 7
-- Alert id: a1bd01cc2691
-- Second-order candidates: Winner: SPML Infra (small-cap EPC): order adds roughly a year of revenue visibility for a small order book; Power Grid is the customer (capex spend, not a beneficiary). Order terms and execution period unread, the PDF host is blocked here. / Losers: none clear (competing transmission-line EPC bidders lost this tender, but none is named in the release) / Catalyst: surprise - order announcement filed 08:10 IST; no further dated trigger known. / Thesis fit: none
+- Score: 6
+- Alert id: a2710d50aadf
+- Second-order candidates: 
 
-## 3. [7 HIGH] SPML Infra Ltd: Announcement under Regulation 30 (LODR)-Press Release / Media Release
+## 4. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO as on December 29, 2026 is Rs. 39.8225.
 
-- Time: 2026-12-29 08:05 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/e07224f1-5058-4b5c-9dd7-96ee4554fc48.pdf
-- Matched symbols: POWERGRID
-- Keywords: order win
+- Time: 2026-12-30 07:00 IST
+- Source: NSE announcements
+- Link: 
+- Matched symbols: RELIANCE
+- Keywords: results
 - Thesis match: none
-- Score: 7
-- Alert id: 6315c5073c7d
-- Second-order candidates: Winner: same event as [a1bd01cc2691]; see that note. / Losers: none clear / Catalyst: surprise - duplicate BSE filing of the same order. / Thesis fit: none
+- Score: 6
+- Alert id: 145df9063220
+- Second-order candidates: 
 
-## 4. [6 HIGH] Allcargo Global Ltd: Shareholder Meeting / Postal Ballot-Outcome of Postal Ballot
+## 5. [6 HIGH] Allcargo Global Ltd: Shareholder Meeting / Postal Ballot-Outcome of Postal Ballot
 
 - Time: 2026-12-29 16:58 IST
 - Source: BSE announcements
@@ -53,7 +65,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 54af27b8ad51
 - Second-order candidates: 
 
-## 5. [6 HIGH] InterGlobe Aviation Ltd: Disclosure Under Regulation 30 Of SEBI LODR Regulations
+## 6. [6 HIGH] InterGlobe Aviation Ltd: Disclosure Under Regulation 30 Of SEBI LODR Regulations
 
 - Time: 2026-12-29 16:55 IST
 - Source: BSE announcements
@@ -65,7 +77,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 49b6f50cf173
 - Second-order candidates: 
 
-## 6. [6 HIGH] Tata Motors Limited: voting results.
+## 7. [6 HIGH] Tata Motors Limited: voting results.
 
 - Time: 2026-12-29 15:24 IST
 - Source: NSE announcements
@@ -77,7 +89,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: eeb9cbafb656
 - Second-order candidates: 
 
-## 7. [6 HIGH] Tata Motors Passenger Vehicles Ltd: Shareholder Meeting / Postal Ballot-Outcome of Postal Ballot
+## 8. [6 HIGH] Tata Motors Passenger Vehicles Ltd: Shareholder Meeting / Postal Ballot-Outcome of Postal Ballot
 
 - Time: 2026-12-29 14:32 IST
 - Source: BSE announcements
@@ -89,7 +101,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: f1565aa31da1
 - Second-order candidates: Winner: none clear - routine shareholder-resolution filing; the resolutions themselves are unread (PDF host blocked here). / Losers: none clear / Catalyst: unknown - no dated trigger; postal-ballot results are a procedural disclosure, not a surprise. / Thesis fit: none
 
-## 8. [6 HIGH] Tata Motors Passenger Vehicles Ltd: Shareholder Meeting / Postal Ballot-Scrutinizer"s Report
+## 9. [6 HIGH] Tata Motors Passenger Vehicles Ltd: Shareholder Meeting / Postal Ballot-Scrutinizer"s Report
 
 - Time: 2026-12-29 14:25 IST
 - Source: BSE announcements
@@ -101,7 +113,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 0bb80bce6768
 - Second-order candidates: Winner: none clear - companion filing to the postal-ballot outcome (same ballot). / Losers: none clear / Catalyst: unknown - procedural attachment to the voting result above. / Thesis fit: none
 
-## 9. [6 HIGH] Tata Motors Passenger Vehicles Limited: voting results.
+## 10. [6 HIGH] Tata Motors Passenger Vehicles Limited: voting results.
 
 - Time: 2026-12-29 14:15 IST
 - Source: NSE announcements
@@ -113,7 +125,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: d3e0ea217509
 - Second-order candidates: Winner: none clear - same postal ballot reported on NSE; keyword match "results" is a false trigger for a vote tally, not earnings. / Losers: none clear / Catalyst: unknown - procedural; no dated event. / Thesis fit: none
 
-## 10. [6 HIGH] JSW Steel Limited: Board Meeting to be held on 29-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .
+## 11. [6 HIGH] JSW Steel Limited: Board Meeting to be held on 29-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .
 
 - Time: 2026-12-29 11:28 IST
 - Source: NSE announcements
@@ -125,7 +137,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: c523aaeee36b
 - Second-order candidates: Winner: none specific; routine results-date intimation, no new information on earnings. / Losers: none clear / Catalyst: scheduled - Q3 results on 29-Jan-2027, a month away; too far ahead and no view on direction to take a position before it. / Thesis fit: none
 
-## 11. [6 HIGH] JSW Steel Ltd: Board Meeting Intimation for To Consider, Inter Alia, The Un-Audited Standalone & Consolidated Financial Results For The Quarter And Nine Months Ended December 31, 2026.
+## 12. [6 HIGH] JSW Steel Ltd: Board Meeting Intimation for To Consider, Inter Alia, The Un-Audited Standalone & Consolidated Financial Results For The Quarter And Nine Months Ended December 31, 2026.
 
 - Time: 2026-12-29 10:51 IST
 - Source: BSE announcements
@@ -137,7 +149,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 3196153ecdf7
 - Second-order candidates: Winner: same event as [c523aaeee36b]; see that note. / Losers: none clear / Catalyst: scheduled - duplicate BSE filing of the same 29-Jan-2027 results date. / Thesis fit: none
 
-## 12. [6 HIGH] BEL, Eicher among 38 Nifty 500 stocks on 6-yr winning run; Pidilite hits 15
+## 13. [6 HIGH] BEL, Eicher among 38 Nifty 500 stocks on 6-yr winning run; Pidilite hits 15
 
 - Time: 2026-12-29 10:49 IST
 - Source: Business Standard
@@ -149,38 +161,26 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 920d042418f4
 - Second-order candidates: False match: round-up article on multi-year price streaks, no single company event or mechanism.
 
-## 13. [6 HIGH] Trade Spotlight: How should you trade Kotak Mahindra Bank, Allied Blenders, Bajaj Healthcare, PNB Housing Finance, HCL Tech, and others on December 29?
+## 14. [5] Golkonda Aluminium Extrusions Ltd-$: Closure of Trading Window
 
-- Time: 2026-12-29 09:46 IST
-- Source: Moneycontrol
-- Link: https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-kotak-mahindra-bank-allied-blenders-bajaj-healthcare-pnb-housing-finance-hcl-tech-and-others-on-december-29-14112770.html
-- Matched symbols: KOTAKBANK, HCLTECH
-- Keywords: none
+- Time: 2026-12-29 16:36 IST
+- Source: BSE announcements
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/4204ba1d-0117-4eee-ae20-c66ba8d8aae7.pdf
+- Matched symbols: none
+- Keywords: results, SEBI
 - Thesis match: none
-- Score: 6
-- Alert id: c83de31f923b
-- Second-order candidates: False match: daily round-up of stock-to-watch picks, no single event; the POWERGRID-style symbol matches (KOTAKBANK, HCLTECH) come from the list of names.
-
-## 14. [6 HIGH] Stock Market Highlights: Sensex settles 337 pts lower post CAS, Nifty below 25,250; Maruti, Cipla drop 2% each
-
-- Time: 2026-12-29 07:03 IST
-- Source: ET Markets
-- Link: https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-ola-electric-share-price-29-december-2026/liveblog/137125332.cms
-- Matched symbols: MARUTI, CIPLA
-- Keywords: none
-- Thesis match: none
-- Score: 6
-- Alert id: 50feef337688
+- Score: 5
+- Alert id: 6fd48aa0cbe1
 - Second-order candidates: 
 
-## 15. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO as on December 28, 2026 is Rs. 39.8162.
+## 15. [5] Waaree Renewable Technologies Limited: Credit Rating
 
-- Time: 2026-12-29 07:00 IST
+- Time: 2026-12-29 12:53 IST
 - Source: NSE announcements
-- Link: 
-- Matched symbols: RELIANCE
-- Keywords: results
+- Link: https://nsearchives.nseindia.in/corporate/WAAREERTL_29122026125337_Disclosure-s.pdf
+- Matched symbols: WAAREEENER
+- Keywords: rating
 - Thesis match: none
-- Score: 6
-- Alert id: 6ca0917f4191
-- Second-order candidates: False match: routine mutual fund NAV notice from Reliance Mutual Fund (the "results" keyword is a NAV figure); unrelated to Reliance Industries.
+- Score: 5
+- Alert id: 3039f127ec90
+- Second-order candidates: 
