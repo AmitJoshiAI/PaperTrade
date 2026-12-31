@@ -1,7 +1,7 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-12-31 11:47 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news. Failed: Business Standard (HTTPError: HTTP Error 403: Forbidden).
-Quotes: 54 symbols checked, 3 moving.
+Generated 2026-12-31 13:46 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news. Failed: Business Standard (HTTPError: HTTP Error 403: Forbidden).
+Quotes: 54 symbols checked, 1 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
 
@@ -15,7 +15,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 7
 - Alert id: 308b050aec02
-- Second-order candidates: 
+- Second-order candidates: Winner: Hindustan Copper (NSE: HINDCOPPER) and Hindalco (NSE: HINDALCO): higher copper realisations on mined and refined output lift margins directly; Hindalco also owns Birla Copper smelting. / Losers: Copper-heavy cable and wire makers (NSE: POLYCAB, KEI, FINOLEXCAB, HAVELLS) because input costs rise faster than they can reprice fixed-price contracts; Indian copper-tube and electrical-equipment makers lose spread the same way. / Catalyst: surprise - new US tariff announcement moved copper prices; follow-through depends on whether the tariff is formalised and on LME/COMEX price spread persisting. / Thesis fit: none (price move already largely in; the scanner marks a price alert plus headline, no clear entry before a dated event)
 
 ## 2. [6 HIGH] Top FMCG stocks to buy for 2027: ITC, HUL, Godrej Consumer among analysts' picks
 
@@ -27,7 +27,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 6
 - Alert id: 7bd8d4de996e
-- Second-order candidates: 
+- Second-order candidates: False match: year-end analyst round-up of stock picks, no company-specific event or mechanism.
 
 ## 3. [6 HIGH] Raymond Ltd: Announcement under Regulation 30 (LODR)-Acquisition
 
@@ -113,55 +113,43 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 72d94cfb3291
 - Second-order candidates: Winner: Innomet Advanced Materials - order worth about Rs 28.8 crore awarded by Advanced Weapons and Equipment India (Gun & Shell Factory, Cossipore) through a GeM bid on 30-Dec; adds defence revenue visibility for a small advanced-materials maker. Symbol not matched by the scanner and not on the watchlist. / Losers: none clear - a single GeM competitive award; the losing bidders are not named in the filing. / Catalyst: surprise - Reg 30 order intimation the same day as the contract; execution timeline and margins are not in the headline. / Thesis fit: none
 
-## 10. [6 HIGH] Tata Motors PV and TCS among 6 Tata group stocks that fell over 20% in 2026. How many do you own?
+## 10. [5] NTPC Limited: Environmental, Social and Governance (ESG) rating by NSE Sustainability Ratings & Analytics Limited
 
-- Time: 2026-12-30 13:25 IST
-- Source: ET Markets
-- Link: https://economictimes.indiatimes.com/markets/stocks/news/tata-motors-pv-and-tcs-among-6-tata-group-stocks-that-fell-over-20-in-2026-how-many-do-you-own/slideshow/137164791.cms
-- Matched symbols: TMPV, TCS
-- Keywords: none
-- Thesis match: none
-- Score: 6
-- Alert id: 13af6d5278aa
-- Second-order candidates: False match: year-to-date performance slideshow (round-up), not a new event on TMPV or TCS.
-
-## 11. [6 HIGH] Waaree Energies Limited: Arrangements (Sub-para 2-Para B)
-
-- Time: 2026-12-30 12:31 IST
+- Time: 2026-12-31 12:36 IST
 - Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_20023_WebXMLFile_20261230_123119692.xml
-- Matched symbols: WAAREEENER (moving today: WAAREEENER)
-- Keywords: none
+- Link: https://nsearchives.nseindia.in/corporate/NTPC_31122026123326_31122026_Credit_Rating_NSE.pdf
+- Matched symbols: NTPC
+- Keywords: rating
 - Thesis match: none
-- Score: 6
-- Alert id: 2e397f81dd9c
-- Second-order candidates: Winner: unclear - an "arrangement" filing (scheme/restructuring type) usually simplifies group structure for Waaree (NSE: WAAREEENER); terms are unread (filing XML host blocked here), so the mechanism is not confirmed. / Losers: none clear - counterparty and any minority holders of the affected unit are not named in the headline. / Catalyst: surprise - same-day pair of Reg 30 filings (this and the sale/disposal of a unit/subsidiary, [fc0d704066eb]) alongside a price move; the stock's move is likely tied to this pair. / Thesis fit: none (not drafted: terms unread, would be a coin flip)
+- Score: 5
+- Alert id: 7eb68502085b
+- Second-order candidates: 
 
-## 12. [6 HIGH] Waaree Energies Limited: Sale or disposal of unit(s)/division(s)/subsidiary
+## 11. [5] NTPC Ltd: Intimation Of Environmental, Social And Governance (ESG) Rating By NSE Sustainability Ratings & Analytics Limited
 
-- Time: 2026-12-30 12:29 IST
+- Time: 2026-12-31 12:36 IST
+- Source: BSE announcements
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/1aa9f94c-e2c7-4817-8653-884884947025.pdf
+- Matched symbols: NTPC
+- Keywords: rating
+- Thesis match: none
+- Score: 5
+- Alert id: d8cc0b7e037f
+- Second-order candidates: 
+
+## 12. [5] Kotak Nifty Bank ETF: the Net Asset Value (per unit) of Kotak Mahindra MF - Kotak Banking ETF - Dividend Payout Option as on December 30, 2026 is Rs. 65.0857.
+
+- Time: 2026-12-31 12:18 IST
 - Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_20023_WebXMLFile_20261230_122958389.xml
-- Matched symbols: WAAREEENER (moving today: WAAREEENER)
-- Keywords: none
+- Link: 
+- Matched symbols: KOTAKBANK
+- Keywords: dividend
 - Thesis match: none
-- Score: 6
-- Alert id: fc0d704066eb
-- Second-order candidates: Winner: same event as [2e397f81dd9c]; see that note. A disposal frees capital or exits a non-core unit if sold above book, but buyer and price are unread. / Losers: none clear - buyer not named in the headline. / Catalyst: surprise - paired restructuring filings on 30-Dec; any follow-up (shareholder or regulator approval date) is not yet known. / Thesis fit: none
+- Score: 5
+- Alert id: cccc7fb24632
+- Second-order candidates: 
 
-## 13. [6 HIGH] Honasa Consumer Limited: a press release dated December 30, 2026, titled "Honasa Consumer to Acquire Majority Stake in Fang Oral Increasing Shareholding to 51%".
-
-- Time: 2026-12-30 11:51 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/HONASA16_30122026115002_FangAcquisitionPressReleaseS.pdf
-- Matched symbols: none
-- Keywords: stake sale, M&A
-- Thesis match: none
-- Score: 6
-- Alert id: 26eb080a34af
-- Second-order candidates: Winner: Honasa (NSE: HONASA) - lifting its holding to 51% consolidates Fang Oral's sales into its books and adds an oral-care line to its personal-care portfolio. / Losers: none clear - Fang Oral is unlisted; listed oral-care incumbents (e.g. Colgate-Palmolive India, NSE: COLPAL) face a new challenger, but deal size and target revenue are unread, so no real link yet. / Catalyst: surprise - company press release same day as the Couch Commerce stake approval ([c41d55f4a3b2]); likely part of one acquisition round. / Thesis fit: none
-
-## 14. [5] Sensex today | Stock Market Live: Sensex, Nifty trade volatile; Hindalco stock up 5%
+## 13. [5] Sensex today | Stock Market Live: Sensex, Nifty trade volatile; Hindalco stock up 5%
 
 - Time: 2026-12-31 11:33 IST
 - Source: BusinessLine
@@ -171,6 +159,18 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 5
 - Alert id: c6c1e82c9ff6
+- Second-order candidates: 
+
+## 14. [5] Meta stock outlook: What should investors watch next?
+
+- Time: 2026-12-31 11:22 IST
+- Source: ET Markets
+- Link: https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/meta-stock-outlook-what-should-investors-watch-next/slideshow/137190917.cms
+- Matched symbols: META
+- Keywords: guidance
+- Thesis match: none
+- Score: 5
+- Alert id: 1a570e98d5b0
 - Second-order candidates: 
 
 ## 15. [5] Sensex, Nifty open higher; Hindalco jumps nearly 4%
