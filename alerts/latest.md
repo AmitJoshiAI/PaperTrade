@@ -1,7 +1,7 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2026-12-31 13:46 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news. Failed: Business Standard (HTTPError: HTTP Error 403: Forbidden).
-Quotes: 54 symbols checked, 1 moving.
+Generated 2026-12-31 16:59 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via nse_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news. Failed: Business Standard (HTTPError: HTTP Error 403: Forbidden).
+Quotes: 53 symbols checked, 2 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
 
@@ -17,7 +17,43 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 308b050aec02
 - Second-order candidates: Winner: Hindustan Copper (NSE: HINDCOPPER) and Hindalco (NSE: HINDALCO): higher copper realisations on mined and refined output lift margins directly; Hindalco also owns Birla Copper smelting. / Losers: Copper-heavy cable and wire makers (NSE: POLYCAB, KEI, FINOLEXCAB, HAVELLS) because input costs rise faster than they can reprice fixed-price contracts; Indian copper-tube and electrical-equipment makers lose spread the same way. / Catalyst: surprise - new US tariff announcement moved copper prices; follow-through depends on whether the tariff is formalised and on LME/COMEX price spread persisting. / Thesis fit: none (price move already largely in; the scanner marks a price alert plus headline, no clear entry before a dated event)
 
-## 2. [6 HIGH] Top FMCG stocks to buy for 2027: ITC, HUL, Godrej Consumer among analysts' picks
+## 2. [6 HIGH] Wipro Limited: Amalgamation/ Merger
+
+- Time: 2026-12-31 16:27 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_624_WebXMLFile_20261231_162739817.xml
+- Matched symbols: WIPRO
+- Keywords: M&A
+- Thesis match: none
+- Score: 6
+- Alert id: 5243428cd0f0
+- Second-order candidates: 
+
+## 3. [6 HIGH] Wipro Limited: Wipro Connected Services Engineering Corp. (formerly known as Harman Connected Services Engineering Corp.), (step-down subsidiary) has merged with and into Wipro Connected Services, Inc. (formerly known as Harman Connected Services, Inc.), (wholly-owned subsidiary) with effect from December 31, 2026.
+
+- Time: 2026-12-31 16:23 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/corporate/Wipro_Secretarial_31122026162235_Merger.pdf
+- Matched symbols: WIPRO
+- Keywords: M&A
+- Thesis match: none
+- Score: 6
+- Alert id: 4a4d1f165e3b
+- Second-order candidates: 
+
+## 4. [6 HIGH] Tech Mahindra Limited: Board Meeting to be held on 14-Jan-2027 to consider and approve the Quarterly Audited Financial results of the Company for the period ended December 2026 and Other business.
+
+- Time: 2026-12-31 14:03 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_2421_WebXMLFile_20261231_140326206.xml
+- Matched symbols: TECHM
+- Keywords: results
+- Thesis match: none
+- Score: 6
+- Alert id: a3bde41ea7b6
+- Second-order candidates: 
+
+## 5. [6 HIGH] Top FMCG stocks to buy for 2027: ITC, HUL, Godrej Consumer among analysts' picks
 
 - Time: 2026-12-31 11:13 IST
 - Source: ET Markets
@@ -29,7 +65,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 7bd8d4de996e
 - Second-order candidates: False match: year-end analyst round-up of stock picks, no company-specific event or mechanism.
 
-## 3. [6 HIGH] Raymond Ltd: Announcement under Regulation 30 (LODR)-Acquisition
+## 6. [6 HIGH] Raymond Ltd: Announcement under Regulation 30 (LODR)-Acquisition
 
 - Time: 2026-12-31 09:01 IST
 - Source: BSE announcements
@@ -41,7 +77,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 66eb1404b3b1
 - Second-order candidates: Winner: unclear - an acquisition filing for Raymond (BSE; NSE: RAYMOND) whose target, price and rationale are not in the headline and the PDF host is blocked here, so the mechanism is unconfirmed. / Losers: none clear - target's competitors cannot be named without the terms. / Catalyst: surprise - Reg 30 intimation filed 09:01 IST; any shareholder or regulator approval date is unknown. / Thesis fit: none (not drafted: terms unread, would be a coin flip)
 
-## 4. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO as on December 30, 2026 is Rs. 39.8333.
+## 7. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-GO as on December 30, 2026 is Rs. 39.8333.
 
 - Time: 2026-12-31 07:00 IST
 - Source: NSE announcements
@@ -53,7 +89,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: a6d76c5c00a6
 - Second-order candidates: False match: mutual fund NAV notice, not Reliance Industries (RELIANCE).
 
-## 5. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO as on December 30, 2026 is Rs. 13.8034.
+## 8. [6 HIGH] Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO: the Net Asset Value (per unit) of Reliance MF - Reliance IF - Quarterly Interval Fund Series II - DP-DRO as on December 30, 2026 is Rs. 13.8034.
 
 - Time: 2026-12-31 07:00 IST
 - Source: NSE announcements
@@ -65,7 +101,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: e55234396a3b
 - Second-order candidates: False match: mutual fund NAV notice, not Reliance Industries (RELIANCE).
 
-## 6. [6 HIGH] Krishna Institute of Medical Sciences Ltd: Announcement under Regulation 30 (LODR)-Acquisition
+## 9. [6 HIGH] Krishna Institute of Medical Sciences Ltd: Announcement under Regulation 30 (LODR)-Acquisition
 
 - Time: 2026-12-30 22:30 IST
 - Source: BSE announcements
@@ -77,7 +113,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: baf46a02a671
 - Second-order candidates: Winner: unclear - KIMS (NSE: KIMS) acquisition or stake deal filed 22:30 IST; the keywords say "stake sale" so direction (buying or selling) is unconfirmed, PDF unread. / Losers: none clear - local hospital competitors in the target's city cannot be named without the terms. / Catalyst: surprise - after-hours Reg 30 filing; first trading reaction is today. / Thesis fit: none (not drafted: terms unread)
 
-## 7. [6 HIGH] Adani Ports hits the high notes as ITC, TCS drag in Nifty 50’s 2026 scorecard
+## 10. [6 HIGH] Adani Ports hits the high notes as ITC, TCS drag in Nifty 50’s 2026 scorecard
 
 - Time: 2026-12-30 20:43 IST
 - Source: ET Markets
@@ -89,31 +125,55 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 805803a4ed5a
 - Second-order candidates: False match: year-end performance slideshow (round-up), not a new event on ADANIPORTS, ITC or TCS.
 
-## 8. [6 HIGH] Yes Bank Ltd: Open Offer - Public Announcement
+## 11. [5] Asian Paints Limited: Pursuant to Regulation 30 read with Para A Part A of Schedule III of the Listing Regulations, please find enclosed copies of notice given to the shareholders regarding transfer of equity shares to the IEPF Authority.
 
-- Time: 2026-12-30 16:08 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/578B773B-B60C-47C9-A969-8957D80815D4-160809.pdf
-- Matched symbols: KOTAKBANK
-- Keywords: M&A
-- Thesis match: none
-- Score: 6
-- Alert id: 5bb66f0d8767
-- Second-order candidates: Winner: Yes Bank minority holders if the offer price is above market; the acquirer gains control or a higher stake. Terms (acquirer, price, size) are unread because the PDF host is blocked here. / Losers: none clear - the scanner's KOTAKBANK match is unexplained; Kotak is not named in the headline, so no competitor link is assumed. / Catalyst: scheduled - an open offer follows a public announcement with a tendering period under SEBI takeover rules; the dates are in the PDF, unread. / Thesis fit: none (not drafted: terms unread, and Yes Bank is not on the watchlist)
-
-## 9. [6 HIGH] Innomet Advanced Materials Limited: Dear Sir/Madam, Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we are delighted to announce that Innomet Advanced Materials Limited has received a significant Purchase Order from Advanced Weapons and Equipment India Limited (AWEIL) (Office Zone: Gun & Shell Factory, Cossipore), a Central Public Sector Undertaking (CPSU) under the Department of Defence Production, Ministry of Defence, Government of India.Following the successful bid submitted by the Company through the Government e-Marketplace (GeM) against Bid/RA/PBP No. GEM/2026/B/8245440, the Company was awarded the contract vide Contract No. GEMC-511687721398926 dated December 30, 2026, which was downloaded from the GeM Portal at 10:51:53 A.M. IST on December 30, 2026.The total order value, inclusive of all duties and taxes, is ₹28,83,66,211.10 (Rupees Twenty-Eight Crore Eighty-Three Lakh Sixty-Six Thousand Two Hundred Eleven and Ten Paise Only).This prestigious order represents a significant milestone in the Company's growth journey and reinforces its technological capabilities, manufacturing strengths and expertise in advanced materials. It also marks an important step in strengthening the Company's presence in the strategic defence sector and contributing to India's vision of self-reliance in defence manufacturing.The requisite details under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, read with SEBI Master Circular No. HO/49/14/14(7)2025-CFD-POD2/I/3762/2026 dated January 30, 2026, are enclosed herewith as Annexure A.We request you to kindly take the above information on record.
-
-- Time: 2026-12-30 14:43 IST
+- Time: 2026-12-31 16:27 IST
 - Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/INNOMET_30122026144218_Innomet_PO_Intimation_30_12_2026_sd.pdf
-- Matched symbols: none
-- Keywords: order win, SEBI
+- Link: https://nsearchives.nseindia.in/corporate/ASIANPAINT_31122026162626_SEIntimationIEPFNewspaperAdvertisementsigned.pdf
+- Matched symbols: ASIANPAINT
+- Keywords: listing
 - Thesis match: none
-- Score: 6
-- Alert id: 72d94cfb3291
-- Second-order candidates: Winner: Innomet Advanced Materials - order worth about Rs 28.8 crore awarded by Advanced Weapons and Equipment India (Gun & Shell Factory, Cossipore) through a GeM bid on 30-Dec; adds defence revenue visibility for a small advanced-materials maker. Symbol not matched by the scanner and not on the watchlist. / Losers: none clear - a single GeM competitive award; the losing bidders are not named in the filing. / Catalyst: surprise - Reg 30 order intimation the same day as the contract; execution timeline and margins are not in the headline. / Thesis fit: none
+- Score: 5
+- Alert id: 0106c6e0462c
+- Second-order candidates: 
 
-## 10. [5] NTPC Limited: Environmental, Social and Governance (ESG) rating by NSE Sustainability Ratings & Analytics Limited
+## 12. [5] DB (International) Stock Brokers Limited: Shiv Narayan Daga has submitted to the Exchange a copy of Disclosures under Regulation 10(6)-Report to stock Exchange in respect of any acquisition made in reliance upon exemption provided for in regulation 10 of SEBI (SAST) Regulations, 2011.
+
+- Time: 2026-12-31 14:00 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/corporate/team_bbodade_31122026135616_DBSTOCKBRO10.pdf
+- Matched symbols: none
+- Keywords: SEBI, M&A
+- Thesis match: none
+- Score: 5
+- Alert id: aff7d74b0aa9
+- Second-order candidates: 
+
+## 13. [5] DB (International) Stock Brokers Limited: Sheetal Periwal has submitted to the Exchange a copy of Disclosures under Regulation 10(6)-Report to stock Exchange in respect of any acquisition made in reliance upon exemption provided for in regulation 10 of SEBI (SAST) Regulations, 2011.
+
+- Time: 2026-12-31 13:59 IST
+- Source: NSE announcements
+- Link: https://nsearchives.nseindia.in/corporate/team_bbodade_31122026135221_DBSTOCKBRO.pdf
+- Matched symbols: none
+- Keywords: SEBI, M&A
+- Thesis match: none
+- Score: 5
+- Alert id: ed4e6ac80935
+- Second-order candidates: 
+
+## 14. [5] TCS shares gain 3% ahead of January 12 results
+
+- Time: 2026-12-31 13:55 IST
+- Source: BusinessLine
+- Link: https://www.thehindubusinessline.com/markets/stock-markets/tcs-shares-gain-3-ahead-of-january-12-results/article71875828.ece
+- Matched symbols: TCS
+- Keywords: results
+- Thesis match: none
+- Score: 5
+- Alert id: b68dcb01fd4b
+- Second-order candidates: 
+
+## 15. [5] NTPC Limited: Environmental, Social and Governance (ESG) rating by NSE Sustainability Ratings & Analytics Limited
 
 - Time: 2026-12-31 12:36 IST
 - Source: NSE announcements
@@ -123,64 +183,4 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 5
 - Alert id: 7eb68502085b
-- Second-order candidates: 
-
-## 11. [5] NTPC Ltd: Intimation Of Environmental, Social And Governance (ESG) Rating By NSE Sustainability Ratings & Analytics Limited
-
-- Time: 2026-12-31 12:36 IST
-- Source: BSE announcements
-- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/1aa9f94c-e2c7-4817-8653-884884947025.pdf
-- Matched symbols: NTPC
-- Keywords: rating
-- Thesis match: none
-- Score: 5
-- Alert id: d8cc0b7e037f
-- Second-order candidates: 
-
-## 12. [5] Kotak Nifty Bank ETF: the Net Asset Value (per unit) of Kotak Mahindra MF - Kotak Banking ETF - Dividend Payout Option as on December 30, 2026 is Rs. 65.0857.
-
-- Time: 2026-12-31 12:18 IST
-- Source: NSE announcements
-- Link: 
-- Matched symbols: KOTAKBANK
-- Keywords: dividend
-- Thesis match: none
-- Score: 5
-- Alert id: cccc7fb24632
-- Second-order candidates: 
-
-## 13. [5] Sensex today | Stock Market Live: Sensex, Nifty trade volatile; Hindalco stock up 5%
-
-- Time: 2026-12-31 11:33 IST
-- Source: BusinessLine
-- Link: https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-31-december-2026/article71872574.ece
-- Matched symbols: HINDALCO (moving today: HINDALCO)
-- Keywords: none
-- Thesis match: none
-- Score: 5
-- Alert id: c6c1e82c9ff6
-- Second-order candidates: 
-
-## 14. [5] Meta stock outlook: What should investors watch next?
-
-- Time: 2026-12-31 11:22 IST
-- Source: ET Markets
-- Link: https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/meta-stock-outlook-what-should-investors-watch-next/slideshow/137190917.cms
-- Matched symbols: META
-- Keywords: guidance
-- Thesis match: none
-- Score: 5
-- Alert id: 1a570e98d5b0
-- Second-order candidates: 
-
-## 15. [5] Sensex, Nifty open higher; Hindalco jumps nearly 4%
-
-- Time: 2026-12-31 09:40 IST
-- Source: BusinessLine
-- Link: https://www.thehindubusinessline.com/markets/sensex-nifty-open-higher-hindalco-jumps-nearly-4/article71875261.ece
-- Matched symbols: HINDALCO (moving today: HINDALCO)
-- Keywords: none
-- Thesis match: none
-- Score: 5
-- Alert id: a129f1f0bec2
 - Second-order candidates: 
