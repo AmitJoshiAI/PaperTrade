@@ -1,6 +1,6 @@
 # Catalyst scanner: top alerts, last 24 hours
 
-Generated 2027-01-01 17:14 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news. Failed: Business Standard (HTTPError: HTTP Error 403: Forbidden).
+Generated 2027-01-01 18:10 IST. High score = 6+. Feeds OK: NSE announcements, NSE results, BSE announcements (via cffi_api), ET Markets, ET Stocks, BusinessLine, Moneycontrol (via curl_cffi HTML listing), CNBC top news. Failed: Business Standard (HTTPError: HTTP Error 403: Forbidden).
 Quotes: 54 symbols checked, 2 moving.
 
 Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROMPT.md) only writes notes and draft theses for the user to approve.
@@ -161,19 +161,7 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Alert id: 3d58c79eac39
 - Second-order candidates: False match: mutual fund NAV notice, not Reliance Industries (RELIANCE).
 
-## 14. [6 HIGH] Asian Paints Limited: Board Meeting to be held on 19-Jan-2027 to inter-alia consider and approve the Audited Financial results of the Company for the Quarterly ended December 2026 .
-
-- Time: 2026-12-31 17:20 IST
-- Source: NSE announcements
-- Link: https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_288_WebXMLFile_20261231_172041550.xml
-- Matched symbols: ASIANPAINT
-- Keywords: results
-- Thesis match: none
-- Score: 6
-- Alert id: 5062d19749be
-- Second-order candidates: Winner: none - a routine results-date intimation, and the result itself will decide the direction. / Losers: none clear - read-across to Berger Paints (NSE: BERGEPAINT), Kansai Nerolac (NSE: KANSAINEROLAC) and Indigo Paints (NSE: INDIGOPNTS) only exists once the volume and margin numbers are out. / Catalyst: scheduled - Q3 results on 19-Jan-2027 - decor demand and raw-material costs are the swing factors, but no edge is visible beforehand. / Thesis fit: none (not drafted: direction of the result is a coin flip)
-
-## 15. [5] Vedanta Aluminium gains marginally as Rs 3,400 crore buyback opens today; other Vedanta demerger stocks rally up to 6.5%
+## 14. [5] Vedanta Aluminium gains marginally as Rs 3,400 crore buyback opens today; other Vedanta demerger stocks rally up to 6.5%
 
 - Time: 2027-01-01 17:14 IST
 - Source: Moneycontrol
@@ -183,4 +171,16 @@ Paper trading only. Nothing here is an order; the reviewer routine (SCANNER_PROM
 - Thesis match: none
 - Score: 5
 - Alert id: 82bcc455719b
+- Second-order candidates: 
+
+## 15. [5] Craftsman Automation Ltd: Announcement under Regulation 30 (LODR)-Updates on Acquisition
+
+- Time: 2027-01-01 16:58 IST
+- Source: BSE announcements
+- Link: https://www.bseindia.com/xml-data/corpfiling/AttachLive/072905aa-bada-4a5b-be47-7df71b7a8851.pdf
+- Matched symbols: none
+- Keywords: SEBI, M&A
+- Thesis match: none
+- Score: 5
+- Alert id: ce22ae95c065
 - Second-order candidates: 
