@@ -507,3 +507,14 @@ keeps $0.000195 per share, max $9.79 per trade, $0.00329 per contract for 2026, 
 charged about 16% less TAF than the code would charge (options $0.0006 per contract; at most $1.82 per capped
 share trade); cents on the SLV condor close (14 Jan). Nothing to restate (no 2027 trade yet) if done before the
 Mon 4 Jan run. Revert condition: a later FINRA filing that moves the 2027 rate. DEFERRED #35.
+
+## PROPOSAL (2027-01-02) - India F&O: stock lot sizes for the JAN-27 series (weekly strategist; not applied)
+
+Structural (data out of date). `FNO_STOCKS` in `papertrade/config.py` holds HDFCBANK 650, INFY 400, TCS 225; NSE
+fo_mktlots.csv for the JAN-27 series (the current monthly since the 29 Dec expiry) gives HDFCBANK **750**, INFY **500**,
+TCS **250** (daily run 1 Jan 2027, F&O observations: "LOT SIZE MISMATCH ... Fix config.FNO_*"; the config comment itself
+says to update these lines when the January 2027 series becomes current). Proposed: set the three lots to 750 / 500 / 250
+and clear the "from the JAN-27 series" comments. Expected effect: candidate sizing, premium and margin of any stock option
+on those names are 15-25% too small today; nothing held (the sleeve holds only a BANKNIFTY condor), nothing to restate.
+Fortnight rule: first F&O-sleeve proposal since 17 Nov. Revert if: NSE fo_mktlots.csv shows other figures for the
+current series. DEFERRED #37.
